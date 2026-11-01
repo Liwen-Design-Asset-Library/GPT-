@@ -1,0 +1,26 @@
+# Secrets and local machine state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*token*
+*secret*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tmp
+*.swp
+
+# Raw exports and potentially sensitive data: review separately before sharing
+raw-exports/
+exports/
+attachments/
+private/
+**/raw-chat*.*
+**/conversation-export*
