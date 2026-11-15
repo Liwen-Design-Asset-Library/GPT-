@@ -6,6 +6,8 @@
 
 ## 从这里进入
 
+- [按主题阅读聊天内容](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%86%85%E5%AE%B9%E4%B8%BB%E9%A2%98%E5%AF%BC%E8%A7%88.md)
+
 | 来源 | 按日期找聊天 | 置顶与定时任务 | 按项目找资料 | 最近聊天 |
 |---|---|---|---|---|
 | ChatGPT | [日期、标题与正文](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-15-%E8%81%8A%E5%A4%A9%E6%97%B6%E9%97%B4%E6%80%BB%E8%A7%88.md) | [查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/README.md) | [查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/README.md) | [查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/README.md) |
