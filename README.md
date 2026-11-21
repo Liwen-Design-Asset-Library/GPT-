@@ -4,6 +4,14 @@
 
 2026-11-15 的导航统计覆盖 **190 个聊天来源编号、219 份正文快照及对应摘要**。这表示仓库里已有的资料范围，不代表 ChatGPT、Codex 或整台 Mac 已全部备份。
 
+## 按聊天来源浏览
+
+| 来源 | 归档内容 |
+|---|---|
+| [GPT](GPT/README.md) | [ChatGPT 聊天](ChatGPT/README.md) · [Codex 工作记录](Codex/README.md) |
+| [豆包](豆包/README.md) | 豆包聊天与项目资料 |
+| [Grok](Grok/README.md) | Grok Bot 合并原文、逐条消息索引及图片附件 |
+
 ## 从这里进入
 
 - 豆包 · UI/UX设计师作品集官网（2026-11-21 归档） · [项目上下文原文](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%B1%86%E5%8C%85/%E9%A1%B9%E7%9B%AE/UI-UX%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E5%AE%98%E7%BD%91/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-21-UI-UX%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E5%AE%98%E7%BD%91-%E7%94%A8%E6%88%B7%E7%B2%98%E8%B4%B4%E5%8E%9F%E6%96%87.md) · [分类摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%B1%86%E5%8C%85/%E9%A1%B9%E7%9B%AE/UI-UX%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E5%AE%98%E7%BD%91/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-21-UI-UX%E8%AE%BE%E8%AE%A1%E5%B8%88%E4%BD%9C%E5%93%81%E9%9B%86%E5%AE%98%E7%BD%91-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md)
