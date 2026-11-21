@@ -2,7 +2,9 @@
 
 [返回首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md)
 
-**101 段聊天 · 103 份正文快照**。点标题阅读正文，点摘要查看结论。
+2026-11-15 时间总览包含 **101 段聊天 · 103 份正文快照**。点标题阅读正文，点摘要查看结论。
+
+- [2026-11-21 ChatGPT 增量归档](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-21-%E5%A2%9E%E9%87%8F%E5%BD%92%E6%A1%A3%E5%85%A5%E5%8F%A3.md) · 9 段新聊天，1 段后续补录。
 
 - [按日期查看全部聊天](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-15-%E8%81%8A%E5%A4%A9%E6%97%B6%E9%97%B4%E6%80%BB%E8%A7%88.md)
 - [置顶与定时任务](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/README.md)

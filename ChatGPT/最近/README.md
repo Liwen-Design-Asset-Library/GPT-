@@ -4,6 +4,8 @@
 
 「近30天／更早聊天」沿用仓库 2026-11-07 的静态划分：2026-10-08 起为近30天。旧文件不随日期移动；可在时间总览按实际日期查找。项目与置顶正文仍保留在原目录。
 
+- [2026-11-21 ChatGPT 增量归档](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-21-%E5%A2%9E%E9%87%8F%E5%BD%92%E6%A1%A3%E5%85%A5%E5%8F%A3.md) · 9 段新聊天，1 段后续补录。
+
 - [近30天](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/README.md)
 - [更早聊天](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/README.md)
 

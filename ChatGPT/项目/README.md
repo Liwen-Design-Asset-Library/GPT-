@@ -4,6 +4,9 @@
 
 项目目录沿用现有名称和别名，旧资料不搬动。项目级指令、知识文件及 Mac 本地项目目录无法独立读取。
 
+- [第一版吉祥物设计](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E7%AC%AC%E4%B8%80%E7%89%88%E5%90%89%E7%A5%A5%E7%89%A9%E8%AE%BE%E8%AE%A1/README.md)
+- [icon生成](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/icon%E7%94%9F%E6%88%90/README.md)
+
 - [ui高级skill](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/ui%E9%AB%98%E7%BA%A7skill/README.md)
 - [个人发展规划](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E4%B8%AA%E4%BA%BA%E5%8F%91%E5%B1%95%E8%A7%84%E5%88%92/README.md)
 - [抖音好设计分析](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%8A%96%E9%9F%B3%E5%A5%BD%E8%AE%BE%E8%AE%A1%E5%88%86%E6%9E%90/README.md)

@@ -4,6 +4,20 @@
 
 静态目录按 2026-11-07 的规则分组，不移动旧文件。正文日期与保存日期分开列出。
 
+## 2026-11-21 ChatGPT 增量归档
+
+[本次完整索引与核对范围](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-21-%E5%A2%9E%E9%87%8F%E5%BD%92%E6%A1%A3%E5%85%A5%E5%8F%A3.md)
+
+| 聊天日期 | 聊天主题／正文 | 最后可读消息（北京时间） | 摘要 | 归档日期 | 读取范围 |
+|---|---|---|---|---|---|
+| 2026-11-21 | [更新聊天到GitHub](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E6%9B%B4%E6%96%B0%E8%81%8A%E5%A4%A9%E5%88%B0GitHub-6b015fdb-1668-83ec-ad45-08a233e0b53d-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-21 17:11:00 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E6%9B%B4%E6%96%B0%E8%81%8A%E5%A4%A9%E5%88%B0GitHub-6b015fdb-1668-83ec-ad45-08a233e0b53d-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-21 | 一条用户消息 |
+| 2026-11-21 | [确认翻译来源](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E7%A1%AE%E8%AE%A4%E7%BF%BB%E8%AF%91%E6%9D%A5%E6%BA%90-6b01201b-8e58-83ec-a3bd-4b447a9fe67c-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-21 12:40:46 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E7%A1%AE%E8%AE%A4%E7%BF%BB%E8%AF%91%E6%9D%A5%E6%BA%90-6b01201b-8e58-83ec-a3bd-4b447a9fe67c-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-21 | 文字与附件 |
+| 2026-11-21 | [了解 Lovart功能](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E4%BA%86%E8%A7%A3%20Lovart%E5%8A%9F%E8%83%BD-6b0084ae-6abc-83ec-9f8c-737ac2c271e1-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-21 01:41:53 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-21-%E4%BA%86%E8%A7%A3%20Lovart%E5%8A%9F%E8%83%BD-6b0084ae-6abc-83ec-9f8c-737ac2c271e1-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-21 | 可读取文字 |
+| 2026-11-18 | [梳理设计知识体系](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-18-%E6%A2%B3%E7%90%86%E8%AE%BE%E8%AE%A1%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB-6afd5c28-fc8c-83ec-99e0-057f201c546e-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-18 16:17:59 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-18-%E6%A2%B3%E7%90%86%E8%AE%BE%E8%AE%A1%E7%9F%A5%E8%AF%86%E4%BD%93%E7%B3%BB-6afd5c28-fc8c-83ec-99e0-057f201c546e-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-21 | 可读取文字 |
+| 2026-11-17 | [确认App方向](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-17-%E7%A1%AE%E8%AE%A4App%E6%96%B9%E5%90%91-6afc4d29-a620-83ec-b968-0a522a5be623-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-17 20:52:40 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-17-%E7%A1%AE%E8%AE%A4App%E6%96%B9%E5%90%91-6afc4d29-a620-83ec-b968-0a522a5be623-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-21 | 可读取文字 |
+
+## 此前聊天
+
 | 聊天日期 | 聊天主题／正文 | 最后消息或旧档时间 | 结论 | 保存快照 | 完整性 |
 |---|---|---|---|---|---|
 | 2026-11-14 | [比较Dot和Grok Bot](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-14-%E6%AF%94%E8%BE%83Dot%E5%92%8CGrok%20Bot-6af80e94-d09c-83ec-84bd-ca8c929440b1-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-14 15:52:12 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-14-%E6%AF%94%E8%BE%83Dot%E5%92%8CGrok%20Bot-6af80e94-d09c-83ec-84bd-ca8c929440b1-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-14 · 1版 | 可读取用户与助手文字完整（截至快照；附件另列） |
