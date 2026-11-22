@@ -1,5 +1,7 @@
 # ChatGPT 资料导航
 
+[2026-11-22 按主题查看本次更新](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-22-%E5%88%86%E7%B1%BB%E6%9B%B4%E6%96%B0.md) · 新增 9 段，补录 0 段。
+
 [返回首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md)
 
 2026-11-15 时间总览包含 **101 段聊天 · 103 份正文快照**。点标题阅读正文，点摘要查看结论。
