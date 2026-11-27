@@ -1,5 +1,9 @@
 # ChatGPT 资料导航
 
+[按主题查找](../导航/主题索引.md) · [按项目查找](../导航/项目导航.md) · [归档范围与版本说明](../导航/归档说明.md)
+
+> 2026-11-27 已整理统一入口。下方日期、计数及“最近”列表保留各次归档的历史口径。
+
 [2026-11-22 按主题查看本次更新](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-22-%E5%88%86%E7%B1%BB%E6%9B%B4%E6%96%B0.md) · 新增 9 段，补录 0 段。
 
 [返回首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md)
