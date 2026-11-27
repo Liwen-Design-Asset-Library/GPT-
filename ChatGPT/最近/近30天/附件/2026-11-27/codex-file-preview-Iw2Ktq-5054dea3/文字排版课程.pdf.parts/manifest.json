@@ -1,0 +1,88 @@
+{
+  "format": "gpt-archive-parts-v1",
+  "original_name": "文字排版课程.pdf",
+  "size": 260163646,
+  "sha256": "042cc1a31fa891037b394ab5cde0fa8c5615dd1b10ce8e94110db72515f473e0",
+  "git_blob_sha": "89f2816e8b5a7be91ef747268dbfcec6cb9b3fd1",
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "offset": 0,
+      "size": 20971520,
+      "git_blob_sha": "365ce2134718e98ad151758ff7db2198d7402d3c"
+    },
+    {
+      "file": "part-002.bin",
+      "offset": 20971520,
+      "size": 20971520,
+      "git_blob_sha": "857cc100a749ba050577b1dfa4add65c3425907e"
+    },
+    {
+      "file": "part-003.bin",
+      "offset": 41943040,
+      "size": 20971520,
+      "git_blob_sha": "9f96bd0ccaab3e64e773724b300c9882ace66d92"
+    },
+    {
+      "file": "part-004.bin",
+      "offset": 62914560,
+      "size": 20971520,
+      "git_blob_sha": "44e154b18ddf20e12ee873a40f2286f2e5b2f2a5"
+    },
+    {
+      "file": "part-005.bin",
+      "offset": 83886080,
+      "size": 20971520,
+      "git_blob_sha": "5230cd535efa15df8c34daa907af5bced81afd0a"
+    },
+    {
+      "file": "part-006.bin",
+      "offset": 104857600,
+      "size": 20971520,
+      "git_blob_sha": "23c6b12dde5b76b3ec30be3da8b21627b2aa4d6b"
+    },
+    {
+      "file": "part-007.bin",
+      "offset": 125829120,
+      "size": 20971520,
+      "git_blob_sha": "b82929c8db7f4949ab2a11c474ccd077c27f581f"
+    },
+    {
+      "file": "part-008.bin",
+      "offset": 146800640,
+      "size": 20971520,
+      "git_blob_sha": "148a773bceac15022818d0d82db543725265d77f"
+    },
+    {
+      "file": "part-009.bin",
+      "offset": 167772160,
+      "size": 20971520,
+      "git_blob_sha": "8a4767c2546d461c9fc3aefc2c8f6cd0ee38d526"
+    },
+    {
+      "file": "part-010.bin",
+      "offset": 188743680,
+      "size": 20971520,
+      "git_blob_sha": "2e9471fdcf43de81999a9745a98693a58b80c475"
+    },
+    {
+      "file": "part-011.bin",
+      "offset": 209715200,
+      "size": 20971520,
+      "git_blob_sha": "8ff90881cfa87afaf85134514be84c434daafdbf"
+    },
+    {
+      "file": "part-012.bin",
+      "offset": 230686720,
+      "size": 20971520,
+      "git_blob_sha": "7587e8b22c2e38217c398ccb01f990ec5b0a2cfd"
+    },
+    {
+      "file": "part-013.bin",
+      "offset": 251658240,
+      "size": 8505406,
+      "git_blob_sha": "0675a9343417b547dc3c42381bb246783201ed14"
+    }
+  ],
+  "restore": "python3 导航/恢复分卷附件.py 本清单路径"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="i3-title">
+  <title id="i3-title">听野 · 日出观景</title>
+  <defs>
+    <linearGradient id="i3-back" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#AE80FF"/><stop offset="1" stop-color="#7850CD"/></linearGradient>
+    <linearGradient id="i3-glass" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#9A67DE" stop-opacity=".96"/><stop offset=".53" stop-color="#B48AFA" stop-opacity=".93"/><stop offset="1" stop-color="#D8BBFF" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="i3-rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".58"/><stop offset=".55" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".49"/></linearGradient>
+  </defs>
+  <g id="彩色底片"><rect x="11" y="12" width="88" height="92" rx="20" transform="rotate(-14 55 58)" fill="url(#i3-back)"/></g>
+  <g id="半透明前板"><rect x="27" y="27.5" width="89" height="89" rx="18" fill="url(#i3-glass)" stroke="url(#i3-rim)" stroke-width="1.35"/></g>
+  <g id="白色符号" transform="translate(39.5 40)" fill="#fff"><path id="山后朝阳" d="M18.2 24.8a16.6 16.6 0 1 1 32.8-2.1l-5.3-4.1a3.2 3.2 0 0 0-4 .1L28.1 30l-6.6-5.2a3.2 3.2 0 0 0-3.3 0Z"/><path id="山脊" d="m4.9 42 14.8-12 8.5 6.8 15.7-13.1 15.2 12.1q1 .8.2 1.8l-1.2 1.6q-.7.9-1.7.2L44 31.7 29.4 45.4q-1.1 1-2.3 0l-7.6-6.2-12.9 6.5q-1 .5-1.6-.5l-.5-1q-.6-1.2.4-2.2Z"/></g>
+</svg>

@@ -1,5 +1,7 @@
 # ChatGPT · 项目
 
+[2026年11月27日同步清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [按实际项目查找](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%88%AA.md)
+
 [返回首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md) · [按日期查看全部聊天](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/2026-11-15-%E8%81%8A%E5%A4%A9%E6%97%B6%E9%97%B4%E6%80%BB%E8%A7%88.md)
 
 项目目录沿用现有名称和别名，旧资料不搬动。项目级指令、知识文件及 Mac 本地项目目录无法独立读取。
