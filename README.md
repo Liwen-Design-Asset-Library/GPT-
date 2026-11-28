@@ -1,11 +1,14 @@
 # GPT- 聊天资料库
 
-ChatGPT、Codex、Grok 与豆包的聊天、项目和附件资料。最近整理：**2026-11-28**。
+ChatGPT、Codex、Grok 与豆包的聊天、项目和附件资料，以及设计课程 PDF 与逐页阅读材料。最近整理：**2026-11-28**。
 
 [从这里开始查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E4%BB%8E%E8%BF%99%E9%87%8C%E5%BC%80%E5%A7%8B.md) · [最新可读取内容补传](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-28-%E5%8F%AF%E8%AF%BB%E5%8F%96%E5%86%85%E5%AE%B9%E8%A1%A5%E4%BC%A0%E6%B8%85%E5%8D%95.md)
 
+新增课件：**交互设计基础 42 页、iOS设计规范 48 页、产品设计 41 页**，已建立 [课程资料入口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/README.md)。
+
 | 查看目的 | 入口 |
 |---|---|
+| 调取设计课件、逐页文字与原始 PDF | [课程资料](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/README.md) · [按主题找内容](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%AF%BE%E7%A8%8B%E8%B5%84%E6%96%99/%E6%8C%89%E4%B8%BB%E9%A2%98%E6%9F%A5%E6%89%BE.md) |
 | 找六只脚、嗨回收、毕业设计等项目内容 | [项目与主题分组](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%88%86%E7%BB%84%E7%9B%AE%E5%BD%95.md) · [项目内容概况](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%88%AA.md) |
 | 按聊天标题找原文、补录与历史版本 | [全部聊天目录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%85%A8%E9%83%A8%E8%81%8A%E5%A4%A9%E7%9B%AE%E5%BD%95.md) |
 | 逐段查看长文件 | [分段阅读总表](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%88%86%E6%AE%B5%E9%98%85%E8%AF%BB/README.md) |

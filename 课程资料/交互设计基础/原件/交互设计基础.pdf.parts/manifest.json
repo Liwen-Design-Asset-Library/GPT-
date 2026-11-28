@@ -1,0 +1,34 @@
+{
+  "format": "gpt-archive-parts-v1",
+  "original_name": "交互设计基础(1).pdf",
+  "size": 75056877,
+  "sha256": "7028f27e9783dcd8b6c568f3e317a9aae5ee9891555034245f955cf50da9f199",
+  "git_blob_sha": "c63ad77c6aa37badd2e56efd5b395c7b1505d286",
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "offset": 0,
+      "size": 20971520,
+      "git_blob_sha": "f87c0291e99ea1ad18479188fe8c2ff3384816aa"
+    },
+    {
+      "file": "part-002.bin",
+      "offset": 20971520,
+      "size": 20971520,
+      "git_blob_sha": "337deebe6a3803a5c40a62c1f70e62d99e3cf1cc"
+    },
+    {
+      "file": "part-003.bin",
+      "offset": 41943040,
+      "size": 20971520,
+      "git_blob_sha": "5a0a4da1f050638ae66f3400ce666634ce96b0ac"
+    },
+    {
+      "file": "part-004.bin",
+      "offset": 62914560,
+      "size": 12142317,
+      "git_blob_sha": "259c7d7d3cf6628d3b1481a42f4f8c3b53daebc2"
+    }
+  ],
+  "restore": "python3 课程资料/恢复全部课件.py"
+}

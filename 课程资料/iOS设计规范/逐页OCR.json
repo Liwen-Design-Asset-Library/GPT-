@@ -1,0 +1,395 @@
+{
+  "format": "pdf-page-ocr-v1",
+  "source_name": "iOS设计规范[jingongcankao ]_副本.pdf",
+  "source_sha256": "839319afa1370e76bb2345c1e7c54044a335c12866853bd4710eb5c0ae31e39a",
+  "page_count": 48,
+  "engine": "macOS Vision VNRecognizeTextRequest accurate zh-Hans en-US",
+  "render_long_edge_pixels": 2200,
+  "warning": "OCR 辅助检索，未逐字人工校订；页内截图文字、数字、标识及阅读顺序可能有误。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "封面、版本与更新时间",
+      "text": "新酵素\nUIXKS.COM\niOS设计规范\n更新时间：2023年03月05日\nV 3.0",
+      "characters": 44,
+      "line_count": 5,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 2,
+      "title": "课程目录",
+      "text": "新］砖\nUIX（S.COM\n01\n屏幕尺寸规范\nMobile Design\n02\n控件尺寸规范\nPC Side Design\n03\n文字尺寸规范\nVisual Design",
+      "characters": 86,
+      "line_count": 11,
+      "low_confidence_lines": 7
+    },
+    {
+      "page": 3,
+      "title": "屏幕尺寸章节",
+      "text": "2023\nFIRST STAGE\n乙\nUIXS.COM\n01 屏幕尺寸",
+      "characters": 35,
+      "line_count": 5,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 4,
+      "title": "尺寸规范目录",
+      "text": "O1\niOS设备尺寸单位\n—\n04\niOS机型的安全区域\n02\niOS屏幕尺寸和分辨率\n02\n保证最小可触控范围\n03\niOS的倍率关系\n—",
+      "characters": 70,
+      "line_count": 12,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 5,
+      "title": "PX 与 PT 单位",
+      "text": "^1\n屏幕尺寸规氾\n' Module\n- Name Module Name\nPX （Pixel）\nPX被称为物理像素，是位图图像中的\n最小单位，如苹果官网显示iPhone的\n分辦率为：2532 × 1170 像素分辨率\n尺寸单位 屏幕尺寸 倍图关系 安全区域 触控范围\nPT （Point）\nPT被称为逻辑像素，也叫设备独立像\n素，是iOS开发者写代码用的单位",
+      "characters": 180,
+      "line_count": 12,
+      "low_confidence_lines": 8
+    },
+    {
+      "page": 6,
+      "title": "机型尺寸对比入口",
+      "text": "n1\n弄幕尺可规沱\n• Module\n• Name Module Name\n尺寸单位\n屏幕尺寸\n倍图关系\n安全区域\n触控范围\niPhone 各机型对比\n点击查看",
+      "characters": 80,
+      "line_count": 11,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 7,
+      "title": "Figma 与 Photoshop 设计基准",
+      "text": "n1\n屏幕尺寸规范Nnde\nName Module Name\n目前采用\niPhone 13/14 为iOS界面设计的\n基准尺寸\n*有的设计团队也使用iPhone X 375*812为设计稿尺寸\n尺寸单位\n屏幕尺寸\n倍图关系\n安全区域\n触控范围\n使用Figma软件作图时（1倍图）\n设计尺寸为 390x844pt\nPs\n使用Ps软件作图时（3倍图）\n设计尺寸为 1170x2532px",
+      "characters": 191,
+      "line_count": 17,
+      "low_confidence_lines": 6
+    },
+    {
+      "page": 8,
+      "title": "一倍、二倍、三倍图",
+      "text": "n1\n弄幕尺可规沱\n•Module\nName Module Name\n为了iOS开发适配不同尺寸的iPhone机型\n设计师需要提供三种切图尺寸\n1x\n2x\nSX\n尺寸单位\n20*20px\n1倍图\n1pt=1px\n屏幕尺寸\n倍图关系\n安全区域\n触控范围\n40*40px\n60*60px\n2倍图\n1pt=2px\n3倍图\n1pt=3px",
+      "characters": 165,
+      "line_count": 23,
+      "low_confidence_lines": 9
+    },
+    {
+      "page": 9,
+      "title": "切图倍率与机型示例",
+      "text": "n1\n弄幕尺可规沱\n• Name Module Name\n尺寸单位 屏幕尺寸\n倍图关系\n安全区域\n触控范围\n当前UI提供 @2x、@3× 切图即可\n1x\niPhone 1、2、3\n2x\niPhone 4/4s、5/5c/5s/SE、6/6s、7、8、XR、11\n3x\niPhone 6 /7 / 8 Plus、X / Xs、Xs Max、11 Pro、\n11 Pro Max、12mini、12、 12Pro、12Pro Max、13mini、13、13Pro、13Pro Max、14、14Pro（@3x）",
+      "characters": 254,
+      "line_count": 15,
+      "low_confidence_lines": 11
+    },
+    {
+      "page": 10,
+      "title": "安全区域的概念",
+      "text": "n1\n屏幕尺寸规范\nModule\nName Module Name\n09:47\n三の口\n09:47\n09:41\nMonday, June 22\nSlock\nClock\nInstagrom\nApp Store\nStocks\nTelegram\nReminders\nBooks\nSpotify\n9:41\n尺寸单位\n屏幕尺寸\n倍图关系\n安全区域\n触控范围\n三小\n安全区域\n状态栏和指示器覆盖在界面最上层，各\n自都有一个透明的操作区域，设计时不\n能将可操作的按钮置于操作区域之中",
+      "characters": 234,
+      "line_count": 29,
+      "low_confidence_lines": 11
+    },
+    {
+      "page": 11,
+      "title": "375×812 安全区域示例",
+      "text": "21\n屏幕尺寸规范\nModule\nName Module Name\n9:41\n三今口\n44pt\n②\n安全区域\n734pt\n34pt\n尺寸单位 屏幕尺寸 倍图关系\n安全区域\n触控范围\niPhone X/13 mini\n375*812pt\n1125*2436px",
+      "characters": 129,
+      "line_count": 17,
+      "low_confidence_lines": 7
+    },
+    {
+      "page": 12,
+      "title": "390×844 安全区域示例与机型标注",
+      "text": "21\n屏幕尺寸规范\nModule\nName Module Name\n9:41\n三今口\n47pt\n②\n安全区域\n763pt\n34pt\n尺寸单位 屏幕尺寸\n倍图关系\n安全区域\n触控范围\niPhone 13/14 mini\n390*844pt\n1170*2532px",
+      "characters": 130,
+      "line_count": 18,
+      "low_confidence_lines": 8
+    },
+    {
+      "page": 13,
+      "title": "393×852 安全区域示例",
+      "text": "21\n屏幕尺寸规范\nModule\nName Module Name\n9:41\n三少0\n53pt\n②\n安全区域\n765pt\n34pt\n尺寸单位 屏幕尺寸\n倍图关系\n安全区域\n触控范围\niPhone 14 Pro\n393*852pt\n1179*2556px",
+      "characters": 126,
+      "line_count": 18,
+      "low_confidence_lines": 7
+    },
+    {
+      "page": 14,
+      "title": "最小可点击区域",
+      "text": "n1\n屏幕尺寸规范\n•Module\nName Module Name\n44pt\niOS最小可点击对象的区域尺寸\n尺寸单位 屏幕尺寸\n倍图关系\n安全区域\n触控范围\n推荐\n交互设计\n工业设计师\n本科 经验不限\n史莱特科技公司\n周云/HR\n工业设计\n平面设计\n编辑\n10K-12K\n工业设计\n广州白云区\n工业设计师\n本科 经验不限工业设计\n史莱特科技公司\n7K-9K\n广州 白云区\n首页\n社区\n消息\n我的",
+      "characters": 199,
+      "line_count": 31,
+      "low_confidence_lines": 9
+    },
+    {
+      "page": 15,
+      "title": "控件规范章节",
+      "text": "2023\nFIRST STAGE\n乙\nUIXS.COM\n02控件规范",
+      "characters": 34,
+      "line_count": 5,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 16,
+      "title": "控件规范目录",
+      "text": "O1\n状态栏和指示器\n05\n内容模块竖向间距\n09\n搜索框\n02\n顶部导航栏\n06\n大标题容器\n10\n分段控件\n一\n03\n底部导航栏/标签栏\n04\n全局边距\nO7\n内容列表页\n08\n按钮\n11\n功能入口",
+      "characters": 101,
+      "line_count": 23,
+      "low_confidence_lines": 7
+    },
+    {
+      "page": 17,
+      "title": "状态栏与底部指示器",
+      "text": "控件规范\nModule\nName Module Name\n状态栏和指示器\nH 54\n<\n指示器\n34pt\nStatus Bar\n9:41\n社区、\n关注\nQ 引导搜索的文案\n圈子\n• iOS16之后 iPhone 14 等新机型状态栏尺寸更改为 47pt\n• 状态栏是透明的，与导航栏共用一个背景\n• 状态栏只有黑白两种状态\n• 状态栏控件始终置顶显示\n•营造沉浸式体验的时候，可考虑隐藏状态栏\n•切记要考虑它们背景元素的色彩，确保两个控件能被正常显示\n发现\n一\nHome Indicator\n前言：大多数人到银行存钱时，会直接⋯\n曰\n首页\nC\n理财\n百条\n分期\n花生社区\n我的",
+      "characters": 288,
+      "line_count": 32,
+      "low_confidence_lines": 16
+    },
+    {
+      "page": 18,
+      "title": "状态栏沉浸案例",
+      "text": "20:369\n•l 4G CD\n发现\n20:369\n<\n朋友圈\n-l 4G CD\n@\n心 朋友圈\nX 视频号\n宅 扫一扫\n勉摇一摇\n3 看一看\n六搜一搜\n品 附近的人\n凸 购物\n$ 游戏\nv 小程序\n59分钟前\n陈静，代购\n娇兰cp组合卖太多了\n现货有\n>\n>\n1小时前\n：\n陈静，代购\nV 李佳琪推荐cpb3件套\n新版了 e bpc三件套 水＋日乳＋夜乳\n水乳装套贵妇级别绝对是用越越爱 慢慢\n就会感到皮肤的一点点改变！而且 乳液\n夜日分离 专乳专用！日乳有含防晒效果\nBiu！瞄准射击\n山滾养保温\n山抗绣紫3\n上细致毛孔\n微信\n通讯录\n发现\nCPB水乳三件套\n1小时前\n陈静，代购\n法尔曼明星产品\n工他夂",
+      "characters": 304,
+      "line_count": 44,
+      "low_confidence_lines": 33
+    },
+    {
+      "page": 19,
+      "title": "不同机型状态栏高度",
+      "text": "控件规范\nModule\nName Module Name\n大家无需过多纠结改用哪个尺寸的状态栏\n开发会自动进行适配\n44pt （iPhone X、Xs、Xs Max、11Pro、11 Pro Max）\n47pt （iPhone12、12Pro、12 Pro Max、 13、13Pro、13 Pro Max、14、14Plus）\n48pt （iPhone 11, Xr）\n50pt （iPhone 12 Mini, 13 Mini）\n54pt （iPhone 14 Pro, 14 Pro Max）\n兄弟～开发会自己适配不\n同机型的状态栏尺寸\niPhone 13/14\n9:41\niPhone 14 Pro\n9:41\n三o0\n.30",
+      "characters": 316,
+      "line_count": 18,
+      "low_confidence_lines": 11
+    },
+    {
+      "page": 20,
+      "title": "顶部导航栏",
+      "text": "n2\n控件规范\nModule\nName Module Name\n顶部导航栏\n导航栏\n44pt\n•导航栏内部的控件不宜过多，避免造成臃肿的视觉感受\n•导航栏标题存在的目的是为了让用户明白当前所处位置\n• 样式和高度可以自定义\n•可以采用大标题的形式，为了节省空间，滑动的时候，\n大标题导航栏会变成常规的导航栏；\nNavigation Bar\n9:41\n社区、Q 引导搜索的文案\n关注\n发现\n圈子\n15:52\n68\n个\n懂车帝\n•.\nの\n用车成本\n奔驰G级 AMG 2022款 AMG G 63-\n之输入行驶里程\n1.0\n万公里/年",
+      "characters": 264,
+      "line_count": 29,
+      "low_confidence_lines": 9
+    },
+    {
+      "page": 21,
+      "title": "顶部大标题案例",
+      "text": "15:59 ⑧\n始目S1多100%\n健康\n活动中心\n手表上新\n皆\n睡眠报告\n步数排行榜\n健：\nOPPO Watch X\n以旧换新赢1000 元现金补贴\n立即抢购\n健康智眼\n你最需要关注的健康信息\n健康旅程4月4日\n今日暂无健康旅程数据\n去丰富你的健康旅程吧\n完善健康设置\n首页",
+      "characters": 138,
+      "line_count": 19,
+      "low_confidence_lines": 7
+    },
+    {
+      "page": 22,
+      "title": "导航栏与页面布局案例",
+      "text": "7:14 7\n搜索你感兴趣的内容、关键词\n2022年/第11期《三联生活周刊）\n俄乌关系 八年演变\n2014-2022\n立即了解＞\n辰生活固形\nの\n三联数字刊\n新刊上线\n数字刊\n听课\n训练营\n听播客\n活动\n听书\n新人福利限时领取\n7天VIP 限时免费领\n立即领取\n互动话题\n查看全部＞\n爱因斯坦诞辰：100年前国内的“相对\n论热”\n【今日关注】爱因斯坦接到他获得诺贝尔奖的正\n式通知，是在100年前的上海。\n等4964人正在关注\n美每日新知\n收听全部＞\n9:41\n发现\n热门发现\nFOUND〉\n关注\n深圳\n东京原宿\n去东京原宿逛街，\n必须晒一晒我家的古董收\n藏了尝~~\n$S川壮士\nLITTLEWOODS真是藏在\n街角的好店©\n猡别暴躁\n233\n7:56 9\n体重管理\n预计2022年05月23日完成已进行第0天\n体重没有变化\n初始体重59.0kg\n速率0.5kg/周\n1200\n推荐热量◎\n已经吃了。\n0\n运动消耗の\nの\n①分\n我的计划②\n目标体重54.0kg\n1200\n还可以吃\n我的服务\n身体数据\nQ\n搜索食物热量\n体重记录\n目标体重54.0千克\n59.0千克\n体重趋势〉\n饮食\n今天不超过1200千卡\n食物排行\n营养分析\n上秤\n手动记录\n喝水\n今天目标是2000毫升",
+      "characters": 537,
+      "line_count": 76,
+      "low_confidence_lines": 30
+    },
+    {
+      "page": 23,
+      "title": "导航与功能入口案例",
+      "text": "16:02\nUuinotes.com\n今日新增541条话术\nHello\n输入TA说的话，获得满意答复\nQ\nTa 说我们不是彼此的太阳\n热搜：没什么\n我不信\n搜索\n没兴趣\nAa\n实战案例\n情侣头像\n表情包\n土味情话\n小恋键盘\n轻松回复Ta\n开场话题\n引起Ta的兴趣\n邀约记\n不失礼豸\n推荐宰例\n更多〉\n9:38\nHi~\n欢迎使用有道作业宝\n愿能成为你学习的小帮手\n一键搜题\n整页题目自动搜\nla\n单题搜索\n哪题不会框哪题",
+      "characters": 209,
+      "line_count": 33,
+      "low_confidence_lines": 10
+    },
+    {
+      "page": 24,
+      "title": "底部导航栏与标签栏",
+      "text": "n2\n控件规范\nModule\nName Module Name\n底部导航栏/标签栏\n导航栏\n49pt\n• 标签栏Tab的数量为 3~5个\n•标签栏只能有一个Tab处于选中状态，用以明确当前位置\nTab Bar\n推荐直播\n即时推荐你的专属直播\n查看全部\nII\nNamdro欧尼\n七禾1988\nII\n不是在此时\n别暴踢\n热门模版\n查看全部\n首页\n创作\n变现\n团队\n我的",
+      "characters": 182,
+      "line_count": 26,
+      "low_confidence_lines": 9
+    },
+    {
+      "page": 25,
+      "title": "全局边距",
+      "text": "n2\n控件规范\nModule\nName Module Name\n全局边距\n全局边距\n16pt\n• 通常为12pt~20pt\n•iOS13之后，最新的官方推荐左右页边距是 16pt\n•页边距也只是一个规范建议，没有强制性，可以根据\n项目的实际情况自己决定\n•常用间距为：12pt、14pt、16pt\n1:011\n北京、\n乙.自如家服\n暖气漏水\n自如家服\n惊1喜1大1礼1包\n新用户专享\n点我领取\nNEW\n自如搬家\n日常保洁\n维修安装\n厢货搬家\n优惠套餐\n马桶疏通\n油烟机清洗\n深度保洁\n新居开荒\n姐姐搬家",
+      "characters": 251,
+      "line_count": 31,
+      "low_confidence_lines": 13
+    },
+    {
+      "page": 26,
+      "title": "内容模块竖向间距",
+      "text": "n2\n控件规范\nModule\nName Module Name\n内容模块竖向间距\n内容模块竖向间距\n10-20pt\n•通常最小间距为8pt\n• 常用间距：10pt~20pt\n• 一般情况下，要遵循一致性原则，\n在所有页面尽量保持内容模块竖向\n间距相同\n09:42\n•今\n话题\n圈子\n松湖智谷游泳俱乐部\n由游泳爱好者发起，欢迎志同道合…\n••共69人\n＋加入\n4月29日，松湖游泳馆，松湖智谷队对战园区大…\n松湖智谷摄影俱乐部\n由游泳爱好者发起，欢迎志同道合\n共199人\n+加入\n4月29日，松湖游泳馆，松湖智谷队对战园区大⋯\n16\n松湖智谷植物俱乐部\n由游泳爱好者发起，欢迎志同道合\n极速问诊\n专家问诊 极速答复\n找医生\n全国良医 在线坐诊\n京东大药房\n健康调理 问诊开方\n去挂号\n体检中心\n疫苗服务\n核酸检测\n8\n京东药急送\n宠物医院\n健康夺金\n辟谣挑战\n疫情服务 京东健康|新浪新闻 04.14 08:54更新\n郑州疫情数据\n⑦ 抗疫义诊\n0\n新增确诊\n10\n现存确诊\n區 核酸检测\n最新）广州市疾控：广州本轮疫情整体可控\n三甲名医在线不用等\n为爱发声 科学防癌\n点击查看0\n福利精选\n健康秒杀\n补贴好物 限时抢购\n好物来袭\n爆品低至7.9元起\n家庭医生\n坚\n健康测评\n更多〉\n免费问诊＞\n安全出行＞",
+      "characters": 552,
+      "line_count": 67,
+      "low_confidence_lines": 31
+    },
+    {
+      "page": 27,
+      "title": "模块大标题容器",
+      "text": "n2\n控件规范\nModule\nName Module Name\n模块大标题容器\n模块大标题容器\n40pt\n• 大标题文字一般在区域内垂直居中，\n需要注意一致性\n• 尺寸不固定，可以自定义\n10:004\n三心\n推荐\n会员\n减脂营\n活动°\n燃雪尋\nQ 大家都在搜「气质挑战/年终特辑！」\n找课程\n父\n行走\n•• 运动数据\n0千卡\n今日消耗\n为你推荐\n方\n跑步\n瑜伽\n活动挑战\n骑行\n最近练过\n热门课TOP1\n腹部发力感知\n马甲线养成\n直播课\n更多\n新课榜TOP1\n拳皇'97\n查看更多\n帕梅拉15分钟复古有氧舞蹈⋯\nK2 初学．14 分钟\n\"手臂腿腹都有很好的锻炼到\"\n练前综合热身\n9:41\n财富\n6\n定期\n基金\n余额宝\n黄金\n总资产（元）\n8.359.20\n昨日收益\n+34,21\n余额\n95.80\n余额宝\n2819.09\n财富直通车\n花上千元去看一场明星演唱会值\n得吗？\n23.8万人已参与\n值得\n不值得\n特色理财\n稳健理财\n期限活 收益稳\n定投专区\n聪明的自动投资\n三分\n股票\n理财资产\n5,521.29\n花」\n得吖\n928\n养老专区\n预见美好未来",
+      "characters": 476,
+      "line_count": 78,
+      "low_confidence_lines": 34
+    },
+    {
+      "page": 28,
+      "title": "分段控件",
+      "text": "n2\n控件规范\nModule\nName Module Name\n分段控件\n分段控件\n44-48pt\n• 分段控件一般出现顶部导航或内容区\n域，让用户可以在页面内实现不同内\n容之间快速切换；\n• 常见高度为44pt、48pt、50pt\n• 可以根据按钮内容自行更改宽高\n傍晚6:018 西Q\n：［74\nQ\niPhone13\nALL\n推荐.直播 潮鞋 潮服 手机 数码，\n• 折扣\nC HOT\n降价专区\n全新未穿\n5折精选\n苹果手机\n6折 AJ\nMOBE\n苹果耳机\n精选Yeezy\n大牌捡漏\n必入新品\n查看更多\n包邮\n全品类可用\n¥15\n满699可用\n¥50\n满999可用\n立即领取\n拍卖捡漏\n0元起拍\n一发入魂\n109抢大魔王\n直播好货\n尖货秒杀中\n×圖 先鉴别后发货\n凸逐件查验 ◎商品实拍 ◎ 清洁杀菌＞\n番烹店疣血\n9:41\n搜索感兴趣的职位\n25t\n每/日/期/位/非/#\n每日推荐\n最新职位\n深圳\n歷\n职位库\n企业库\n宣讲会\n投递记录\n简历\n热门岗位\n快速更新\n优质企业\n名企直通车\n双选会多\n把握机会\n推荐 交互设计 工业设计 平面设计 C 编辑\n工业设计师\n本科 经验不限\n工业设计\n10K-12K\n史莱特科技公司\n周云/HR\n广州 白云区",
+      "characters": 526,
+      "line_count": 74,
+      "low_confidence_lines": 29
+    },
+    {
+      "page": 29,
+      "title": "内容列表页",
+      "text": "控件规范\nModule\nName Module Name\n内容列表页\n内容列表页\n44-60pt\n•建议高度为44pt~45pt\n•单行内容列表高度最小为40pt，最大\n高度视内容多少而定\n固点沙\n©%© 27110:14\n1\n手机号\n会员中心\n限时特价＞\n非诚勿扰_8877\n这是你使用菜鸟的第1887天\n0\n亲友\n2\n地址簿\n裹酱积分\n签到领礼包〉\n1\n红包卡券\nwJ 寄件订单\n跑腿订单\n回 裹裹购订单\n包裹消息通知\n驿站取件通知\n驿站收货方式\n赞和收藏\n新增关注\n评论和@\n◎\n消息通知\n2021-12-12\n恭喜你被Pick啦~和薯队长聊聊最近在小红书的•\n秉梵摄影 Ivy\n哈喽呀亲亲，您最近是在了解婚纱照对嘛\n2021-04-28\n小红书成长助手\n嘿，人间涨粉机~你的粉丝已经突破10个啦\n2021-02-23\n陌生人消息\n2019-08-07\n瞬间小助手：hey！恭喜你发现小红书的新功能…\n首页\n购物\n十\n消感\n我",
+      "characters": 416,
+      "line_count": 52,
+      "low_confidence_lines": 17
+    },
+    {
+      "page": 30,
+      "title": "列表页面案例",
+      "text": "n2\n控件规范\nModule\nName Module Name\n上午10:50\n<\n关注\nQ 搜索用户备注或名字\n我的关注（157人）\n6U作無\n小\n乌龙龙吃瘦日记\n5个作品未看\n创作灵感小助手◎\n2个作品未看\n控糖饮食课堂\n9个作品未看\n重新加载科技 ◎\n10+个作品未看\n李根要理想\n2个作品未看\n粉丝\n综合排序 =1\n已关注\n已关注\n已关注\n已关注\n已关注\nC\n我的时间戳\n我的时间有迹可循\n时间裂缝\n收获3个答案\n快去时间裂缝空间查看吧！\n我的空间\n剩余 704G 存储量\n3/8\n⑦ 时空隧道\nE 学习足迹\n◎ 活动中心\n专属福利\n公 我的收藏\n首页 文件\n发现 我的\n11:29 4\n立即登录>\nMember\n教程&工程&预设分享\n布乐儿\n游乐场翼\nPLAVGROUND\n会员订阅/果汁\n立即加入会员〉\n曲兑换码\n｛ 关注我们\n三 会员用户使用协议\n入）\n月子F三\nC+ 我的分享\n数量0\n立即查看＞\n果汁收益0\nbilba\n>",
+      "characters": 420,
+      "line_count": 64,
+      "low_confidence_lines": 39
+    },
+    {
+      "page": 31,
+      "title": "按钮尺寸与原课件文字矛盾",
+      "text": "控件规范\nModule\nName Module Name\n按钮\n按钮\n40-50pt\n• 常用高度为440pt~50pt\n• 可以根据按钮内容自行更改宽高\n17:36\n. 4G ⑦\nQ 上海到北京的机票\n二高级模式\n高级模工 省钱省心，一键全程直达\n火车票\n机票\n汽车•船票\n北京\n1\n3月20日 今天\n高铁动车〇\n火车票查询\n北京-上海 删除历史\n10C=\n门票\n会员•签到\n去查看\n可减50\n酒店\n上海\n学生票〇\n无门槛券\n特价机票\n借现金\n黑钻会员\n预计为您节省2040元〉\n当前经验值1844，黑钻还需要20000〉\nE\n85折起\n酒店会员价\n683 积分\n88折起\n专车会员价\n2倍\n抢票提速\n尊贵黑钻会员\n无限次\nVIP抢票劵\n15元*3\n机票优惠券\n85折起\n机票会员价\n无限次\n抢票专属队列\n15元*3\n酒店优惠券\n开通黑钻会员\n累计积分领好礼\n会员中心\n2可领\n任务中心\n6人\n受益人名额\n15元*3\n门票优惠券\n预计省2040\n本月获得 318 积分\n积分商城",
+      "characters": 440,
+      "line_count": 67,
+      "low_confidence_lines": 20
+    },
+    {
+      "page": 32,
+      "title": "搜索框",
+      "text": "n2\n控件规范\nModule\nName Module Name\n搜索框\n36pt\n• 搜索功能也可用搜索icon表示\n• 可以根据按钮内容自行更改宽高\n23:04\nC北京、\n淘宁羊工\n•1 4G\n赶集网•真职位\n推荐\n司机\n普工\n销售\n收银员\n为你推荐 驾驶熟练 易上手 涨薪热投 认真细心\n附近热招\n地点验真\n职位推荐\nSHIKAN\n今日急招\n物流仓储\n灵活用工\n全部\n求职交流\n找工作那些事\n企业专区 超多名企等你选\n|猜你喜欢\n全北京＞\n最新\n周边\n了筛选\n公园巡逻岗保安四千元左右\n4000-8000元\n海淀•西三旗•保安\nVR全景 后屯路北口公交站\n公司直招 吃住环境好\n靠譜\n王经理•人事经理\n中安中视（北京）保安服务有限公司「名企\n9:41\n三今C\n深圳\n搜索感兴趣的职位\n25th\n毎 日/期/位/旅/#\n每日推荐\n最新职位\nRECON\n职位库\n企业库\n宣讲会\n热门岗位A\n快速更新\n优质企业\n名企直通车\n推荐\n交互设计\n工业设计\n工业设计师\n本科 经验不限\n工业设计\n史莱特科技公司\n周云/HR\n投递记录\n简历\n双选会幻\n把握机会\n平面设计 C 编辑\n10K-12K\n广州 白云区",
+      "characters": 499,
+      "line_count": 74,
+      "low_confidence_lines": 33
+    },
+    {
+      "page": 33,
+      "title": "功能入口布局",
+      "text": "n2\n控件规范\nModule\nName Module Name\n功能入口\n功能入口\n不定\n•单行功能入口有几个，就将所处整体\n区域宽度几等分，功能入口在等分区\n域内水平居中\n•单行高度常见92pt\n• 图标大小常见44pt\n•图标和对应文字间距常见4-6pt\n上午9:36\n*©\n推荐\n会员\n减脂营\n活动\nQ 大家都在搜「热汗瑜伽拉伸系列」\n找课程\n瑜伽\n• 运动数据\n0千卡\n今日消耗\n为你推荐\n方\n跑步\n练动作\n行走\n活动挑战\n热门课TOP1\n新课榜TOP1 S\n马甲线养成\n跑前热身\nK1 零基础•8分钟\n“练练不岔气，练练不抽筋”\n（87\n直播课\nx\n更多\n人气榜TO\n20分钟？\n查看更多\n傍晚6:01∞\n中原区、\n晴19°C\nE\n消息\n但\n乘公交\n号 扫一扫\n× 限时福利，0.1元起购骑行券！\n去购买＞\n骑行\n买电动车\n火车票\n打车\n顺风车\n车主服务\n酒店\n哈啰租车\n送货\n特惠加油\n借钱\n玩一玩\n小哈换电\n哈啰商城\n乘公交\n打车\n顺风车\n银\n路\n郑州高新区立德双语幼儿园-南门东\n咬打印\n维修\n总剖\n侧\n郑州高新区立德\n双语幼儿园-南\n门希侧\n新人最高减5元\n迎春街\n国家863中部软\n•\n件园（北2门）\n• 你将从 郑州高新区立德.幼儿园-南门东侧上车＞\n你要去哪儿？",
+      "characters": 543,
+      "line_count": 88,
+      "low_confidence_lines": 35
+    },
+    {
+      "page": 34,
+      "title": "文字规范章节",
+      "text": "2023\nFIRST STAGE\n乙\nUIXS.COM\nO3文字规范",
+      "characters": 34,
+      "line_count": 5,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 35,
+      "title": "字体、字重、字间距与行间距",
+      "text": "文字规范\nModule\nName Module Name\n15\n16\n字体样式\niOS15/16默认中文字体用\nPingFang SC（苹方简）\n英文、数字用\nSF Pro （SanFrancisco Pro）\n字重选择\n常规体\nRegular\n中黑体\nMedium\n字重选择\n字间距\n默认为O\n行间距\n通常为字号的1.2~1.5倍",
+      "characters": 166,
+      "line_count": 20,
+      "low_confidence_lines": 5
+    },
+    {
+      "page": 36,
+      "title": "字号规范总表",
+      "text": "文字规范\nModule\nName Module Name\n15\n16\n字号规范\n顶部导航栏特大号标题\n34pt\n小标题、正文文字\n13-15pt\n顶部导航栏标题、详情页标题\n18pt\n辅助性提示文字、徽标文字\n11-12pt\n模块大标题、按钮文字\n16pt\n底部导航栏文字\n10pt\n规范仅供参考，设计时可\n多参考竞品的文字规范",
+      "characters": 164,
+      "line_count": 20,
+      "low_confidence_lines": 1
+    },
+    {
+      "page": 37,
+      "title": "字体颜色示例",
+      "text": "文字规范\nModule\nName Module Name\n15\n16\n字体颜色\n用于重要级文字信息、内容标题信息\n#333333\n用于分割线（浅）\n#ebebe6\n用于普通级文字信息、正文\n#777777\n用于分割线（深）\n#CCCCCC\n颜色仅供参考，设计时可\n多参考竞品的颜色规范\n用于辅助、次要文字信息\n#aaaaaa\n用于背景色\n#eeeeee-f8f8f8",
+      "characters": 183,
+      "line_count": 20,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 38,
+      "title": "顶部导航栏特大号标题",
+      "text": "文字规范\nModule\nName Module Name\n顶部导航栏特大号标题\n102px\n34pt\n5:07 ⑦\n•l 4G\n11月21日 星期日\nToday\nAPP x 文化\n/\n五个字母，组成幸福\n的密码",
+      "characters": 105,
+      "line_count": 14,
+      "low_confidence_lines": 5
+    },
+    {
+      "page": 39,
+      "title": "顶部导航栏标题",
+      "text": "文字规范\nModule\nName Module Name\n顶部导航栏标题\n54pX\n18pt\n9:41\n三小\n<\n快盈宝\n活期理财•每日计息•随取随用\n总资产（元）◎\n5255.70\n最新收益\n+0.91\n累计收益\n56.00\n零钱储蓄\n7日年化⑦\n2.3456%\n转出\n转入\n*购买快盈宝即为购买创金合信货币市场基金A\n5 大额转账\n无资金限额，即时到账〉",
+      "characters": 179,
+      "line_count": 25,
+      "low_confidence_lines": 10
+    },
+    {
+      "page": 40,
+      "title": "详情页标题示例一",
+      "text": "文字规范\nModule\nName Module Name\n9:41\n•小\n详情页标题\n54px\n18pt\n¥800.00\n¥1200.00\n6折\n已成团1299件\nMOMO老莫同学让你无可挑剔 羊羔毛格\n纹领军绿色外套\n支持分期低至20.17元/期\n退货包运费",
+      "characters": 130,
+      "line_count": 16,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 41,
+      "title": "详情页标题示例二",
+      "text": "文字规范\nModule\nName Module Name\n9:41\n•小\n详情页标题\n54px\n18pt\n¥800.00\n¥1200.00\n6折\n已成团1299件\nMOMO老莫同学让你无可挑剔 羊羔毛格\n纹领军绿色外套\n支持分期低至20.17元/期\n退货包运费",
+      "characters": 130,
+      "line_count": 16,
+      "low_confidence_lines": 4
+    },
+    {
+      "page": 42,
+      "title": "小标题与正文",
+      "text": "Module\n文字规范 Nane Wodule Name\n22:36\n• 微信\n个\n充电\n搜索目的地和充电站\n悦充储值卡\n买卡即送小熊\n点击了解详情\n小标题和正文\n39-45px\n13-16pt\n我的家桩\n充电地图\n长途规划\n充电卡包\n附近电站\n上海红星美凯龙沪南路店充电站\n停车优惠 支持扫码 特来电\n•\n充电记录\nT 筛选\n2.90km\n不想秃头\n西安，工业设计\n最近头发一把一把地掉，我还年轻，我不想秃头，\n呜呜呜，有没有和我一样遭遇的姐妹们⋯\n5567\n876\nC 177\n不想加班\n西安•北雷村村花\n最近看到几张好看的壁纸，给大家分享一下，想要\n的话可以私信我原图\n点赞\n评论\nC 转发\n我晒干了沉默\n深圳•打工人\n不同配色下的优质头像，想要的话私信我原图哦～\n首页\n社区\n消息\n我的",
+      "characters": 347,
+      "line_count": 45,
+      "low_confidence_lines": 14
+    },
+    {
+      "page": 43,
+      "title": "辅助提示与徽标文字",
+      "text": "n7\n文字规范\nModule\nName Module Name\n辅助性提示文字\n徽标文字\n33-36px\n11-12pt\n汽车之家\n17:28\n广场\n1 车友圈\nALL'\n全部论坛\n3更新\n奥迪A7L\n热门话题\n#这车真是Nice 热\n＃给老婆买什么车？新\n#提车最开心\n人气活动\n开车吧！庆子\n李国庆跨界侃车\n我说我车\n晒感受贏iPhone13..\nP 推荐\n颜值\n奥迪Q5/Q5L\n旅行线路征集\niphone 13等豪礼..\n热门活动\n天天豪礼拿不停\n用车\n《开车吧！庆子！》加长\n版：福利加码！揭秘九球\n汉\n唐/\n140.6万人阅读\n125.5万人阅读\n189.8万人阅读\n旅行\n#POP-UP否骊美不馆\n一起来办展呀！直到春暖花开～六\n来自圈子：一起看展去\n4人已参与．66天后结束\n#在家也要好看69\n最近大家应该都需要宅在家，有空可以把我…\n来自圈子：行走的首饰种草机\n35天后结束\n#旅途中的陌生人\n如果说，现在这个时候还能让我感受到生命…\n来自圈子：旅人的纯真博物馆\n11人已参与．21天后结束\n#大功告成啦\n拍下大功告成的一瞬间，叉腰自豪仰天笑！\n来自圈子：拼搭玩具迷\n#宅家元气早餐\n开始宅家办公了吗？用早餐开启元气的一…\n来自圈子：今天吃早餐了吗\n1人已参与．长期有效\n9人已参与．15天后结束\n#我现在超想去的餐厅",
+      "characters": 569,
+      "line_count": 62,
+      "low_confidence_lines": 24
+    },
+    {
+      "page": 44,
+      "title": "底部导航栏文字",
+      "text": "文字规范\nModule\nName Module Name\n底部导航栏文字\n30px\n10pt\n1\n白酒股高开低走领跌两市 爆\n招商中证白酒指数分级基金A -3.57%\n实时估算\n2\n你认为限电限产对股市有影响吗 热\n有\n没有\n3\n招商中证白酒指数分级基 新\n招商中证白酒指数分级基金A -3.57%\n查看更多〉\n创宝\n发布了98个作品\n存钱也有“套路”？银行职员透露：聪明\n人存款，都选择这4种方式\n前言：大多数人到银行存钱时，会直接•\n曰\nG\n百条\n首页\n理财\n分期\n花生社区\n我的",
+      "characters": 242,
+      "line_count": 31,
+      "low_confidence_lines": 13
+    },
+    {
+      "page": 45,
+      "title": "输入提示文字",
+      "text": "文字规范\nModule\nName Module Name\n输入提示文字\n39-48px\n13-16pt\n9:41\n社区、\n关注\n发现\nQ. 引导搜索的文案\n圈子\n秦勉侃财经：白酒股高开低走领跌两市\nX\n理财牛人〉\n“百万牛人带你一起理财”\n粉丝 16W\n金融百科>\n“金融知识百科全书”\n词条数 12456\n热门话题\n热门直播 热门圈子\n1\n白酒股高开低走领跌两市 爆\n招商中证白酒指数分级基金A -3.57%\n实时估算",
+      "characters": 210,
+      "line_count": 26,
+      "low_confidence_lines": 12
+    },
+    {
+      "page": 46,
+      "title": "功能入口文字",
+      "text": "文字规范\nModule\nName Module Name\n功能入口文字\n36-42px\n12-14pt\n9:41\n（ 飞行记录超过90.4%，\n冚\n机票 用车\n酒店\n保险 更多\n《国航CA1683 2020-09-18\n剩余36天出发\n19:15\n北京首都T2\n- 开始登机\n21:25\n上海虹桥T2\n待定\n登机口\n87%\n值机完成度\n正餐\n餐食\n• 前序MU1010已起飞，预计地方08:00到达，\n座位号36D\n电子登机牌\n波音737 经济舱D 值机柜台：A/B",
+      "characters": 233,
+      "line_count": 29,
+      "low_confidence_lines": 12
+    },
+    {
+      "page": 47,
+      "title": "分段选择控件文字",
+      "text": "文字规范\nModule\nName Module Name\n分段选择控件文字\n45-51px\n15-17pt\n18:017\nQ\n七月去哪\n：！4G\nCD\n攻略\n订酒店\n机票火车票\n8-8折\n神券，\n去旅行\n游记\n正在旅行 推荐 视频 国内 国外 带娃旅行 海\n热门玩法\n七月去哪\n自驾游\n毕业旅行\n117.3万人正在围观\n149.3万人正在⋯\n22.3万人正在围观",
+      "characters": 181,
+      "line_count": 26,
+      "low_confidence_lines": 9
+    },
+    {
+      "page": 48,
+      "title": "低保真原型的黑白灰表达",
+      "text": "低保真原型图模块背景或元素\n一般采用黑白灰三种颜色\n•页面背景一般为白色或者浅灰色，页面中如有重点凸显的内\n容，如字体元素颜色颜色加重，按钮或者某个模块深色填充\n。图片和icon可以在色块上直接文字说明\n9:41\n推荐 歌单 直播 电台\n试试搜索“你不爱我”\n猜你喜\n每日推\n新歌打榜\n国王和乞丐\n华晨宇\n国王和乞丐\n华晨宇\n国王和乞丐\n华晨宇\n超热歌单\n粵语的世界\n千千阙歌\n1\n杨千燁\n2干干阙歌\n杨千庫\n③干干阙歌\n杨干缂\n首页\n首页\n分类歌\n播放233\n粵语的世界\n千千阙歌\n杨干燁\n2\n千千阙歌\n柄干燁\n3干干阙歌\n杨干燁\n首贞\n超值会\n国王和乞丐\n华晨宇\n国王和乞丐〔攝方|\n华晨宇\n国王和乞丐〔捌\n华晨宇\n干\n干\n首页",
+      "characters": 316,
+      "line_count": 49,
+      "low_confidence_lines": 28
+    }
+  ]
+}
