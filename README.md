@@ -1,48 +1,23 @@
 # GPT- 聊天资料库
 
-**最近同步：2026-11-27。** [249 段聊天的同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [附件清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md)
+ChatGPT、Codex、Grok 与豆包的聊天、项目和附件资料。最近整理：**2026-11-28**。
 
-ChatGPT、Codex、Grok 与豆包的聊天原文、项目资料和附件。
+[从这里开始查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E4%BB%8E%E8%BF%99%E9%87%8C%E5%BC%80%E5%A7%8B.md) · [本轮补录与整理结果](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-28-%E4%BA%8C%E6%AC%A1%E6%95%B4%E7%90%86%E4%B8%8E%E8%A1%A5%E5%BD%95.md)
 
-导航与可读取聊天已更新至 **2026-11-27**。本轮核查 **249 段**活跃及已归档聊天，补入文字和可取得附件。两条长回复、一个历史分页及部分附件原件仍有缺口，详见上方同步清单。
-
-## 从这里查找
-
-| 你想找什么 | 入口 |
+| 查看目的 | 入口 |
 |---|---|
-| 某个项目的需求、过程与资料 | [项目资料导航](导航/项目导航.md) |
-| 设计、学习、AI 或其他主题的聊天 | [聊天主题索引](导航/主题索引.md) |
-| 整个仓库讲了哪些内容 | [仓库内容总览](仓库内容总览.md) |
-| 补录、历史版本、缺失附件的含义 | [归档范围与版本说明](导航/归档说明.md) |
+| 找六只脚、嗨回收、毕业设计等项目内容 | [项目与主题分组](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%88%86%E7%BB%84%E7%9B%AE%E5%BD%95.md) · [项目内容概况](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%AF%BC%E8%88%AA.md) |
+| 按聊天标题找原文、补录与历史版本 | [全部聊天目录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%85%A8%E9%83%A8%E8%81%8A%E5%A4%A9%E7%9B%AE%E5%BD%95.md) |
+| 逐段查看长文件 | [分段阅读总表](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%88%86%E6%AE%B5%E9%98%85%E8%AF%BB/README.md) |
+| 查明仍缺哪些内容 | [待补齐清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%BE%85%E8%A1%A5%E9%BD%90%E6%B8%85%E5%8D%95.md) |
+| 找图片、SVG 和课件 | [附件核对清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md) · [大课件恢复](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%A4%A7%E9%99%84%E4%BB%B6%E6%81%A2%E5%A4%8D%E8%AF%B4%E6%98%8E.md) |
 
-## 常用项目
+目录收录 **307 个当前或历史会话入口**。其中 250 个有读取索引，另外 57 个仅能查阅仓库历史备份。**43 份长原文已拆为 111 段，每段不超过 12,000 字符**；分段属于阅读副本，不代表取得了原本缺失的余文。
 
-- [六只脚改版、听野视觉与图标](导航/项目导航.md#六只脚改版与听野视觉探索)
-- [手机与智能眼镜毕业设计](导航/项目导航.md#毕业设计)
-- [蔚来校园课程项目](导航/项目导航.md#蔚来校园课程项目)
-- [个人作品集官网](导航/项目导航.md#个人作品集官网)
-- [新像素第二阶段选题](导航/项目导航.md#新像素第二阶段选题)
-- [个人发展与设计学习](导航/项目导航.md#个人发展与设计学习)
+## 按来源浏览
 
-## 按聊天来源浏览
+[ChatGPT](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/README.md) · [Codex](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/README.md) · [Grok](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Grok/README.md) · [豆包](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%B1%86%E5%8C%85/README.md)
 
-| 来源 | 入口 |
-|---|---|
-| GPT | [ChatGPT 聊天与项目](ChatGPT/README.md) · [Codex 工作记录与项目](Codex/README.md) |
-| Grok | [合并原文、分段索引与图片](Grok/README.md) |
-| 豆包 | [作品集官网需求与摘要](豆包/README.md) |
+## 历史归档与说明
 
-## 最近入库记录
-
-- [2026年11月27日 ChatGPT 与 Codex 同步清单](GPT/2026-11-27-全量同步清单.md)
-- [附件原件与缺口](GPT/2026-11-27-附件核对清单.md) · [大课件分卷恢复](导航/大附件恢复说明.md)
-
-- [2026年11月22日 ChatGPT 与 Codex 分类更新](GPT/2026-11-22-分类更新.md)
-- [2026年11月21日 ChatGPT 增量](ChatGPT/最近/2026-11-21-增量归档入口.md)
-- [Grok 11月16日至21日合并记录](Grok/README.md)
-
-## 原文与历史导航
-
-正文和附件仍在原来的来源与项目目录。相同会话的历史版本在主题索引中关联；较新的补录需要与原正文一起阅读。
-
-[ChatGPT 历史时间总览](ChatGPT/最近/2026-11-15-聊天时间总览.md) · [Codex 历史时间总览](Codex/最近/2026-11-15-聊天时间总览.md) · [旧版主题摘要](内容主题导览.md) · [整理前首页](导航/历史首页.md)
+[上一轮同步清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [仓库内容总览](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E4%BB%93%E5%BA%93%E5%86%85%E5%AE%B9%E6%80%BB%E8%A7%88.md) · [归档范围与版本说明](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%BD%92%E6%A1%A3%E8%AF%B4%E6%98%8E.md) · [主题索引](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E4%B8%BB%E9%A2%98%E7%B4%A2%E5%BC%95.md) · [项目交接资料](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E4%BA%A4%E6%8E%A5%E8%B5%84%E6%96%99.md)

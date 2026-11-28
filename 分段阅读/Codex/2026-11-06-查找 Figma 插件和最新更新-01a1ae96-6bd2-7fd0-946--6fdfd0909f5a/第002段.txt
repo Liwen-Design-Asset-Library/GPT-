@@ -1,0 +1,59 @@
+消息编号：`msg_00c851128f231855016af71be93e4087d08263ef5ade0756ee`；回合编号：`01a1d544-9855-7563-8b65-2b8ef02be040`；2026-11-13 22:16:44（北京时间）
+
+~~~text
+今日 Figma 简报：
+
+- **官方状态**：未发现 11 月 12–13 日新增的产品发布；Figma 各项服务（包括 Agent、Design、Make、MCP 与插件）目前正常运行。[Figma 状态页](https://status.figma.com/)
+- **今日插件推荐：TokensBrücke**：适合需要让设计令牌和代码同步的团队。它能把 Figma Variables 与 Styles 导入/导出为符合 DTCG 2025.10 的 Design Tokens JSON，也支持反向导回 Variables。[项目说明](https://github.com/tokens-bruecke/figma-plugin)
+- **适用场景**：若你在设计侧维护变量、开发侧使用 JSON Token，这是比手工复制颜色和间距更可靠的交接方式。
+
+<heartbeat>
+  <automation_id>figam-figam</automation_id>
+  <decision>NOTIFY</decision>
+  <message>今日暂无新产品发布；Figma 服务正常，已推荐设计令牌同步插件。</message>
+</heartbeat>
+~~~
+
+### 27. 用户
+
+消息编号：`01a1d7fa-5953-7443-a776-939c0ec8a8a7`；回合编号：`01a1d7fa-5296-7243-b763-ca0227596dd7`；2026-11-14 10:54:29（北京时间）
+
+~~~text
+<heartbeat>
+  <automation_id>figam-figam</automation_id>
+  <current_time_iso>2026-11-14T02:54:29.011Z</current_time_iso>
+  <instructions>
+figam插件推荐，以及figam的最新更新消息
+  </instructions>
+</heartbeat>
+~~~
+
+### 28. 助手 · commentary
+
+消息编号：`msg_0750ae873cab9ae2016af7cd6bcbd087d0aacfc34dc8538369`；回合编号：`01a1d7fa-5296-7243-b763-ca0227596dd7`；2026-11-14 10:54:29（北京时间）
+
+~~~text
+我正在核验今天的 Figma 产品动态，并筛选一个新方向的插件推荐。
+~~~
+
+### 29. 助手 · final_answer
+
+消息编号：`msg_00c851128f231855016af7d18590d887d0855565c762d81030`；回合编号：`01a1d7fa-5296-7243-b763-ca0227596dd7`；2026-11-14 10:54:29（北京时间）
+
+~~~text
+今日 Figma 简报：
+
+- **官方状态**：未发现 11 月 13–14 日新增的官方产品发布。
+- **今日插件推荐：Contrast（WillowTree）**：免费检查选中图层或整页文本的 WCAG AA/AAA 对比度，支持自动识别背景、整页扫描，并提供 APCA 测试功能；适合在设计评审或开发交付前快速排查可访问性问题。[插件介绍](https://htrd.org/tools/contrast)
+- **补充**：Figma 自身也支持增强对比度界面模式，可在 Preferences → Accessibility settings 中设置。[官方说明](https://help.figma.com/hc/en-us/articles/5576781786647-Change-themes-in-Figma)
+
+<heartbeat>
+  <automation_id>figam-figam</automation_id>
+  <decision>NOTIFY</decision>
+  <message>今日暂无新增官方发布；已推荐对比度与无障碍检查插件。</message>
+</heartbeat>
+~~~
+
+## 附件与交付物
+
+- [附件逐项核查清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/2026-11-14-%E9%99%84%E4%BB%B6%E6%A0%B8%E6%9F%A5%E6%B8%85%E5%8D%95.md)：该来源共有 0 条未取得原件的路径或占位引用。相同文件在不同消息中的引用可能重复，不能把引用条数当作独立原件数。
