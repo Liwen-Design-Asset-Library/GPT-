@@ -1504,8 +1504,14 @@
       "files": [
         {
           "path": "ChatGPT/最近/近30天/2026-11-28-设计头像-6b098f26-9c58-83ec-a88e-8f853e4ab48e-聊天记录.md",
-          "source_blob_sha": null,
+          "source_blob_sha": "4b0fd729a28c714f31a0c766d26fd6b2102f156b",
           "characters": 766,
+          "segmented_entry": null
+        },
+        {
+          "path": "ChatGPT/最近/近30天/2026-11-28-设计头像-6b098f26-9c58-83ec-a88e-8f853e4ab48e-复核补录.md",
+          "source_blob_sha": "624653ea0fc4ec3bf48d2b422ae3874376300a04",
+          "characters": 1472,
           "segmented_entry": null
         }
       ]
@@ -2992,6 +2998,12 @@
           "source_blob_sha": "38c0770885c73f8ead721dc610c3faaacc5a4376",
           "characters": 60255,
           "segmented_entry": "分段阅读/ChatGPT/2026-11-27-App排版建议-6b07acda-3d7c-83ec-af57-a565f4d--38c0770885c7/README.md"
+        },
+        {
+          "path": "ChatGPT/项目/新像素学习第二阶段/聊天记录/2026-11-28-App排版建议-6b07acda-3d7c-83ec-af57-a565f4dcc0d6-复核补录.md",
+          "source_blob_sha": "de7abf7c074da5550745e01f5f9c360ca584cae4",
+          "characters": 21511,
+          "segmented_entry": "分段阅读/ChatGPT/2026-11-28-App排版建议--de7abf7c074d/README.md"
         }
       ]
     },
@@ -3835,6 +3847,12 @@
           "source_blob_sha": "ca934e71cdb0e244288a35624a2a615f548e19b7",
           "characters": 7751,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-查找 Figma 插件和最新figma功能-01a1ae96-6bd2-7fd0-9461-6b0f4dde59c5-复核补录.md",
+          "source_blob_sha": "6eb0868bf430a0d02562075248c58863a3ae72d1",
+          "characters": 1415,
+          "segmented_entry": null
         }
       ]
     },
@@ -3853,8 +3871,14 @@
         },
         {
           "path": "Codex/最近/近30天/2026-11-28-查找 GPT 和 Codex 聊天归档库-01a21d16-3893-73e2-848f-d2a9ecbb5102-补录.md",
-          "source_blob_sha": null,
+          "source_blob_sha": "616d17a23452477c94b1b93860b21a1c79715578",
           "characters": 1829,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/最近/近30天/2026-11-28-查找 GPT 和 Codex 聊天归档库-01a21d16-3893-73e2-848f-d2a9ecbb5102-复核补录.md",
+          "source_blob_sha": "a0e9f8293c6b7d226fd8d5ebef588959d6fc11ac",
+          "characters": 4395,
           "segmented_entry": null
         }
       ]
@@ -3997,6 +4021,12 @@
           "source_blob_sha": "bc19637528af0718eea0339fb3569181bb6f6e16",
           "characters": 7287,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-创建每日顶级设计案例雷达，-01a1c36d-81ee-7641-a55b-1006dea45374-复核补录.md",
+          "source_blob_sha": "28e9678ff2af6a4279970a9dbfa153ed769bd786",
+          "characters": 1367,
+          "segmented_entry": null
         }
       ]
     },
@@ -4029,6 +4059,12 @@
           "path": "Codex/置顶定时任务/聊天记录/2026-11-27-大厂设计方法论每日一课-01a1c36d-afbb-7cb2-884c-45cbca3eb5ec-补录.md",
           "source_blob_sha": "c712045dfbe3f007542f7b356f4374d72f9b0138",
           "characters": 7057,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-大厂设计方法论每日一课-01a1c36d-afbb-7cb2-884c-45cbca3eb5ec-复核补录.md",
+          "source_blob_sha": "5dc43ed2a5f6804ccdea21d6efd620ed325b2751",
+          "characters": 1489,
           "segmented_entry": null
         }
       ]
@@ -4182,6 +4218,12 @@
           "path": "Codex/项目/新像素二阶段/聊天记录/2026-11-27-绘制 Figma 低保真页面-6b094fe1-8c7c-83ec-b589-72bc7cd54089-聊天记录.md",
           "source_blob_sha": "124b452687dfdd8d5fa4ab687ddf8468389170c0",
           "characters": 12256,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/项目/新像素二阶段/聊天记录/2026-11-28-绘制 Figma 低保真页面-6b094fe1-8c7c-83ec-b589-72bc7cd54089-复核补录.md",
+          "source_blob_sha": "15908f541bdf8d7d81afa1e6b7db7c144d47b5e5",
+          "characters": 1570,
           "segmented_entry": null
         }
       ]
@@ -4372,6 +4414,12 @@
           "source_blob_sha": "b0181dbcd1d0aa69a0608ff33e68b2eb0ccfdcce",
           "characters": 6226,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-了解国内大厂 UI-UX 工作流程-01a1c36b-9e2d-7550-85c1-4846e9492b3d-复核补录.md",
+          "source_blob_sha": "dcb518bb3e4d5c41160a236980ed8bc086fb6ffa",
+          "characters": 1213,
+          "segmented_entry": null
         }
       ]
     },
@@ -4455,6 +4503,12 @@
           "path": "Codex/最近/近30天/2026-11-27-每天推荐三个优秀HTML作品集-01a1e26d-b245-76e2-91d3-3dbd78903d59-补录.md",
           "source_blob_sha": "5674a53100ba9763d5af5a1c8562d3a49f4e0a3b",
           "characters": 7644,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/最近/近30天/2026-11-28-每天推荐三个优秀HTML作品集-01a1e26d-b245-76e2-91d3-3dbd78903d59-复核补录.md",
+          "source_blob_sha": "c3c38e443fe4c9790bd85d6d6f23d70d8b0863cc",
+          "characters": 1422,
           "segmented_entry": null
         }
       ]
@@ -4753,6 +4807,12 @@
           "source_blob_sha": "24dbf96b37906af87bd68b175b1ede47c46edd37",
           "characters": 6576,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-梳理侧端 AI 趋势与设计师适配-01a1e6c2-bfe3-7a80-8adc-725750344c1e-复核补录.md",
+          "source_blob_sha": "1eae40690918a089c732ef36c453b709034ebf65",
+          "characters": 1385,
+          "segmented_entry": null
         }
       ]
     },
@@ -4873,6 +4933,12 @@
           "source_blob_sha": "13e7ebb7c7fda9a4973000a21d44577b30addadd",
           "characters": 7758,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-梳理用户体验设计师职业发展趋势（侧重成长路径与转型方向）-01a1c36c-d28c-7651-91b0-b4749b68d63e-复核补录.md",
+          "source_blob_sha": "ae0e6d4652ad85d862a366e3741e249fdcfb5e8f",
+          "characters": 1383,
+          "segmented_entry": null
         }
       ]
     },
@@ -4906,6 +4972,12 @@
           "source_blob_sha": "fa3b5be98a30b1963b47bafd9e2b52fed464652a",
           "characters": 5851,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-梳理AI时代UI-UX设计师能力-01a1ae9c-102b-7463-b3a6-ad9a017be712-复核补录.md",
+          "source_blob_sha": "10abf93c311544e0dc30a71d5cb9efe394055d0b",
+          "characters": 915,
+          "segmented_entry": null
         }
       ]
     },
@@ -4938,6 +5010,12 @@
           "path": "Codex/置顶定时任务/聊天记录/2026-11-27-梳理UI_UX未来发展方向-01a1ae9c-bbf0-73b2-8a9f-6c193744ff4f-补录.md",
           "source_blob_sha": "8623f07929be74e3f6372029ee584aa8deb58c60",
           "characters": 8389,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-梳理UI-UX未来发展方向-01a1ae9c-bbf0-73b2-8a9f-6c193744ff4f-复核补录.md",
+          "source_blob_sha": "ee2fb539953c5fdebad9a2b626e6eaaaccff5815",
+          "characters": 1686,
           "segmented_entry": null
         }
       ]
@@ -5055,6 +5133,12 @@
           "path": "Codex/置顶定时任务/聊天记录/2026-11-27-未来人机交互趋势雷达-01a1c36d-02a7-7083-a0dc-7222b4ca1782-补录.md",
           "source_blob_sha": "d6071852bc4f4572cdd5fad27f9c639da35dca65",
           "characters": 5722,
+          "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-未来人机交互趋势雷达-01a1c36d-02a7-7083-a0dc-7222b4ca1782-复核补录.md",
+          "source_blob_sha": "2e52c684b114e42dcd73ade6346ad195f1af3575",
+          "characters": 1237,
           "segmented_entry": null
         }
       ]
@@ -5362,6 +5446,12 @@
           "source_blob_sha": "607250e0d8a0e772243e247d176ea2eb8b0ae768",
           "characters": 6159,
           "segmented_entry": null
+        },
+        {
+          "path": "Codex/置顶定时任务/聊天记录/2026-11-28-AI × 设计工作流雷达-01a1c36c-5fc0-7720-9369-87f30806f93a-复核补录.md",
+          "source_blob_sha": "ff993a1fb6199fde5f4f255790ca98c19fe6c9bd",
+          "characters": 1298,
+          "segmented_entry": null
         }
       ]
     },
@@ -5519,5 +5609,6 @@
       "path": "ChatGPT/项目/新像素学习第一阶段/聊天记录/2026-11-16-六只脚App改版-信息架构与低保真规划-用户粘贴全文.txt",
       "title": "2026-11-16-六只脚App改版-信息架构与低保真规划-用户粘贴全文.txt"
     }
-  ]
+  ],
+  "snapshot_at": "2026-11-28 14:55（北京时间）"
 }

@@ -2,7 +2,7 @@
 
 ChatGPT、Codex、Grok 与豆包的聊天、项目和附件资料。最近整理：**2026-11-28**。
 
-[从这里开始查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E4%BB%8E%E8%BF%99%E9%87%8C%E5%BC%80%E5%A7%8B.md) · [本轮补录与整理结果](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-28-%E4%BA%8C%E6%AC%A1%E6%95%B4%E7%90%86%E4%B8%8E%E8%A1%A5%E5%BD%95.md)
+[从这里开始查看](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E4%BB%8E%E8%BF%99%E9%87%8C%E5%BC%80%E5%A7%8B.md) · [最新复核与补传结果](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-28-%E5%A4%8D%E6%A0%B8%E4%B8%8E%E8%A1%A5%E4%BC%A0%E6%B8%85%E5%8D%95.md)
 
 | 查看目的 | 入口 |
 |---|---|
@@ -10,13 +10,15 @@ ChatGPT、Codex、Grok 与豆包的聊天、项目和附件资料。最近整理
 | 按聊天标题找原文、补录与历史版本 | [全部聊天目录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%85%A8%E9%83%A8%E8%81%8A%E5%A4%A9%E7%9B%AE%E5%BD%95.md) |
 | 逐段查看长文件 | [分段阅读总表](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%88%86%E6%AE%B5%E9%98%85%E8%AF%BB/README.md) |
 | 查明仍缺哪些内容 | [待补齐清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%BE%85%E8%A1%A5%E9%BD%90%E6%B8%85%E5%8D%95.md) |
-| 找图片、SVG 和课件 | [附件核对清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md) · [大课件恢复](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%A4%A7%E9%99%84%E4%BB%B6%E6%81%A2%E5%A4%8D%E8%AF%B4%E6%98%8E.md) |
+| 找图片、SVG 和课件 | [新增图片清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-28-%E5%A4%8D%E6%A0%B8%E9%99%84%E4%BB%B6%E6%B8%85%E5%8D%95.md) · [历史附件核对](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md) · [大课件恢复](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E5%A4%A7%E9%99%84%E4%BB%B6%E6%81%A2%E5%A4%8D%E8%AF%B4%E6%98%8E.md) |
 
-目录收录 **307 个当前或历史会话入口**。其中 250 个有读取索引，另外 57 个仅能查阅仓库历史备份。**43 份长原文已拆为 111 段，每段不超过 12,000 字符**；分段属于阅读副本，不代表取得了原本缺失的余文。
+目录收录 **307 个当前或历史会话入口**。其中 250 个有读取索引，另外 57 个仅能查阅仓库历史备份。**44 份长原文已拆为 113 段，每段不超过 12,000 字符**；分段属于阅读副本，不代表取得了原本缺失的余文。
 
 ## 按来源浏览
 
 [ChatGPT](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/README.md) · [Codex](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/README.md) · [Grok](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Grok/README.md) · [豆包](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E8%B1%86%E5%8C%85/README.md)
+
+最近一次复核补入 **63 条消息、8 张图片**，累计消息索引为 **2,802 条**。本轮未发现未进入目录的新会话；仍有来源缺口，详见清单。
 
 ## 历史归档与说明
 
