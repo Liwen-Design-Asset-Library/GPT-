@@ -1,0 +1,139 @@
+image_group{"query":["material commodity purchase price trend analysis detail dashboard supplier price comparison multi line chart AI insights enterprise SaaS UI"],"aspect_ratio":"4:3","layout":"carousel","num_per_query":1}
+
+**06｜物料价格分析详情**
+
+- 单个物料历史价格走势
+- 不同供应商报价对比
+- 历史最低与最高价格
+- 采购记录明细
+- AI 采购价格分析建议
+
+展示数据下钻、辅助决策及 AI 与业务结合的能力。
+
+# 三、两个核心流程怎么设计？
+
+## 流程一：采购订单履约跟踪
+
+解决采购员不知道订单执行到哪个阶段、是否延期、是否完成到货的问题。
+
+采购订单详情中的业务进度组件示意
+
+---
+
+采购数量
+
+# 1,200
+
+已到货
+
+# 864
+
+到货完成率
+
+# 72%
+
+示例数据
+
+交互主线：采购订单跟踪列表 → 筛选异常或未完成订单 → 查看订单详情 → 跟踪到货及质检入库情况。
+
+## 流程二：采购成本与价格分析
+
+解决采购员无法直观了解历史采购价格、供应商价格差异以及采购成本变化的问题。
+
+### 物料采购价格走势
+
+示例数据 · 元/件
+
+平均采购价
+
+# ¥128
+
+环比变化
+
+# \-5.2%
+
+最低采购价
+
+# ¥116
+
+genui{"charts_widget_v2":{"content":{"chartType":"line","xKey":"month","series":[{"dataKey":"a","label":"\u4f9b\u5e94\u5546 A","valuePrefix":"\u00a5"},{"dataKey":"b","label":"\u4f9b\u5e94\u5546 B","valuePrefix":"\u00a5"},{"dataKey":"c","label":"\u4f9b\u5e94\u5546 C","valuePrefix":"\u00a5"}],"data":[{"month":"7\u6708","a":138,"b":147,"c":132},{"month":"8\u6708","a":142,"b":141,"c":136},{"month":"9\u6708","a":135,"b":145,"c":129},{"month":"10\u6708","a":132,"b":139,"c":124},{"month":"11\u6708","a":128,"b":135,"c":120},{"month":"12\u6708","a":124,"b":130,"c":116}]}}}
+
+---
+
+#### 供应商最新采购价格对比
+genui{"charts_widget_v2":{"content":{"chartType":"bar","xKey":"name","series":[{"dataKey":"price","label":"\u91c7\u8d2d\u5355\u4ef7","valuePrefix":"\u00a5"}],"data":[{"name":"\u4f9b\u5e94\u5546 A","price":124},{"name":"\u4f9b\u5e94\u5546 B","price":130},{"name":"\u4f9b\u5e94\u5546 C","price":116}]}}}
+
+---
+
+**AI 智能分析**
+
+供应商 C 的近期采购价格较低，建议结合交付及时率、质量合格率和采购数量进一步评估。
+
+交互主线：采购价格分析 → 筛选物料 → 查看价格分析详情 → 对比供应商 → 辅助采购决策。
+
+# 四、六张界面的视觉差异
+
+| 界面 | 主要布局形式 | 核心视觉元素 |
+|--------|--------|--------|
+| ERP 首页 | Dashboard 仪表盘 | 指标卡、折线图、柱状图 |
+| AI 智能体广场 | Gallery 卡片网格 | 智能体图标、分类、卡片 |
+| 采购订单跟踪 | Table 列表 | 状态标签、进度条、统计卡 |
+| 采购订单详情 | Detail 详情页 | 流程图、时间轴、明细 |
+| 采购价格分析 | Analytics 分析看板 | 柱状图、趋势图、排名 |
+| 物料价格分析详情 | Drill-down 数据下钻 | 多折线图、对比图、AI 分析 |
+
+这样六张界面能够体现六种不同的页面设计方式，而不是重复展示表格。
+
+# 五、最终确定的功能架构
+
+**AI 智能 ERP 管理系统**
+
+```svg
+<svg viewBox="0 0 320 28" width="100%" height="28px" xmlns="http://www.w3.org/2000/svg"><path d="M160 0 V12 M53 12 H267 M53 12 V28 M160 12 V28 M267 12 V28" stroke="#94a3b8" fill="none" /></svg>
+```
+
+**首页**
+
+01 工作台
+
+**AI 中心**
+
+02 智能体广场
+
+**采购管理**
+
+核心业务模块
+
+**采购履约跟踪**
+
+---
+
+03 采购订单跟踪
+
+04 采购订单详情
+
+**采购价格分析**
+
+---
+
+05 采购价格分析
+
+06 物料价格分析详情
+
+需要注意，第二个流程严格来说属于**数据分析与决策任务流**，而不是采购单据审批流程。如果老师要求必须做两个可执行的业务操作流程，那么第二个流程应替换成「采购订单列表 → 新建采购订单」。
+
+上述详情页和 AI 分析功能是我基于你提供的金蝶架构提出的扩展设计，并非原图已经确认存在的功能。
+
+**综合视觉效果与就业竞争力，我首选采购订单跟踪＋采购价格分析。** 既能展示企业级复杂业务交互，也能展示数据可视化和 AI 产品设计能力。
+~~~~
+
+## 本轮附件
+
+- [image.webp](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/12d191c00584-image.webp) · 25244 字节 · SHA-256 `b484e3c9217a481b7489f5ce06854f6687b3187ec28ea9e83519582881163f6d`
+- [B端竞品查询渠道.pdf](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/510e393c9dc3-B%E7%AB%AF%E7%AB%9E%E5%93%81%E6%9F%A5%E8%AF%A2%E6%B8%A0%E9%81%93.pdf) · 621397 字节 · SHA-256 `64250a83e030bfd6bb7ec3f2b1802635c44bc1c5e2e3103ab8b361fc8b75da75`
+- [B端产品选题流程.pdf](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/3dc5b635c23f-B%E7%AB%AF%E4%BA%A7%E5%93%81%E9%80%89%E9%A2%98%E6%B5%81%E7%A8%8B.pdf) · 966438 字节 · SHA-256 `04cb3a113d191d49939928188dcb817caefd1f01ee06ea5f218bd0cd50b43c43`
+- [如何梳理泳道图.pdf](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/ce444775af19-%E5%A6%82%E4%BD%95%E6%A2%B3%E7%90%86%E6%B3%B3%E9%81%93%E5%9B%BE.pdf) · 686690 字节 · SHA-256 `5ef5abebbd906e65905977b77f1d6dfd743fee82794f9b4f2d562b00fd0bcd64`
+- [工单处理流程泳道图.pdf](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/4b489f43ce24-%E5%B7%A5%E5%8D%95%E5%A4%84%E7%90%86%E6%B5%81%E7%A8%8B%E6%B3%B3%E9%81%93%E5%9B%BE.pdf) · 281013 字节 · SHA-256 `12bfb750dee98cb42cc635942d13bce9816b2dc120db3e63baeb84c487673312`
+- [B端-业务理解（第一天）.pdf](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/%E9%99%84%E4%BB%B6/2026-12-05/b89002d98658-B%E7%AB%AF-%E4%B8%9A%E5%8A%A1%E7%90%86%E8%A7%A3%EF%BC%88%E7%AC%AC%E4%B8%80%E5%A4%A9%EF%BC%89.pdf.parts/manifest.json)（分卷清单） · 26607495 字节 · SHA-256 `800d53ad4e95d6779bafe09a812b97c33a7becd8b2e2d3d0e05a3934ca6f7291`
+
+附件按来源会话归集；缺少逐条对应关系时不推断图片与消息顺序。分卷可用仓库的 `导航/恢复分卷附件.py` 恢复。

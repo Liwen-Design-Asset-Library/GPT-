@@ -1,0 +1,409 @@
+| 测试维度 | 观察内容 |
+|--------|--------|
+| 理解能力 | 有没有遗漏提示词要求 |
+| 设计审美 | 构图、色彩、视觉层级 |
+| 细节表现 | 材质、光影、造型 |
+| 文字生成 | 中英文是否准确 |
+| 可控性 | 修改后是否保留其他内容 |
+| 使用成本 | 每次生成消耗多少积分 |
+
+不要盲目认定某个模型永远最好。逐步建立属于自己的模型选用经验。
+
+## Day 03：参考图控制
+image_group{"query":["minimal 3d cartoon lynx mascot smooth vinyl toy character design","professional designer mascot moodboard blue orange color palette 3d character material references"],"aspect_ratio":"5:4","layout":"bento"}
+
+**学习节点：** Import Image（导入图片）、Prompt（提示词）、Image Model（生图模型）。
+
+练习步骤：
+
+1. 导入一张角色造型参考图。
+2. 导入一张材质参考图。
+3. 导入一张配色参考图。
+4. 将参考图和提示词连接至支持多图输入的模型。
+5. 明确每张参考图的作用。
+6. 修改其中一张参考图，观察结果变化。
+
+注意：不同模型支持的参考图数量和输入方式可能不同。
+
+第一阶段完成后，你就应该能够熟练搭建最基本的多模型、多参考图工作流。Figma 官方也将可见、可调整的节点式生成过程作为 Weave 的核心功能。citeturn639233search5turn639233search7
+
+# 第二阶段：精细化图像控制
+
+## Day 04：学习图像编辑与局部重绘
+image_group{"query":["AI image inpainting mask 3d mascot character editing workflow","3d mascot character design before after color and accessory modification"],"aspect_ratio":"5:4","layout":"bento"}
+
+今天开始学习如何修改图片，而不是每次不满意就重新生成。
+
+| 节点或功能 | 中文 | 学习内容 |
+|--------|--------|--------|
+| Painter | 绘制工具 | 绘制修改区域及蒙版 |
+| Mask By Text | 文字蒙版 | 通过文字识别指定区域 |
+| Image Edit | 图像编辑 | 根据指令修改图片 |
+| Crop | 裁剪 | 调整构图 |
+| Color Correction | 色彩校正 | 调整图像色彩 |
+
+官方文档确认 Weave 提供 Painter、Mask By Text、Crop 等专业编辑节点。citeturn945965search1turn945965search13
+
+\*\*实操作业：\*\*选择昨天生成的吉祥物，分别尝试修改眼睛、服装颜色、材质、配饰和背景，每次只改变一个变量。
+
+要求其他部分尽可能保持不变。
+
+## Day 05：学习专业图像处理
+
+image_group{"query":["orange 3d mascot isolated transparent background product render"],"aspect_ratio":"4:3","layout":"carousel","num_per_query":1}
+
+**Remove Background**
+
+去除背景
+
+image_group{"query":["AI image outpainting expand canvas landscape before after example"],"aspect_ratio":"4:3","layout":"carousel","num_per_query":1}
+
+**Outpaint**
+
+智能扩图
+
+image_group{"query":["AI image upscale low resolution high resolution comparison 3d rendering texture detail"],"aspect_ratio":"4:3","layout":"carousel","num_per_query":1}
+
+**Upscale**
+
+高清放大
+
+image_group{"query":["image color correction before after commercial product photography"],"aspect_ratio":"4:3","layout":"carousel","num_per_query":1}
+
+**Color Correction**
+
+色彩校正
+
+练习搭建下面这条工作流：
+
+```mermaid
+graph TD
+A[导入原始图片] --> B[去除背景]
+B --> C[色彩校正]
+C --> D[高清放大]
+D --> E[Export 导出]
+```
+
+完成后，保留这条工作流，以后所有需要处理的图片素材都可以尝试复用。
+
+## Day 06：学习提示词自动优化
+
+这一步非常适合你，因为你的英文基础相对薄弱。
+
+Figma Weave 官方提供 Prompt Enhancer（提示词增强）节点，用于优化图像和视频生成指令。citeturn945965search14
+
+如果使用支持自定义指令的 LLM 节点，可以尝试加入以下规则：
+
+:::writing{variant="standard" id="86251"}
+你是一名资深品牌视觉设计师和 AI 图像生成提示词专家。
+
+请将输入的中文设计需求转换为专业、准确、结构化的英文生图提示词。
+
+重点描述设计主体、造型特征、视觉风格、构图方式、色彩体系、材质质感、光影表现、使用场景及限制条件。
+
+严格保留原始设计意图，不得擅自添加与需求无关的视觉元素。
+
+仅输出最终英文提示词，不输出解释。
+:::
+
+这样你以后就可以用中文描述需求，再通过工作流自动生成英文提示词。
+
+---
+
+# 第三阶段：吉祥物 IP 专项设计
+
+## Day 07：吉祥物造型探索
+
+建议直接使用你的真实项目练习，例如六只脚的猞猁吉祥物「听野 TINGYE」，而不是随便找一个案例。
+
+image_group{"query":["minimal premium 3d vinyl toy lynx mascot character design orange scarf","futuristic cute lynx mascot wearing smart glasses 3d collectible character design","stylized lynx mascot character concept design sheet"],"aspect_ratio":"3:4","layout":"bento"}
+
+搭建完整的造型探索工作流：
+
+```mermaid
+graph TD
+A[品牌定位] --> D[设计提示词]
+B[造型参考图] --> E[生图模型]
+C[材质与色彩参考] --> E
+D --> E
+E --> F[方案 A]
+E --> G[方案 B]
+E --> H[方案 C]
+F --> I[人工筛选]
+G --> I
+H --> I
+```
+
+\*\*当天产出：\*\*三种造型方向，最终选择一个继续深化，并记录筛选理由。
+
+## Day 08：IP 三视图与角色一致性
+image_group{"query":["3d mascot character turnaround front side back orthographic character design sheet","vinyl toy mascot character consistent multiple angle views professional IP design"],"aspect_ratio":"16:9","layout":"bento"}
+
+将确定好的吉祥物作为固定参考图，再连接不同的提示词节点。
+
+| 节点名称 | 生成目标 |
+|--------|--------|
+| Front View | 正视图 |
+| Side View | 侧视图 |
+| Back View | 背视图 |
+| Three-quarter View | 四分之三视角 |
+| Close-up | 局部特写 |
+
+重点检查身体比例、脸部特征、配饰位置、色彩和材质是否保持一致。AI 生成的三视图不一定具有严格的几何一致性，需要人工校正。
+
+## Day 09：IP 动作与表情延展
+image_group{"query":["cute 3d mascot character expression sheet happy sad angry surprised consistent design","3d brand mascot character action poses running waving sitting jumping vinyl toy"],"aspect_ratio":"4:3","layout":"bento"}
+
+学习 Text Iterator（文本迭代器），尝试批量执行不同动作指令。
+
+例如输入：
+
+```text
+Waving hello
+Running forward
+Jumping happily
+Sitting down
+Giving a thumbs-up
+Looking surprised
+```
+
+固定同一张角色参考图，只改变动作或表情需求。
+
+\*\*当天产出：\*\*6 个动作、6 个表情，以及一套可以重复使用的角色延展工作流。
+
+---
+
+# 第四阶段：商业视觉设计
+
+## Day 10：海报设计
+image_group{"query":["premium graphic design commercial campaign mascot poster bold typography","minimal contemporary branding advertising poster 3d mascot blue orange"],"aspect_ratio":"3:4","layout":"bento"}
+
+将海报设计拆分为多个独立模块，而不是直接让 AI 生成一张包含所有内容的完整海报。
+
+```mermaid
+graph TD
+A[视觉设计 Brief] --> B[主视觉生成]
+A --> C[背景生成]
+A --> D[文案构思]
+B --> E[Compositor 合成]
+C --> E
+E --> F[Figma Design]
+D --> F
+F --> G[最终海报]
+```
+
+学习重点是 Compositor（合成节点）。它支持将不同媒体和图形放入分层合成流程，也提供局部编辑能力。citeturn945965search17
+
+最终的标题、正文、字体、网格、版式，建议在 Figma Design 中完成。
+
+## Day 11：Banner 与 H5 设计
+image_group{"query":["mobile H5 landing page promotional campaign 3d mascot graphic design","professional ecommerce banner design brand campaign multiple aspect ratio layouts"],"aspect_ratio":"4:3","layout":"bento"}
+
+使用统一的品牌主视觉，进行不同尺寸的商业应用延展。
+
+| 练习内容 | 示例画布尺寸 |
+|--------|--------|
+| 横版 Banner | 1200 × 400 |
+| 移动端 Banner | 750 × 320 |
+| 社交平台海报 | 1080 × 1350 |
+| H5 移动端 | 750 × 1334 |
+| 全屏宣传图 | 1080 × 1920 |
+
+这里的尺寸仅用于学习练习，不是统一行业标准，实际尺寸以项目需求为准。
+
+重点掌握同一套视觉元素如何适配不同尺寸，而不是让模型每次重新创造一种视觉风格。
+
+## Day 12：VI 手册设计
+image_group{"query":["professional visual identity brand guidelines manual logo grid color palette typography mascot","modern brand identity guidelines mockup mascot packaging stationery application presentation"],"aspect_ratio":"4:3","layout":"bento"}
+
+建议将 VI 手册分为基础系统与应用系统。
+
+| 基础系统 | 应用系统 |
+|--------|--------|
+| 品牌标志 | 手提袋 |
+| 品牌色彩 | 名片 |
+| 品牌字体 | 包装 |
+| 辅助图形 | 海报 |
+| 吉祥物规范 | Banner |
+| 标志使用规范 | 品牌周边 |
+
+Figma Weave 主要负责视觉探索、应用场景、材质渲染和 Mockup 生成；Figma Design 负责准确的标志、比例、色值、字体和 VI 手册排版。
+
+不要直接把 AI 生成的整本 VI 手册当成最终交付物。
+
+---
+
+# 第五阶段：专业工作流
+
+## Day 13：学习批量生成与工作流复用
+
+学习以下进阶节点：
+
+| 英文名称 | 中文含义 |
+|--------|--------|
+| Text Iterator | 文本迭代器 |
+| Image Iterator | 图片迭代器 |
+| Prompt Concatenator | 提示词拼接 |
+| Color Palette | 色彩提取 |
+| Compositor | 图像合成 |
+| Preview | 结果预览 |
+| Output | 工作流结果输出 |
+| Export | 文件导出 |
+
+将前几天建立的工作流整理成五套独立模板：
+
+这些模板才是你学习 Figma Weave 后最有价值的个人设计资产。
+
+## Day 14：学习与 Figma Design 联动
+
+根据 Figma Weave 官方文档，目前可以将 Figma Design 中的 Frame 复制到 Weave，形成 Figma Node，并为指定图层添加文字或图片输入。citeturn945965search3
+
+操作顺序：
+
+1. 在 Figma Design 中建立 Banner 排版模板。
+2. 复制整个 Frame。
+3. 粘贴至 Figma Weave 画布。
+4. 按提示关联 Figma 账号。
+5. 在 Figma Node 中点击 Add Input。
+6. 选择 Image 或 Text。
+7. 将输入绑定到对应的设计图层。
+8. 将 AI 生成节点连接到对应输入。
+9. 预览替换后的设计结果。
+10. 确认无误后，再通过 Connect 关联目标 Figma 文件。
+
+建议第一次使用时连接测试文件，不要直接连接正在制作的正式作品集，以免自动更新原有内容。
+
+---
+
+# 官方学习资料与教程
+
+我按照学习优先级帮你整理好了。
+
+| 顺序 | 学习资料 | 重要程度 |
+|--------|--------|--------|
+| 01 | Understanding Nodes — 节点基础 | 必学 |
+| 02 | Navigating the Canvas — 画布操作 | 必学 |
+| 03 | Keyboard Shortcuts — 快捷键 | 必学 |
+| 04 | Helpers Overview — 辅助节点 | 必学 |
+| 05 | Text Tools — 文本工具 | 必学 |
+| 06 | Editing Tools — 编辑工具 | 必学 |
+| 07 | Matte Tools — 蒙版工具 | 重点 |
+| 08 | Compositor — 合成节点 | 重点 |
+| 09 | Iterators — 批量迭代 | 进阶 |
+| 10 | Figma Node — Figma 联动 | 重点 |
+| 11 | Tools — 工作流工具化 | 进阶 |
+| 12 | 官方五大创意工作流案例 | 案例学习 |
+
+官方完整知识库：Figma Weave Knowledge Center
+
+# 14 天学习进度表
+
+学习完成进度
+
+# %
+
+/ 14 天
+
+---
+
+[复制学习计划与完成状态]
+
+这套计划是我根据你的设计方向制定的，不是 Figma 官方课程。节点名称和操作逻辑已参考官方文档，但具体模型权限、积分消耗和部分界面可能随版本或会员变化。
+
+**你现在只需要执行 Day 01。** 不要一次学习全部节点，也先不要大量消耗生图积分。先从 Prompt 和生图模型之间的第一条连线开始，真正理解节点式设计工作流，再逐步增加复杂度。
+~~~~
+
+## 用户 · 2026-12-02 16:51:07
+
+消息编号 `c31ba502-b1e6-4529-91ce-e6f4dbc6e20e`
+
+~~~~text
+我只用免费版本可以用吗
+~~~~
+
+## 助手 · 2026-12-02 16:51:07
+
+消息编号 `76b6e8be-192b-48c3-81ce-ca24610880f3`
+
+~~~~text
+**可以。Figma Weave 的免费版本足够你完成基础入门，不需要一开始就购买会员。**
+
+你现在最重要的是学习节点式设计思维、工作流搭建、多参考图控制和设计方案迭代，而不是追求最高档的生图模型。
+
+## 一、免费版有哪些限制？
+
+截至 2026 年 12 月 2 日，官方提供的免费版权益如下：
+
+Figma Weave · Free
+
+# 永久免费计划
+
+每月生成积分
+
+# 150
+
+工作流数量上限
+
+# 5 套
+
+---
+
+来源：Figma Weave 官方定价及更新日志。citeturn678918search0turn823923view0turn678918search12
+
+## 二、150 积分能生成多少图片？
+
+根据官方定价页面，以 Nano Banana 2.1 为例，每次生成约消耗 7 积分。
+
+免费积分使用计算器
+
+# 次
+
+每月理论生成次数
+
+单次生成积分
+
+> **滑块**
+>
+> 当前值不可用。
+>
+> **范围：** 1 至 30
+>
+> **步长：** 1
+
+其他模型及编辑节点可能额外消耗积分，实际以运行前显示的费用为准。
+
+Nano Banana 2.1 每月大约可以生成 21 次。citeturn823923view0
+
+## 三、免费版能否满足你的学习需求？
+
+| 学习内容 | 免费版是否够用 |
+|--------|--------|
+| 画布基础操作 | 足够 |
+| 节点连接 | 足够 |
+| 工作流搭建 | 足够 |
+| 多参考图控制 | 可以练习 |
+| 多模型对比 | 受积分限制 |
+| 吉祥物设计 | 可以少量练习 |
+| IP 三视图 | 勉强够用 |
+| 海报设计 | 可以少量练习 |
+| H5 视觉设计 | 可以少量练习 |
+| Banner 批量生成 | 不太够用 |
+| 完整 VI 手册 | 不太够用 |
+| 高频商业设计生产 | 不够用 |
+
+## 四、如何充分利用免费版？
+
+建议将五套工作流分别分配给你的五个设计方向，不要浪费文件数量。
+
+你还可以在 ChatGPT 中生成初始素材，再导入 Figma Weave 学习工作流搭建，减少重复生图的积分消耗。
+
+## 五、你的 Figma 教育版能增加 Weave 积分吗？
+
+目前不能。Figma Design 和独立的 Figma Weave 平台仍采用不同的积分及订阅体系。citeturn823923view2
+
+另外，你最喜欢的 GPT Image 2.6 已经被调整为付费会员专享模型，免费版无法运行。citeturn678918search12
+
+**我的建议是先零成本学习一个月。** 前面给你的 14 天计划可以继续执行，但要减少实际生图次数，重点学习节点、连线、流程控制与模板复用。等你真正掌握这些能力，并且免费积分开始限制你的设计效率时，再考虑购买会员。
+
+官方入口：url免费开始使用https://weave.figma.com/ ｜ 会员权益与定价
+~~~~

@@ -1,10 +1,10 @@
 {
   "format": "gpt-reading-segments-v1",
-  "date": "2026-11-28",
+  "date": "2026-12-05",
   "snapshot_at": "2026-11-28 14:55（北京时间）",
   "max_characters": 12000,
-  "source_files": 44,
-  "segments": 113,
+  "source_files": 47,
+  "segments": 120,
   "files": [
     {
       "source": "Codex/置顶定时任务/聊天记录/2026-11-06-查找 Figma 插件和最新更新-01a1ae96-6bd2-7fd0-9461-6b0f4dde59c5-2026-11-14-新版本-聊天记录.md",
@@ -1033,6 +1033,72 @@
           "start": 11978,
           "end": 21511,
           "characters": 9533
+        }
+      ]
+    },
+    {
+      "source": "ChatGPT/项目/新像素B端学习/聊天记录/2026-12-05-解析B端与SaaS-6b0e31da-de44-83ec-83d8-641200500142-聊天记录.md",
+      "source_blob_sha": "651e05fe19bc57a662bdd897652f53c62583d0fa",
+      "characters": 28370,
+      "entry": "分段阅读/ChatGPT/2026-12-05-解析B端与SaaS--651e05fe19bc/README.md",
+      "parts": [
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-解析B端与SaaS--651e05fe19bc/第001段.txt",
+          "start": 0,
+          "end": 11829,
+          "characters": 11829
+        },
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-解析B端与SaaS--651e05fe19bc/第002段.txt",
+          "start": 11829,
+          "end": 23704,
+          "characters": 11875
+        },
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-解析B端与SaaS--651e05fe19bc/第003段.txt",
+          "start": 23704,
+          "end": 28370,
+          "characters": 4666
+        }
+      ]
+    },
+    {
+      "source": "ChatGPT/最近/近30天/2026-12-05-画布平台对比大小规律-6b0fcb3c-c0bc-83ec-afe0-7ff00ac1cce2-聊天记录.md",
+      "source_blob_sha": "f20120a9c3f0b70d654fc794e56629a334ce890b",
+      "characters": 20804,
+      "entry": "分段阅读/ChatGPT/2026-12-05-画布平台对比大小规律--f20120a9c3f0/README.md",
+      "parts": [
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-画布平台对比大小规律--f20120a9c3f0/第001段.txt",
+          "start": 0,
+          "end": 11878,
+          "characters": 11878
+        },
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-画布平台对比大小规律--f20120a9c3f0/第002段.txt",
+          "start": 11878,
+          "end": 20804,
+          "characters": 8926
+        }
+      ]
+    },
+    {
+      "source": "ChatGPT/最近/近30天/2026-12-05-PDF内容转录-6b0a91ba-0314-83ec-8513-abbc9fbd5f41-聊天记录.md",
+      "source_blob_sha": "16faa495e412832ee0e72cb314645c96d3715934",
+      "characters": 16029,
+      "entry": "分段阅读/ChatGPT/2026-12-05-PDF内容转录--16faa495e412/README.md",
+      "parts": [
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-PDF内容转录--16faa495e412/第001段.txt",
+          "start": 0,
+          "end": 12000,
+          "characters": 12000
+        },
+        {
+          "path": "分段阅读/ChatGPT/2026-12-05-PDF内容转录--16faa495e412/第002段.txt",
+          "start": 12000,
+          "end": 16029,
+          "characters": 4029
         }
       ]
     }
