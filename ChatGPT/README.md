@@ -1,4 +1,19 @@
-# ChatGPT 资料导航
+# ChatGPT资料导航
+
+**当前阅读入口已更新至12月5日内容快照，12月6日完成复核。** 共224个目录入口，包括20个仅有历史备份的会话。
+
+| 查看目的 | 打开 |
+|---|---|
+| 直接看全部ChatGPT聊天 | [224个会话的清晰列表](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E6%9D%A5%E6%BA%90/ChatGPT%E8%81%8A%E5%A4%A9%E5%88%97%E8%A1%A8.md) |
+| 按B端、六只脚、毕业设计等找资料 | [13个分类](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%88%86%E7%BB%84%E7%9B%AE%E5%BD%95.md) |
+| 看最近补传 | [近期更新清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-12-05-%E8%BF%91%E6%9C%9F%E8%81%8A%E5%A4%A9%E6%9B%B4%E6%96%B0%E6%B8%85%E5%8D%95.md) |
+| 查看图片与PDF | [附件总入口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%99%84%E4%BB%B6%E6%80%BB%E5%85%A5%E5%8F%A3.md) |
+| 核对完整程度 | [完整性复核](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/2026-12-06-%E5%AE%8C%E6%95%B4%E6%80%A7%E5%A4%8D%E6%A0%B8.md) |
+
+[返回仓库首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md)
+
+<details>
+<summary>历史导航与旧批次列表（日期和数量保留当时口径）</summary>
 
 **最近同步：2026-11-27。** [249 段聊天的同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [附件清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md)
 
@@ -39,3 +54,5 @@
 | 2026-11-07 | [修改开题报告](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%90%91/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-07-%E4%BF%AE%E6%94%B9%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A-6aeeb4c5-3284-83ec-b470-4be717c322bc-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-07 20:52:55 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%AF%95%E4%B8%9A%E8%AE%BE%E8%AE%A1%E6%96%B9%E5%90%91/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-07-%E4%BF%AE%E6%94%B9%E5%BC%80%E9%A2%98%E6%8A%A5%E5%91%8A-6aeeb4c5-3284-83ec-b470-4be717c322bc-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-14 · 1版 | 部分保存 |
 | 2026-11-07 | [推荐App改版方向](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%96%B0%E5%83%8F%E7%B4%A0%E5%AD%A6%E4%B9%A0%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-07-%E6%8E%A8%E8%8D%90App%E6%94%B9%E7%89%88%E6%96%B9%E5%90%91-6aeee30e-2398-83ec-b7e7-f2ec0a3d408f-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-07 16:44:45 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%96%B0%E5%83%8F%E7%B4%A0%E5%AD%A6%E4%B9%A0%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-07-%E6%8E%A8%E8%8D%90App%E6%94%B9%E7%89%88%E6%96%B9%E5%90%91-6aeee30e-2398-83ec-b7e7-f2ec0a3d408f-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-14 · 1版 | 可读取用户与助手文字完整（截至快照；附件另列） |
 | 2026-11-07 | [查看GPT仓库更新](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-07-%E6%9F%A5%E7%9C%8BGPT%E4%BB%93%E5%BA%93%E6%9B%B4%E6%96%B0-6aee9f44-5e2c-83ec-b1fa-bd68803d85dc-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-07 11:48:26 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-07-%E6%9F%A5%E7%9C%8BGPT%E4%BB%93%E5%BA%93%E6%9B%B4%E6%96%B0-6aee9f44-5e2c-83ec-b1fa-bd68803d85dc-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-14 · 1版 | 可读取用户与助手文字完整（截至快照；附件另列） |
+
+</details>

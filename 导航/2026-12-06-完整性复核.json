@@ -1,0 +1,98 @@
+{
+  "snapshot": "2026-12-05",
+  "checked_on": "2026-12-06",
+  "commit": "d76494b6a094996ab93d22bd98d2db714aea5706",
+  "files": 1585,
+  "new_sources": 45,
+  "new_messages": 387,
+  "new_original_attachments": 27,
+  "binary_blobs": 28,
+  "new_reading_segments": 7,
+  "cumulative_index_threads": 280,
+  "cumulative_index_messages": 3203,
+  "catalog_entries": 337,
+  "historical_only": 57,
+  "removed_old_files": 0,
+  "changed_old_raw": 0,
+  "errors": [],
+  "catalog_source_files": 520,
+  "long_sources": 47,
+  "long_segments": 120,
+  "reclassified": 50,
+  "reading_titles": 21,
+  "classification_count": 13,
+  "all_catalog_hashes_match": true,
+  "long_part_metadata_valid": true,
+  "multipart_manifests": 5,
+  "multipart_blobs": 24,
+  "all_multipart_metadata_match": true,
+  "scope_note": "复核12月5日读取快照；不等同于整个账户所有历史已完整导出；原始来源缺口继续保留",
+  "classification_pages": [
+    {
+      "name": "B端与SaaS学习",
+      "count": 4,
+      "path": "导航/分类/01-B端与SaaS学习.md"
+    },
+    {
+      "name": "六只脚与听野",
+      "count": 13,
+      "path": "导航/分类/02-六只脚与听野.md"
+    },
+    {
+      "name": "嗨回收与二阶段",
+      "count": 19,
+      "path": "导航/分类/03-嗨回收与二阶段.md"
+    },
+    {
+      "name": "毕业设计",
+      "count": 9,
+      "path": "导航/分类/04-毕业设计.md"
+    },
+    {
+      "name": "蔚来校园",
+      "count": 3,
+      "path": "导航/分类/05-蔚来校园.md"
+    },
+    {
+      "name": "作品集",
+      "count": 6,
+      "path": "导航/分类/06-作品集.md"
+    },
+    {
+      "name": "设计方法与案例",
+      "count": 48,
+      "path": "导航/分类/07-设计方法与案例.md"
+    },
+    {
+      "name": "职业与学习",
+      "count": 28,
+      "path": "导航/分类/08-职业与学习.md"
+    },
+    {
+      "name": "工具与AI",
+      "count": 68,
+      "path": "导航/分类/09-工具与AI.md"
+    },
+    {
+      "name": "视觉创作",
+      "count": 56,
+      "path": "导航/分类/10-视觉创作.md"
+    },
+    {
+      "name": "资料归档",
+      "count": 27,
+      "path": "导航/分类/11-资料归档.md"
+    },
+    {
+      "name": "账号订阅与设备",
+      "count": 33,
+      "path": "导航/分类/12-账号订阅与设备.md"
+    },
+    {
+      "name": "个人事务",
+      "count": 23,
+      "path": "导航/分类/13-个人事务.md"
+    }
+  ],
+  "limitations_file": "导航/待补齐清单.md"
+}

@@ -1,5 +1,7 @@
 # 课程资料
 
+[最近补入的5份B端课件原件](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%99%84%E4%BB%B6%E6%80%BB%E5%85%A5%E5%8F%A3.md#最近补入的b端课件原件) · [全部附件](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%99%84%E4%BB%B6%E6%80%BB%E5%85%A5%E5%8F%A3.md)
+
 2026-11-28 整理本次提供的三份课件，共 **131 页**。提供原件存储入口、逐页 OCR、页码索引、15 份分段阅读和重点摘要。
 
 | 课件 | 页数 | 主要内容 | 入口 |

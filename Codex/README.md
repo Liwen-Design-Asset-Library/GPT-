@@ -1,4 +1,19 @@
-# Codex 资料导航
+# Codex资料导航
+
+**当前阅读入口已更新至12月5日内容快照，12月6日完成复核。** 共113个目录入口，包括37个仅有历史备份的会话。
+
+| 查看目的 | 打开 |
+|---|---|
+| 直接看全部Codex聊天 | [113个会话的清晰列表](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E6%9D%A5%E6%BA%90/Codex%E8%81%8A%E5%A4%A9%E5%88%97%E8%A1%A8.md) |
+| 按B端、六只脚、毕业设计等找资料 | [13个分类](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%A1%B9%E7%9B%AE%E5%88%86%E7%BB%84%E7%9B%AE%E5%BD%95.md) |
+| 看最近补传 | [近期更新清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-12-05-%E8%BF%91%E6%9C%9F%E8%81%8A%E5%A4%A9%E6%9B%B4%E6%96%B0%E6%B8%85%E5%8D%95.md) |
+| 查看图片与PDF | [附件总入口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E9%99%84%E4%BB%B6%E6%80%BB%E5%85%A5%E5%8F%A3.md) |
+| 核对完整程度 | [完整性复核](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/2026-12-06-%E5%AE%8C%E6%95%B4%E6%80%A7%E5%A4%8D%E6%A0%B8.md) |
+
+[返回仓库首页](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/README.md)
+
+<details>
+<summary>历史导航与旧批次列表（日期和数量保留当时口径）</summary>
 
 **最近同步：2026-11-27。** [249 段聊天的同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [附件清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md)
 
@@ -37,3 +52,5 @@
 | 2026-11-10 | [观察大厂产品改版](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-10-%E8%A7%82%E5%AF%9F%E5%A4%A7%E5%8E%82%E4%BA%A7%E5%93%81%E6%94%B9%E7%89%88-01a1c36e-4918-7132-9200-2326d8d9b554-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-15 01:15:27 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-10-%E8%A7%82%E5%AF%9F%E5%A4%A7%E5%8E%82%E4%BA%A7%E5%93%81%E6%94%B9%E7%89%88-01a1c36e-4918-7132-9200-2326d8d9b554-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-15 · 2版 | 可读取用户与助手文字完整（截至快照；附件另列） |
 | 2026-11-08 | [追踪 GPT 更新性能与内容](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-08-%E8%BF%BD%E8%B8%AA%20GPT%20%E6%9B%B4%E6%96%B0%E6%80%A7%E8%83%BD%E4%B8%8E%E5%86%85%E5%AE%B9-01a1b982-a3c1-7c91-bf40-714b7a564739-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-15 01:15:27 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-08-%E8%BF%BD%E8%B8%AA%20GPT%20%E6%9B%B4%E6%96%B0%E6%80%A7%E8%83%BD%E4%B8%8E%E5%86%85%E5%AE%B9-01a1b982-a3c1-7c91-bf40-714b7a564739-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-15 · 2版 | 可读取用户与助手文字完整（截至快照；附件另列） |
 | 2026-11-10 | [30K+ UX / Product Designer 岗位雷达](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-10-30K%2B%20UX%20-%20Product%20Designer%20%E5%B2%97%E4%BD%8D%E9%9B%B7%E8%BE%BE-01a1c36c-2389-7590-a725-6901398029c6-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md) | 2026-11-15 01:14:27 | [摘要](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-10-30K%2B%20UX%20-%20Product%20Designer%20%E5%B2%97%E4%BD%8D%E9%9B%B7%E8%BE%BE-01a1c36c-2389-7590-a725-6901398029c6-2026-11-15-%E6%96%B0%E7%89%88%E6%9C%AC-%E7%BB%93%E8%AE%BA%E6%91%98%E8%A6%81.md) | 2026-11-15 · 2版 | 可读取用户与助手文字完整（截至快照；附件另列） |
+
+</details>
