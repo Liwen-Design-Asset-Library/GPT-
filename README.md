@@ -1,5 +1,16 @@
 # GPT- 聊天与学习资料库
 
+## ChatGPT 与 Codex 最新聊天
+
+| 来源 | 置顶 | 项目 | 最近 |
+|---|---|---|---|
+| ChatGPT | [置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E7%BD%AE%E9%A1%B6/README.md) | [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/README.md) | [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/README.md) |
+| Codex | [置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/README.md) | [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E9%A1%B9%E7%9B%AE/README.md) | [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/README.md) |
+
+[本次同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-12-07-%E5%90%8C%E6%AD%A5%E6%A0%B8%E5%AF%B9.md) · [历史文件与附件](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md)
+
+## 2026 年 12 月 5 日归档快照
+
 **本轮可读取增量已核对上传；整个账号的全部历史仍有来源缺口。** 内容快照为2026-12-05，2026-12-06复核。快照之后的新消息不属于这次核对范围。
 
 ## 常用入口

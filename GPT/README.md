@@ -1,14 +1,10 @@
-# GPT 归档
+# ChatGPT 与 Codex 聊天
 
-**最近同步：2026-11-27。** [249 段聊天的同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E5%85%A8%E9%87%8F%E5%90%8C%E6%AD%A5%E6%B8%85%E5%8D%95.md) · [附件清单](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-11-27-%E9%99%84%E4%BB%B6%E6%A0%B8%E5%AF%B9%E6%B8%85%E5%8D%95.md)
+按侧边栏查找聊天。时间按北京时间显示。
 
-[按主题查找](../导航/主题索引.md) · [按项目查找](../导航/项目导航.md) · [归档范围与版本说明](../导航/归档说明.md)
+| 来源 | 置顶 | 项目 | 最近 |
+|---|---|---|---|
+| ChatGPT | [置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E7%BD%AE%E9%A1%B6/README.md) | [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/README.md) | [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/README.md) |
+| Codex | [置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/README.md) | [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E9%A1%B9%E7%9B%AE/README.md) | [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/README.md) |
 
-> 2026-11-27 已整理统一入口。下方日期、计数及“最近”列表保留各次归档的历史口径。
-
-本库将 OpenAI 来源归在 GPT 入口下，子目录按聊天产品区分。
-
-- [ChatGPT 聊天与项目](../ChatGPT/README.md)
-- [Codex 工作记录与项目](../Codex/README.md)
-
-[返回资料库](../README.md)
+[本次同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-12-07-%E5%90%8C%E6%AD%A5%E6%A0%B8%E5%AF%B9.md) · [机器可读同步索引](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/%E4%B8%89%E6%A0%8F%E5%90%8C%E6%AD%A5.json) · [历史导航](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/1c54d3769044578cb3ec6705f35c1509b890c272/GPT/README.md)
