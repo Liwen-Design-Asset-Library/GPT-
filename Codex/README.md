@@ -2,7 +2,7 @@
 
 | [置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/README.md) | [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E9%A1%B9%E7%9B%AE/README.md) | [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/README.md) |
 |---|---|---|
-| 9 条置顶聊天 | 3 个侧边栏项目 | 23 条当前最近聊天 |
+| 9 条置顶聊天 | 3 个侧边栏项目 | 3 条侧边栏可见聊天 |
 
 收录 115 个当前及历史会话入口。项目内置顶的聊天在两个入口共用同一份原文。
 

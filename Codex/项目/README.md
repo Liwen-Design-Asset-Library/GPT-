@@ -14,7 +14,7 @@
 
 ## github上传
 
-- [查找 GPT 和 Codex 聊天归档库](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-12-05-%E6%9F%A5%E6%89%BE%20GPT%20%E5%92%8C%20Codex%20%E8%81%8A%E5%A4%A9%E5%BD%92%E6%A1%A3%E5%BA%93-01a21d16-3893-73e2-848f-d2a9ecbb5102-%E8%A1%A5%E5%BD%95.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a21d16-3893-73e2-848f-d2a9ecbb5102) · 2026-12-06 19:31:38 · 本轮安全增量
+- [查找 GPT 和 Codex 聊天归档库](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E9%A1%B9%E7%9B%AE/github%E4%B8%8A%E4%BC%A0/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a21d16-3893-73e2-848f-d2a9ecbb5102.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a21d16-3893-73e2-848f-d2a9ecbb5102) · 2026-12-06 19:31:38 · 本轮安全增量
 
 ## 历史项目归属
 

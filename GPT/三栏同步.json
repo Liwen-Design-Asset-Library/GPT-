@@ -15,20 +15,24 @@
       "chatgpt": 230
     },
     "new_conversations": 8,
-    "messages_read": 3803,
-    "ids_absent_from_previous_index": 924,
-    "written_message_ids": 859,
-    "written_new_ids": 859,
+    "messages_read": 3943,
+    "ids_absent_from_previous_index": 972,
+    "written_message_ids": 971,
+    "written_new_ids": 971,
     "updated_existing_ids": 0,
-    "withheld_ids": 65,
-    "unique_message_ids_with_prior_index": 4127,
-    "threads_with_read_messages": 242,
-    "prior_only_threads_this_run": 102,
-    "partially_read_threads": 3,
+    "withheld_ids": 1,
+    "unique_message_ids_with_prior_index": 4175,
+    "threads_with_read_messages": 256,
+    "prior_only_threads_this_run": 88,
+    "partially_read_threads": 1,
     "pinned_chats": 9,
     "sidebar_projects": 13,
     "read_attachment_references": 0,
-    "matched_repository_attachments": 0
+    "matched_repository_attachments": 0,
+    "previous_version_files": 520,
+    "remote_image_references_verified": 29,
+    "new_messages_with_unreturned_attachments": 105,
+    "unreturned_new_attachment_references": 152
   },
   "previous_message_index": "GPT/2026-12-05-同步消息索引.json",
   "projects": [
@@ -146,7 +150,6 @@
       "id": "chats",
       "order": [
         "codex:thread:local:6b16848a-2858-83ec-ac52-c3fb435b20a0",
-        "codex:thread:local:6b160c18-ffd0-83ec-8594-2f64767870a3",
         "codex:thread:local:01a23fdb-776e-70f1-bed5-5d9d28a2b8cf",
         "chatgpt:conversation:6b14fb87-8ebc-83ec-97aa-a545778b0689",
         "chatgpt:conversation:6b14f917-29b4-83ec-b2ee-0b3ceb5a4e52",
@@ -175,7 +178,8 @@
         "chatgpt:conversation:6b078c91-27d4-83ec-9e2e-46b1703a231b",
         "chatgpt:conversation:6b058882-1f98-83ec-814c-021693e95097",
         "chatgpt:conversation:6b055070-5ca8-83ec-b277-3cd754b99155",
-        "chatgpt:conversation:6b03fce8-c04c-83ec-ad9b-a3e659a1a8b7"
+        "chatgpt:conversation:6b03fce8-c04c-83ec-ad9b-a3e659a1a8b7",
+        "chatgpt:conversation:6b03fbcb-6f58-83ec-9cf8-a2c214d65d71"
       ]
     }
   ],
@@ -193,7 +197,7 @@
       "sidebar_listed": true,
       "pinned_index": null,
       "archived": false,
-      "updated_at": 1796637882,
+      "updated_at": 1796639325,
       "path": "Codex/最近/会话原文/6b16848a-2858-83ec-ac52-c3fb435b20a0.md",
       "history": null,
       "previous_latest": null,
@@ -205,34 +209,79 @@
         "01a24ff5-cdc4-7365-8983-668c84c7bc48",
         "msg_05e59d2e2ffaa046016b1684908c7887d08ce25d967e17db42",
         "msg_05e59d2e2ffaa046016b1684b3855887d0b62423deb5951200",
-        "01a24ff9-b471-756c-973c-357b022037e8"
+        "01a24ff9-b471-756c-973c-357b022037e8",
+        "msg_05e59d2e2ffaa046016b168590d90487d08ceca8a0c98a615e",
+        "msg_05e59d2e2ffaa046016b16859995dc87d0870feeb763283fc3",
+        "msg_05e59d2e2ffaa046016b168620c37887d0862bc6ef0ecab7ed",
+        "msg_05e59d2e2ffaa046016b168628cf9087d0ad4c8e87cf41de25",
+        "msg_05e59d2e2ffaa046016b16863ba56087d0b0b2ce4f8571699d",
+        "call_20a6ffee242d494ca155818186bf51f7",
+        "msg_05e59d2e2ffaa046016b168770994487d0bc7213339822845d",
+        "msg_05e59d2e2ffaa046016b16897ae0a487d088bec15d68483cf9",
+        "msg_05e59d2e2ffaa046016b1689b41c7c87d084ab57f77b1c9b80",
+        "msg_05e59d2e2ffaa046016b168a3c6bb487d09aa05c6faf7095d5",
+        "01a2501c-2de7-712e-a7d7-77de45208c3b"
       ],
       "new_message_ids": [
         "01a24ff5-cdc4-7365-8983-668c84c7bc48",
         "msg_05e59d2e2ffaa046016b1684908c7887d08ce25d967e17db42",
         "msg_05e59d2e2ffaa046016b1684b3855887d0b62423deb5951200",
-        "01a24ff9-b471-756c-973c-357b022037e8"
+        "01a24ff9-b471-756c-973c-357b022037e8",
+        "msg_05e59d2e2ffaa046016b168590d90487d08ceca8a0c98a615e",
+        "msg_05e59d2e2ffaa046016b16859995dc87d0870feeb763283fc3",
+        "msg_05e59d2e2ffaa046016b168620c37887d0862bc6ef0ecab7ed",
+        "msg_05e59d2e2ffaa046016b168628cf9087d0ad4c8e87cf41de25",
+        "msg_05e59d2e2ffaa046016b16863ba56087d0b0b2ce4f8571699d",
+        "call_20a6ffee242d494ca155818186bf51f7",
+        "msg_05e59d2e2ffaa046016b168770994487d0bc7213339822845d",
+        "msg_05e59d2e2ffaa046016b16897ae0a487d088bec15d68483cf9",
+        "msg_05e59d2e2ffaa046016b1689b41c7c87d084ab57f77b1c9b80",
+        "msg_05e59d2e2ffaa046016b168a3c6bb487d09aa05c6faf7095d5",
+        "01a2501c-2de7-712e-a7d7-77de45208c3b"
       ],
       "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 973,
+      "characters": 1792,
       "previous_files": [],
       "written_message_ids": [
         "01a24ff5-cdc4-7365-8983-668c84c7bc48",
         "msg_05e59d2e2ffaa046016b1684908c7887d08ce25d967e17db42",
         "msg_05e59d2e2ffaa046016b1684b3855887d0b62423deb5951200",
-        "01a24ff9-b471-756c-973c-357b022037e8"
+        "01a24ff9-b471-756c-973c-357b022037e8",
+        "msg_05e59d2e2ffaa046016b168590d90487d08ceca8a0c98a615e",
+        "msg_05e59d2e2ffaa046016b16859995dc87d0870feeb763283fc3",
+        "msg_05e59d2e2ffaa046016b168620c37887d0862bc6ef0ecab7ed",
+        "msg_05e59d2e2ffaa046016b168628cf9087d0ad4c8e87cf41de25",
+        "msg_05e59d2e2ffaa046016b16863ba56087d0b0b2ce4f8571699d",
+        "call_20a6ffee242d494ca155818186bf51f7",
+        "msg_05e59d2e2ffaa046016b168770994487d0bc7213339822845d",
+        "msg_05e59d2e2ffaa046016b16897ae0a487d088bec15d68483cf9",
+        "msg_05e59d2e2ffaa046016b168a3c6bb487d09aa05c6faf7095d5",
+        "01a2501c-2de7-712e-a7d7-77de45208c3b"
       ],
       "written_new_ids": [
         "01a24ff5-cdc4-7365-8983-668c84c7bc48",
         "msg_05e59d2e2ffaa046016b1684908c7887d08ce25d967e17db42",
         "msg_05e59d2e2ffaa046016b1684b3855887d0b62423deb5951200",
-        "01a24ff9-b471-756c-973c-357b022037e8"
+        "01a24ff9-b471-756c-973c-357b022037e8",
+        "msg_05e59d2e2ffaa046016b168590d90487d08ceca8a0c98a615e",
+        "msg_05e59d2e2ffaa046016b16859995dc87d0870feeb763283fc3",
+        "msg_05e59d2e2ffaa046016b168620c37887d0862bc6ef0ecab7ed",
+        "msg_05e59d2e2ffaa046016b168628cf9087d0ad4c8e87cf41de25",
+        "msg_05e59d2e2ffaa046016b16863ba56087d0b0b2ce4f8571699d",
+        "call_20a6ffee242d494ca155818186bf51f7",
+        "msg_05e59d2e2ffaa046016b168770994487d0bc7213339822845d",
+        "msg_05e59d2e2ffaa046016b16897ae0a487d088bec15d68483cf9",
+        "msg_05e59d2e2ffaa046016b168a3c6bb487d09aa05c6faf7095d5",
+        "01a2501c-2de7-712e-a7d7-77de45208c3b"
       ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
-      "withheld_message_ids": [],
+      "withheld_message_ids": [
+        "msg_05e59d2e2ffaa046016b1689b41c7c87d084ab57f77b1c9b80"
+      ],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -296,6 +345,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "ba49fbdc-13ff-4c25-849d-2e5815bacfa2",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "c6fff734-5ea9-492f-b585-9aac1d4c5b10",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -391,6 +454,44 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "d180285e-6d52-4924-9a46-ea48af218614",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "a5f22745-83ed-49a9-a3d8-f391897b39bd",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "310bbc19-d71e-4210-bc49-bcdd5ee475b9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "76250f53-5ceb-418b-9356-5f84f2c7885a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "b28ebba5-71b2-4620-916b-4a0cb0fbeb82",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "42d655c6-a625-49d3-badd-8c2f0b9b758d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -642,6 +743,98 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "74eaaa5c-fd07-4d59-9dd0-c9c22b6ee657",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "ac9842f2-8b5c-4042-9328-30feba6a670e",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "271054f0-3ce7-4a98-b130-f077af039237",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "b7759836-6d55-4e39-b4ad-70ed60302d93",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "ee2e473f-d0aa-4a86-86e8-57b6203baa81",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "9fbd8623-e38d-4917-b9ee-8f9d6c3a955b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "e9b60ae1-ae3a-4e3f-8a0e-14bac0d013d2",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "2319a6e7-a71b-471d-b5d9-86af540b59b6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "0968ddf1-7a0d-48ca-988b-67db6d2ffde4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "73cdc960-3078-49b0-bb48-3e2024daca3a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "190416be-4148-4d76-8c80-093c8b9625f0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "6617078c-6baf-45a1-8da8-3ad1c73cf9f4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "22a2cfdf-9ba8-45a3-b587-5ddfc82070e3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "c23e2ad2-6618-4d9e-9ac2-88668da4f34d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "ee767f58-4442-4be3-a89c-496b41a55cc9",
+          "count": 5,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -812,6 +1005,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a20c50-d61a-7933-9a9d-49e5ea594e1e",
@@ -883,6 +1077,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -966,6 +1161,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -1235,6 +1431,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -1432,6 +1629,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -1658,6 +1856,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -1919,6 +2118,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2183,6 +2383,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2257,6 +2458,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2484,6 +2686,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2586,6 +2789,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2665,6 +2869,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "620d99ed-6a07-4a08-bc03-45d20de4fbe4",
+          "count": 15,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -2681,7 +2893,7 @@
       "pinned_index": null,
       "archived": false,
       "updated_at": 1796556698,
-      "path": null,
+      "path": "Codex/项目/github上传/会话原文/01a21d16-3893-73e2-848f-d2a9ecbb5102.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a21d16-3893-73e2-848f-d2a9ecbb5102",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-12-05-%E6%9F%A5%E6%89%BE%20GPT%20%E5%92%8C%20Codex%20%E8%81%8A%E5%A4%A9%E5%BD%92%E6%A1%A3%E5%BA%93-01a21d16-3893-73e2-848f-d2a9ecbb5102-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
@@ -2831,11 +3043,7 @@
         "Codex/最近/近30天/2026-11-28-查找 GPT 和 Codex 聊天归档库-01a21d16-3893-73e2-848f-d2a9ecbb5102-可读取内容补传.md",
         "Codex/最近/近30天/2026-12-05-查找 GPT 和 Codex 聊天归档库-01a21d16-3893-73e2-848f-d2a9ecbb5102-补录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
-      "updated_message_ids": [],
-      "whitespace_restorations": [],
-      "withheld_message_ids": [
+      "written_message_ids": [
         "msg_0a6b658900d401af016b13de06dc1087d0aebeaa845e6e4247",
         "msg_0a6b658900d401af016b13dec61d7c87d0b41d58a81291f275",
         "msg_0a6b658900d401af016b13dfdcc1c487d09f27f5924916d155",
@@ -2856,6 +3064,31 @@
         "msg_0b63c9a2dc004414016b14f442a7f087d09a6640c0eae3d50f",
         "msg_0b63c9a2dc004414016b14f46f61e487d08796ca4010352d95"
       ],
+      "written_new_ids": [
+        "msg_0a6b658900d401af016b13de06dc1087d0aebeaa845e6e4247",
+        "msg_0a6b658900d401af016b13dec61d7c87d0b41d58a81291f275",
+        "msg_0a6b658900d401af016b13dfdcc1c487d09f27f5924916d155",
+        "msg_0a6b658900d401af016b13e0c5ed6887d0a96fad5cb3161bcd",
+        "msg_0a6b658900d401af016b13e13d985887d0837f82c03f396111",
+        "msg_0a6b658900d401af016b13e2d220f887d0bfa6d626e8e92371",
+        "msg_0a6b658900d401af016b13e34050e487d0af0d2c3e4dfdfab5",
+        "msg_0801db74046d5a2a016b14ea47f54c87d0896fcb4f68ab91d5",
+        "msg_0801db74046d5a2a016b14eab7d6dc87d0817fb279c8702a63",
+        "msg_0b63c9a2dc004414016b14ebb0caf887d0a2fe86fa251aa698",
+        "msg_0b63c9a2dc004414016b14ec57b91087d0aaa7520dc03815d6",
+        "msg_0b63c9a2dc004414016b14ecaeed5887d0a2fafff58e86edf4",
+        "01a249cb-868c-7e23-8e79-e0a715c85354",
+        "msg_0b63c9a2dc004414016b14f0869bf087d08496473fe5423489",
+        "msg_0b63c9a2dc004414016b14f0cafd9887d080119451327c436d",
+        "msg_0b63c9a2dc004414016b14f1629a4087d083b7f17dca3b45c4",
+        "msg_0b63c9a2dc004414016b14f3e836f887d0bf029a2b1783a601",
+        "msg_0b63c9a2dc004414016b14f442a7f087d09a6640c0eae3d50f",
+        "msg_0b63c9a2dc004414016b14f46f61e487d08796ca4010352d95"
+      ],
+      "updated_message_ids": [],
+      "whitespace_restorations": [],
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2935,6 +3168,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -2982,6 +3216,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3029,6 +3264,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6dea82c1-4caa-4914-9413-d8310b268a3f",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -3069,6 +3312,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3109,6 +3353,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3149,6 +3394,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3382,6 +3628,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3422,6 +3669,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3462,6 +3710,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3502,6 +3751,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -3541,6 +3791,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb211c4-3310-49d5-8d5f-b3257888b5ef",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -3786,6 +4044,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a21c60-1a06-7040-9c54-2c71dbf10287",
@@ -3943,6 +4202,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4137,6 +4397,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4356,6 +4617,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4602,6 +4864,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4642,6 +4905,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4682,6 +4946,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4741,6 +5006,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6b52b026-9a53-4f86-817f-88575d491fbd",
+          "count": 5,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "76040495-7aeb-4c5f-963c-b44951cb8fb0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -4927,6 +5206,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -4967,6 +5247,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5011,6 +5292,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "efe18e5a-5dba-4533-9a69-da486e005879",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "481d1c88-f2b6-4dc1-b0af-50980990832b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5055,6 +5350,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5112,6 +5408,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "3b000da3-0f16-459d-b1ee-4eab664077d3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "3170a398-8491-4074-90cb-6180c5891426",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "94bdfe0e-82e2-42c2-91cd-340ddf0c9801",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5152,6 +5468,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5192,6 +5509,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5259,6 +5577,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5302,6 +5621,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "573f7a26-fc37-4a85-98f5-cb75c8df3641",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "aa668e4e-847f-457b-bc60-ea5614a78122",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "9a5c424a-5b7a-440d-9748-37e6fcfab358",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5346,6 +5685,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5385,6 +5725,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "8a424829-243f-419c-a9f7-1f8e083d30b3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5689,6 +6037,140 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "609942be-036e-44be-bee2-07eeb6690d45",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "5d849f8f-6c37-427b-87b2-ff2334bbb5aa",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1a08d993-60dc-418d-a9b0-3524ec285844",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1f9349e7-be90-4b39-a4c4-daa77edafd03",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "5dc1f2f6-da29-41b4-ba32-8e42472175f8",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "8248d60f-2ee5-46f7-b05f-b0864b390ad0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "edf13d1b-d62c-4cde-9e2b-de84601a4f13",
+          "count": 17,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1b73e9f1-3dcc-4e9e-80fd-1c5fe9a611a6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "a5eb93be-7def-4430-9137-b297940e5523",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "606b2257-fe79-4519-8b8d-192b9be1ae9a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "237a4254-a5e6-490c-9e26-8603875ec1ec",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bad5363e-6d33-47ec-a763-a3f4df245703",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "38ed3211-05fc-495c-9e8f-7f511e9ed9f3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1d93cf7a-c3d1-47bc-aa8f-75d55428fe94",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "65cb83e9-2033-47f4-a92d-47304d3946b5",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1226064c-399d-4164-b74f-54e8d6b42d7c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "818d01e5-2b6b-4c06-8956-59665f4b69b2",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5aa70ec9-c7c2-4e4b-99aa-8a3cff5f55d0",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "d61d1e09-302c-4091-b731-59f9f994821b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "12f53439-51ca-4be8-93ec-75268c5c7de6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "dee45b3c-34a2-4890-b3f8-45e1d45206f0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "7407d67d-92ce-419a-9a2e-9114794e9e84",
+          "count": 3,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5733,6 +6215,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5773,6 +6256,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5813,6 +6297,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "21b8e57b-36e8-4e8a-9722-50defbdef808",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5857,6 +6349,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -5897,6 +6390,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6ca599f5-09bc-4352-8f61-0c9d627c4187",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5938,6 +6439,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "d53ce1b7-bd68-459c-94ba-52b65fdd1828",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "941e6fc0-5af8-40a4-81db-ba2e1342a7d0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -5984,6 +6499,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a21c5f-a545-7371-813e-dd1b9c7a7a75",
@@ -6047,6 +6563,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a21c2e-6d50-7990-9755-6fc27363336d",
@@ -6169,6 +6686,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "e01490c4-8bf8-4f5e-a4ed-a71e3574e78b",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "10cea3bd-38d0-4d6f-93e8-dd2b26be0e30",
+          "count": 20,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "98cb9948-e5f2-47f2-bd3e-c471a106bec4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -6364,6 +6901,44 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "df8e59b7-cf4e-4f2b-aef4-d6530d8f14f9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "d21b6887-6916-43e3-bef8-eb3ef8061799",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "e9abb397-2a2d-49f0-a505-4384493f5170",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "4343ea8d-e442-4cb1-b299-21878e6f9612",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "160cd19a-8b6e-4272-ad81-f55b8ff80d50",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "45faeb33-ac4a-4000-bfa7-8cc250a371b1",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -6404,6 +6979,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6446,6 +7022,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bb760b3e-b340-4731-9121-70b81f67a7d9",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -6488,6 +7072,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6530,6 +7115,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6570,6 +7156,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6671,6 +7258,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6746,6 +7334,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6837,6 +7426,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "e9a40d46-6de9-4742-98e1-f196bb4df0db",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "48e2f2ae-b814-4a68-82a6-e216946c54dd",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "65e9dc96-bdac-42e6-939c-1d18014859a6",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -6879,6 +7488,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "d8cf9042-26ae-4b78-b940-eb14c50df374",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5c29afd1-ba68-4871-bf58-d253446eaf89",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -6925,6 +7548,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -6960,6 +7584,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7001,6 +7626,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a20790-350c-757f-81eb-75bfc5cff88b",
@@ -7050,6 +7676,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7159,6 +7786,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7228,6 +7856,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7528,6 +8157,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1fdf6-8744-7d92-a7b9-5a0d2e54cccb",
@@ -7680,6 +8310,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7819,6 +8450,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7877,6 +8509,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -7934,6 +8567,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8025,6 +8659,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8066,6 +8701,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8110,6 +8746,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8156,6 +8793,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8233,6 +8871,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8315,6 +8954,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8399,6 +9039,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8482,6 +9123,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8586,6 +9228,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8637,6 +9280,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -8968,6 +9612,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1e466-06e5-77d1-be6b-d320ad465bdc",
@@ -9175,6 +9820,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "01a1b0c4-33ea-7ad3-b4d6-b3d33c0d1aea",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "01a1b0c4-33ea-7ad3-b4d6-b3d33c0d1aea",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": [
         {
           "message": "01a1b0c7-a53c-7233-b3a0-043d04284404",
@@ -9274,6 +9933,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9356,6 +10016,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9428,6 +10089,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9499,6 +10161,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9568,6 +10231,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9639,6 +10303,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9705,6 +10370,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9770,6 +10436,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -9845,6 +10512,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "01a1d8be-ca7c-74a3-9f7f-a8bf7717c41b",
+          "count": 12,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "01a1d8be-ca7c-74a3-9f7f-a8bf7717c41b",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": [
         {
           "message": "01a1d8cc-e487-71e1-a3cf-d1f15e92a0dd",
@@ -10054,6 +10735,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1df3d-ea78-706c-b0fe-949c1d6b00e8",
@@ -10099,6 +10781,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10139,6 +10822,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10189,6 +10873,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "01a1d940-f1d6-73c2-a700-4baa0842a498",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -10244,6 +10936,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10284,6 +10977,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10345,6 +11039,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10400,6 +11095,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10444,6 +11140,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1c804-21b5-73e4-852b-0d2c2223851d",
@@ -10508,6 +11205,7 @@
         }
       ],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1c36a-c1f6-7950-b5f1-4fde2838b5ea",
@@ -10562,6 +11260,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a1bdd8-067b-75d7-af37-abc8e04f7328",
@@ -10621,6 +11320,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10677,6 +11377,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a19cbf-c8e2-7fc0-89c8-b875a4f46507",
@@ -10751,6 +11452,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a19752-c966-7d81-b02e-da51f81b9e6a",
@@ -10819,6 +11521,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a19a5b-1a70-77ee-94c1-469fa19426d1",
@@ -10864,6 +11567,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -10929,6 +11633,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a18bd7-3cda-72e9-a29c-7ae665cf9fb9",
@@ -10986,6 +11691,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a18582-488c-7378-897d-3ac33a25f522",
@@ -11037,6 +11743,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11092,6 +11799,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a17c0b-369a-71de-a2d6-e57e8ae68fe3",
@@ -11139,6 +11847,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a17c0a-cec0-74ea-899a-c6a8277ffad2",
@@ -11189,6 +11898,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11230,6 +11940,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11282,6 +11993,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": [
         {
           "message": "01a0ce53-9f3b-7892-906e-bbba08698628",
@@ -11330,6 +12042,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "793d5eef-3002-4660-956c-64c7c9a2e379",
+          "count": 3,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "b1518a27-b531-4b30-8926-d427dc5e0407",
+          "count": 3,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11371,6 +12097,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11419,6 +12146,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "468f7ea4-ff55-482d-a191-ca12cff33096",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "491324c8-3c84-45e4-aae7-428b3edcb4b9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb211fc-1bab-4fe5-81c9-5ce3de54af9e",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11484,26 +12231,45 @@
         "ChatGPT/最近/近30天/2026-11-27-保存Codex聊天记录-6ae44dad-9da4-83ec-8dc6-b2c0cdd8e175-补录.md"
       ],
       "written_message_ids": [
-        "32c8ca82-458a-4b89-96b6-bf05cf6f7bff",
-        "db47eceb-b0e1-5b15-b4c7-ce315451daaf",
-        "39f51c01-5f40-41fd-bd1d-5b05609b7d9c",
-        "29463944-05ee-51a6-a81f-e7071126b807"
-      ],
-      "written_new_ids": [
-        "32c8ca82-458a-4b89-96b6-bf05cf6f7bff",
-        "db47eceb-b0e1-5b15-b4c7-ce315451daaf",
-        "39f51c01-5f40-41fd-bd1d-5b05609b7d9c",
-        "29463944-05ee-51a6-a81f-e7071126b807"
-      ],
-      "updated_message_ids": [],
-      "whitespace_restorations": [],
-      "withheld_message_ids": [
         "3f6e3190-568a-41cc-936e-e0e7c373920d",
         "621e25d5-d0ba-50d9-a6f3-a2f0413e2770",
         "3d32bb8c-9e58-40bb-ac58-01a8ba73170b",
         "adb889f0-36da-509e-9540-2b90198af386",
+        "32c8ca82-458a-4b89-96b6-bf05cf6f7bff",
+        "db47eceb-b0e1-5b15-b4c7-ce315451daaf",
+        "39f51c01-5f40-41fd-bd1d-5b05609b7d9c",
+        "29463944-05ee-51a6-a81f-e7071126b807",
         "e72c7cb7-dfe0-4f6c-8578-6c1123de7a57",
         "7810e47e-08d6-557a-ba9c-ea516a57dc7b"
+      ],
+      "written_new_ids": [
+        "3f6e3190-568a-41cc-936e-e0e7c373920d",
+        "621e25d5-d0ba-50d9-a6f3-a2f0413e2770",
+        "3d32bb8c-9e58-40bb-ac58-01a8ba73170b",
+        "adb889f0-36da-509e-9540-2b90198af386",
+        "32c8ca82-458a-4b89-96b6-bf05cf6f7bff",
+        "db47eceb-b0e1-5b15-b4c7-ce315451daaf",
+        "39f51c01-5f40-41fd-bd1d-5b05609b7d9c",
+        "29463944-05ee-51a6-a81f-e7071126b807",
+        "e72c7cb7-dfe0-4f6c-8578-6c1123de7a57",
+        "7810e47e-08d6-557a-ba9c-ea516a57dc7b"
+      ],
+      "updated_message_ids": [],
+      "whitespace_restorations": [],
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "32c8ca82-458a-4b89-96b6-bf05cf6f7bff",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "cfe437f2-475e-4309-b99e-04985882883d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
       ],
       "captured_attachment_references": []
     },
@@ -11551,6 +12317,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6dbba467-7038-4855-8710-0cd85dd5fe85",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11592,6 +12366,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11636,6 +12411,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21f7e-d455-456a-9e40-5f2701667b27",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11680,6 +12463,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21c17-ff6d-44d8-92a4-6a4dbb9e5b14",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb21943-443f-4daf-b5b4-89ec34726fb2",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb21000-d93c-456d-bf63-ad6091fe6450",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11719,6 +12522,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "0c31bb03-00cb-4fd9-a013-b67943813c49",
+          "count": 3,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11760,6 +12571,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11799,6 +12611,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21b55-d786-4563-96ac-d721bd34f48b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11885,6 +12705,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -11933,6 +12754,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21bdf-cda4-446a-a6b1-22aca48768fb",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -11976,6 +12805,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "34ff93a6-5693-4946-b415-3e9941dda399",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -12021,6 +12858,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12065,6 +12903,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12133,33 +12972,37 @@
         "ChatGPT/最近/更早聊天/2026-11-27-订阅 Google 全家桶-6ab56866-3228-83ec-b79a-1579f3c9d5ac-聊天记录.md"
       ],
       "written_message_ids": [
+        "bbb218c6-dcf0-4a48-a7c7-243560fc62bd",
+        "c440ede7-0a6d-462c-9700-1296496d1289",
         "bbb21e40-b00f-4ca2-a82e-8d0cbe7cc242",
         "db36009c-1790-4524-a741-8090d195591f",
         "bbb21a7b-1a4e-4fd4-94b3-0f9f8ceae08d",
         "32e44aa1-86e7-417d-86d6-00dc6eefe4c0",
         "bbb21df8-32a2-4219-b1b0-e3eb43863dc5",
         "4b296cf4-1bcb-4808-ac5d-b120a74a04c0",
+        "bbb21c83-60f2-48db-897b-510607a88002",
+        "23b3c03f-6c05-48ce-b194-ef85457bc2b6",
         "bbb21a21-ab86-46aa-a438-3c65d04733f6",
         "d5b65b97-b94a-4cf7-a357-618d2bbd727d"
       ],
       "written_new_ids": [
+        "bbb218c6-dcf0-4a48-a7c7-243560fc62bd",
+        "c440ede7-0a6d-462c-9700-1296496d1289",
         "bbb21e40-b00f-4ca2-a82e-8d0cbe7cc242",
         "db36009c-1790-4524-a741-8090d195591f",
         "bbb21a7b-1a4e-4fd4-94b3-0f9f8ceae08d",
         "32e44aa1-86e7-417d-86d6-00dc6eefe4c0",
         "bbb21df8-32a2-4219-b1b0-e3eb43863dc5",
         "4b296cf4-1bcb-4808-ac5d-b120a74a04c0",
+        "bbb21c83-60f2-48db-897b-510607a88002",
+        "23b3c03f-6c05-48ce-b194-ef85457bc2b6",
         "bbb21a21-ab86-46aa-a438-3c65d04733f6",
         "d5b65b97-b94a-4cf7-a357-618d2bbd727d"
       ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
-      "withheld_message_ids": [
-        "bbb218c6-dcf0-4a48-a7c7-243560fc62bd",
-        "c440ede7-0a6d-462c-9700-1296496d1289",
-        "bbb21c83-60f2-48db-897b-510607a88002",
-        "23b3c03f-6c05-48ce-b194-ef85457bc2b6"
-      ],
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12201,6 +13044,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12243,6 +13087,32 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "a74042e0-c264-4149-97fe-cf70cd67d452",
+          "count": 3,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "8fb301d2-12d4-4328-a610-4db838c13fd9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "c9f51369-50c7-4368-b443-8cdd21cda169",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "c9f51369-50c7-4368-b443-8cdd21cda169",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -12283,6 +13153,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12327,6 +13198,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12402,6 +13274,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "38c18b1c-df83-4a78-aa73-dd6ba0ca963d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "09d01938-9728-4236-9174-f0deb9c96af3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -12442,6 +13328,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -12989,6 +13876,32 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "584d9e42-90a7-4bb5-a837-d999b83e0f09",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "fe0d95ae-3b0f-40d8-bb4f-e9f05cb73ec4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "35db21c8-ca00-4f5b-891f-16d02d729e1a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "5d183e6d-dc57-4522-b2e3-5830ced8ad32",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13030,6 +13943,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13073,6 +13987,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "2500e2ad-f7fc-4303-8281-af44ace591a5",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "0cacea4c-bf4c-4529-bd92-fee06d113c58",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13132,6 +14060,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13192,6 +14121,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13244,6 +14174,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "aca3b124-6858-4104-8c63-40ed959d05c9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13295,6 +14233,38 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6eace1cb-ddc0-4936-91ce-1aa270f0aa10",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "01ade007-193c-4ada-be45-7357867bd7c0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "2d7ec2bd-e080-4317-a221-1d57f35bfe58",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "d7ec3afc-a353-4a63-88fc-dd526fd32803",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "2fc4713f-22b7-45b5-81b7-0a560a029899",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13342,6 +14312,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "015b22ba-0418-40fb-8307-6f86d55341dc",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13449,6 +14427,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "300b21d8-93a3-42a6-844e-b5638a59f591",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13491,6 +14477,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "366ca02b-d26d-401d-982e-aa8b16e44910",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "634f245c-0d66-41f1-bc32-ffc8da654d5d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13514,7 +14514,7 @@
       "source_file_links": [],
       "read_status": "沿用历史",
       "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
+        "Error: Could not determine whether Codex thread 6b003b72-0f58-83ec-b98c-4473e30ab251 exists. Unavailable or failed hosts: durable"
       ],
       "read_message_ids": [],
       "new_message_ids": [],
@@ -13539,6 +14539,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13578,6 +14579,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13693,6 +14695,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -13758,6 +14761,38 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6fa8bdb5-de17-454e-9e39-4678035802a8",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "7bfc61e1-4af8-4fe5-9dc9-98e1c68be359",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "e0af38e1-2405-43ea-88d3-942af8c4ac4b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "a7998253-ad7e-407a-b161-f4c2ea1b41f3",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "a7998253-ad7e-407a-b161-f4c2ea1b41f3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13798,6 +14833,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb213c6-d5f0-44df-a3bb-2334ae3f6df9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13863,28 +14906,45 @@
         "ChatGPT/最近/近30天/2026-11-27-解释邮箱更改报错-6ac793f2-ea0c-83ec-89ad-864df253abdc-补录.md"
       ],
       "written_message_ids": [
+        "be65b17c-ed73-4e22-877a-c4780b0ba4f5",
+        "319a21bf-dc1a-4477-a0f0-d311beff108b",
         "a742785b-325b-434f-be18-d7c4126c0a2d",
         "1223772b-64ab-4d76-8e0e-1dad1a26c3f3",
         "5125b7d8-4677-4077-aa69-73662225c680",
         "9473f172-70ca-4d8c-a062-088ceae1550e",
         "dddff391-1ff0-460e-81ef-ad94c1e34e4d",
+        "8e363693-7623-4a94-9b1d-e1b4a7b2a187",
+        "6cf06753-6911-405d-9739-f5246685dbde",
         "9e4cb965-29eb-49fa-9cc4-b248bff714da"
       ],
       "written_new_ids": [
+        "be65b17c-ed73-4e22-877a-c4780b0ba4f5",
+        "319a21bf-dc1a-4477-a0f0-d311beff108b",
         "a742785b-325b-434f-be18-d7c4126c0a2d",
         "1223772b-64ab-4d76-8e0e-1dad1a26c3f3",
         "5125b7d8-4677-4077-aa69-73662225c680",
         "9473f172-70ca-4d8c-a062-088ceae1550e",
         "dddff391-1ff0-460e-81ef-ad94c1e34e4d",
+        "8e363693-7623-4a94-9b1d-e1b4a7b2a187",
+        "6cf06753-6911-405d-9739-f5246685dbde",
         "9e4cb965-29eb-49fa-9cc4-b248bff714da"
       ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
-      "withheld_message_ids": [
-        "be65b17c-ed73-4e22-877a-c4780b0ba4f5",
-        "319a21bf-dc1a-4477-a0f0-d311beff108b",
-        "8e363693-7623-4a94-9b1d-e1b4a7b2a187",
-        "6cf06753-6911-405d-9739-f5246685dbde"
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "9e4cb965-29eb-49fa-9cc4-b248bff714da",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "2169be18-d13c-4f10-9763-af0e10ef66d7",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
       ],
       "captured_attachment_references": []
     },
@@ -13927,6 +14987,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "db0c3bd2-4d84-443c-b6f4-aab12c3f53e4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -13970,6 +15038,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "c58a925f-31bb-479c-a0b5-84139d1a535c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14011,6 +15087,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "1e58a972-e348-4397-91bc-965da48e1d7d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14091,6 +15175,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14131,6 +15216,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14193,6 +15279,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "1cc9c05d-9a3d-4408-94da-5b21e3d02f2e",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "acd964cc-a61c-4b9c-ac73-39dbdd9cd5c1",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14238,6 +15338,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21e54-6cff-48f5-87f4-4c9920ec943b",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14278,6 +15386,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "1dfb8c95-af3a-4b70-a46e-39d6b68f7569",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14321,6 +15437,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "6cea62df-9774-4e8a-96bf-6b5456a15d7a",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "9238c06e-0e8e-44e5-9ab2-e896faddd103",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "9238c06e-0e8e-44e5-9ab2-e896faddd103",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14366,6 +15502,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bfd03a6e-b8dc-4b55-933b-19f86192ef1c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "3a4a77b1-fa7e-41c1-a941-a607134cc77d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14406,6 +15556,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14451,6 +15602,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14490,6 +15642,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21a71-4fe6-4306-a25e-aa618698bce9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14531,6 +15691,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "42a06264-4534-4f4e-bc74-2b997c209bc3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14574,6 +15742,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "8fe80b76-d73e-4f4d-b99d-fe059606c8e6",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5cc50837-8129-4a1e-8bc5-47eff925fba2",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14620,6 +15802,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14665,6 +15848,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "527c0814-d6be-43a0-bd7c-dfccf1c13402",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14712,6 +15903,32 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "30a32033-be75-4728-b6f3-41f8ac5aa55d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5af66b3f-c86f-4ec8-b6ee-bd984fc316f4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "457d82dd-20c6-4472-aa62-ef101933d8ea",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "f7275302-9033-48e6-9018-b25db8f20415",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14755,6 +15972,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "5a0137d2-4b2c-4819-b889-a7f45fbf6dec",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14796,6 +16021,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -14906,6 +16132,44 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bb1c2080-3559-4b99-bd82-4caacf0f57c7",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "082b04c3-b93c-4e21-bcdf-0aed1acb9fbb",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "847184b6-c3d1-49d0-b5db-935980c45ba4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bd2d577d-7859-4dfe-9551-8e24d13ff4c5",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "19ad211e-8b21-4134-b9a9-baa5c7d86b8a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "b4e97382-4448-4217-a5d2-497f004314f0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14945,6 +16209,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "510af190-935b-46da-b5e9-82955c2c5290",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -14984,6 +16256,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15051,6 +16324,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "efe37ab2-fdda-454f-89a3-c94de45680f9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -15091,6 +16372,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15136,6 +16418,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15205,6 +16488,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15253,6 +16537,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "072a986f-dce5-4ddd-aa0d-f7f460c12ef9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "6814c16d-3122-45aa-a428-2d5e96b2720d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -15296,6 +16594,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "a9af8b14-3ec1-435e-969d-9aea1b3ee67b",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "8f4f07ad-a1c4-4f1f-a02e-1bb86eef225c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -15337,6 +16649,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15462,40 +16775,6 @@
         "bbb21d31-73b8-49e7-9332-e7a4cf309581",
         "bbb2144c-e247-46b0-ad3c-bb8c6377fa9c",
         "22697b7e-2612-4a84-8929-67489c73ac83",
-        "bbb21242-f3f4-4d71-b3a5-e457909ed821",
-        "ac3b5f68-3289-4f38-9897-cefd3854086d",
-        "bbb21330-64e5-40f3-9fc5-02998955933a",
-        "98c97ea5-0a29-45d5-bfb1-15f8f54dd193",
-        "bbb21111-5304-4d26-bad4-980701fc30ef",
-        "964d01dc-4ef0-473f-b748-e84d457d3f88",
-        "bbb21d2e-dff7-49ba-8165-a17ec4371194",
-        "0c4b9f57-6965-4533-b7c7-7a7d831f9fc1",
-        "bbb21872-4d17-4c67-bfb5-3b18942e12e4",
-        "e2521956-b608-471c-885b-e5ec8d33e61d",
-        "bbb21c06-dde2-4c2d-9b4a-c6c12b793b62",
-        "35131e8b-64d0-4149-86db-1474779c0333"
-      ],
-      "written_new_ids": [
-        "bbb21f68-d18a-4082-a6a5-9ed269c74092",
-        "bbb21d31-73b8-49e7-9332-e7a4cf309581",
-        "bbb2144c-e247-46b0-ad3c-bb8c6377fa9c",
-        "22697b7e-2612-4a84-8929-67489c73ac83",
-        "bbb21242-f3f4-4d71-b3a5-e457909ed821",
-        "ac3b5f68-3289-4f38-9897-cefd3854086d",
-        "bbb21330-64e5-40f3-9fc5-02998955933a",
-        "98c97ea5-0a29-45d5-bfb1-15f8f54dd193",
-        "bbb21111-5304-4d26-bad4-980701fc30ef",
-        "964d01dc-4ef0-473f-b748-e84d457d3f88",
-        "bbb21d2e-dff7-49ba-8165-a17ec4371194",
-        "0c4b9f57-6965-4533-b7c7-7a7d831f9fc1",
-        "bbb21872-4d17-4c67-bfb5-3b18942e12e4",
-        "e2521956-b608-471c-885b-e5ec8d33e61d",
-        "bbb21c06-dde2-4c2d-9b4a-c6c12b793b62",
-        "35131e8b-64d0-4149-86db-1474779c0333"
-      ],
-      "updated_message_ids": [],
-      "whitespace_restorations": [],
-      "withheld_message_ids": [
         "bbb211cd-fa40-491d-bf33-20e06d52f5dd",
         "644f0693-e380-4733-838d-a365e16bf6f4",
         "bbb215ad-ee12-4733-b603-1689970780a6",
@@ -15504,12 +16783,24 @@
         "5b54e046-c6f8-4fac-bbbf-79aa359e33f6",
         "bbb21be0-89cd-4de1-ba89-29905099311d",
         "60090899-38a7-4804-aee0-5d34ae41b11c",
+        "bbb21242-f3f4-4d71-b3a5-e457909ed821",
+        "ac3b5f68-3289-4f38-9897-cefd3854086d",
         "bbb21ba8-feef-4b01-bf5a-ade662485df2",
         "05242993-0381-4698-9ee4-8594fbfd4b31",
         "bbb2195e-70af-4ca9-b68d-9975fcf4dc51",
         "fb6bafa3-1ac9-4489-b4db-a61d948a8090",
+        "bbb21330-64e5-40f3-9fc5-02998955933a",
+        "98c97ea5-0a29-45d5-bfb1-15f8f54dd193",
+        "bbb21111-5304-4d26-bad4-980701fc30ef",
+        "964d01dc-4ef0-473f-b748-e84d457d3f88",
+        "bbb21d2e-dff7-49ba-8165-a17ec4371194",
+        "0c4b9f57-6965-4533-b7c7-7a7d831f9fc1",
+        "bbb21872-4d17-4c67-bfb5-3b18942e12e4",
+        "e2521956-b608-471c-885b-e5ec8d33e61d",
         "bbb21cb5-4e06-4b38-8996-13b925c0edc6",
         "8553b0f6-e1d6-4c52-8605-49cbe980c86f",
+        "bbb21c06-dde2-4c2d-9b4a-c6c12b793b62",
+        "35131e8b-64d0-4149-86db-1474779c0333",
         "a6d29b30-af45-4fda-99d1-a3ccbaa57aaa",
         "8ae041e5-96e8-4804-8219-ab67ddcf155b",
         "e5d49334-c3ff-4590-99d9-5768b3b10598",
@@ -15518,6 +16809,123 @@
         "737fb25f-e83d-4be5-a809-6d54c16e2f21",
         "7a492a6a-8cf3-4af9-8036-b99c673c9d51",
         "bed75946-c7f7-4343-9c8d-26ea4a66c9e9"
+      ],
+      "written_new_ids": [
+        "bbb21f68-d18a-4082-a6a5-9ed269c74092",
+        "bbb21d31-73b8-49e7-9332-e7a4cf309581",
+        "bbb2144c-e247-46b0-ad3c-bb8c6377fa9c",
+        "22697b7e-2612-4a84-8929-67489c73ac83",
+        "bbb211cd-fa40-491d-bf33-20e06d52f5dd",
+        "644f0693-e380-4733-838d-a365e16bf6f4",
+        "bbb215ad-ee12-4733-b603-1689970780a6",
+        "27fd610a-be10-4c59-917a-4151e1f01c83",
+        "bbb21e64-cd40-4349-8378-b3ed312de526",
+        "5b54e046-c6f8-4fac-bbbf-79aa359e33f6",
+        "bbb21be0-89cd-4de1-ba89-29905099311d",
+        "60090899-38a7-4804-aee0-5d34ae41b11c",
+        "bbb21242-f3f4-4d71-b3a5-e457909ed821",
+        "ac3b5f68-3289-4f38-9897-cefd3854086d",
+        "bbb21ba8-feef-4b01-bf5a-ade662485df2",
+        "05242993-0381-4698-9ee4-8594fbfd4b31",
+        "bbb2195e-70af-4ca9-b68d-9975fcf4dc51",
+        "fb6bafa3-1ac9-4489-b4db-a61d948a8090",
+        "bbb21330-64e5-40f3-9fc5-02998955933a",
+        "98c97ea5-0a29-45d5-bfb1-15f8f54dd193",
+        "bbb21111-5304-4d26-bad4-980701fc30ef",
+        "964d01dc-4ef0-473f-b748-e84d457d3f88",
+        "bbb21d2e-dff7-49ba-8165-a17ec4371194",
+        "0c4b9f57-6965-4533-b7c7-7a7d831f9fc1",
+        "bbb21872-4d17-4c67-bfb5-3b18942e12e4",
+        "e2521956-b608-471c-885b-e5ec8d33e61d",
+        "bbb21cb5-4e06-4b38-8996-13b925c0edc6",
+        "8553b0f6-e1d6-4c52-8605-49cbe980c86f",
+        "bbb21c06-dde2-4c2d-9b4a-c6c12b793b62",
+        "35131e8b-64d0-4149-86db-1474779c0333",
+        "a6d29b30-af45-4fda-99d1-a3ccbaa57aaa",
+        "8ae041e5-96e8-4804-8219-ab67ddcf155b",
+        "e5d49334-c3ff-4590-99d9-5768b3b10598",
+        "9bbec414-4a59-484b-b002-58df29d240cd",
+        "3abb0151-23e3-457a-85ae-77c1750ec1ed",
+        "737fb25f-e83d-4be5-a809-6d54c16e2f21",
+        "7a492a6a-8cf3-4af9-8036-b99c673c9d51",
+        "bed75946-c7f7-4343-9c8d-26ea4a66c9e9"
+      ],
+      "updated_message_ids": [],
+      "whitespace_restorations": [],
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb215ad-ee12-4733-b603-1689970780a6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21e64-cd40-4349-8378-b3ed312de526",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21330-64e5-40f3-9fc5-02998955933a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21111-5304-4d26-bad4-980701fc30ef",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21d2e-dff7-49ba-8165-a17ec4371194",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21cb5-4e06-4b38-8996-13b925c0edc6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "a6d29b30-af45-4fda-99d1-a3ccbaa57aaa",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "e5d49334-c3ff-4590-99d9-5768b3b10598",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "3abb0151-23e3-457a-85ae-77c1750ec1ed",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "7a492a6a-8cf3-4af9-8036-b99c673c9d51",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "8d59e716-f739-4632-a98c-68ab23c450c0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "6628ace9-adbd-4615-9826-e714459881d8",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
       ],
       "captured_attachment_references": []
     },
@@ -15566,6 +16974,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "4c7c8c54-1561-42f9-a1c6-ae43b8bd2862",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -15607,6 +17023,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -15648,6 +17065,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "66f3d363-a75b-47eb-a574-883e05d84bd9",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -15691,6 +17116,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -16388,6 +17814,116 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "37580123-cd47-4409-a1d6-bc99b42c1334",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "db9e10b7-9389-4da0-8295-35e8a2ba5e15",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "410a3202-3e2a-458c-9e58-edd117808fe8",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "402a4108-55c0-4043-9c9b-5d3a9be57e56",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "13acd916-6a8e-4d64-a425-f5ae7b656411",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "08234fff-6de4-45ef-9e9e-235dd228cd40",
+          "count": 5,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "39727d50-edd8-46ea-a4f6-7f3376c7d45e",
+          "count": 4,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "58d30392-d5c5-458d-a9ba-5bb1769637e2",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "7cbd5861-402a-4632-a330-b7eedba62f77",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "29fb6db2-4d91-42b7-9b8e-3636afba0deb",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bde85bef-4369-4546-aec5-7fa142f4ccaa",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "a29db1f8-e03e-4fbb-8c1b-de63dd4c28c1",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1ae4dd99-0a04-4c36-8fe2-8ad7da28cb9d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "13738fa7-276d-47e9-b207-814f7e530b8f",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "f02164a8-083e-4e91-ae8e-5be2e73783e3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "2a90ac0a-7ed7-491c-8371-b71e6788803b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "c0b2bb77-652b-450f-9d65-cd559c6ddb01",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "24d9a070-0f64-4001-8848-6c832e62bf5b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16480,6 +18016,44 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "b5cda931-f398-4743-8f06-e39751723721",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "1a5144de-5239-4305-a0d1-967759fa8d3c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "f37b194d-f010-440c-8c02-b915cad3baed",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "f5a8716f-7425-4c78-b69c-c783cfb38e72",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "d40d6734-9c37-406c-beed-ec8826efeb7a",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "fccf05b8-0303-44fc-bd1c-8d30b48fcb5b",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16572,6 +18146,50 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "03683971-ba4f-471c-8419-0dcd23c7ea20",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "822ed512-17be-4be0-9794-7238515f4777",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "4176587d-1911-47d0-b098-8a331fb8402f",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "73060564-70b1-451d-b59c-3cdb23587ea4",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5e577b27-c559-4356-98c2-3dbcd181ac92",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "5f6fe2c6-70ff-414f-b039-fdc85ffbdb8a",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "f53a6529-c94d-471d-90b9-3f892e175c2c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16659,6 +18277,32 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "3f3c8774-6d35-4f80-abbd-54bea6434821",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "301cae88-cfb0-4d15-a5f0-b05678bf3998",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "fbf0e589-2b65-4893-9148-67c5d062ed6c",
+          "count": 4,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "8b127012-8ab1-4f17-8db8-b3ee522c49dd",
+          "count": 7,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16705,6 +18349,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -16745,6 +18390,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "0071754d-18cc-4cbb-953f-e29b86927406",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "72a34fdb-8e36-4651-9094-cdd48c7941b0",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16785,6 +18444,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "0d555419-6fdc-44fc-a732-929a23e2cc2f",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16828,6 +18495,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "40fd5d4e-1359-4c00-93c8-14b659ae1841",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "b5e59caf-5719-4dd3-93ed-94c5f03482da",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "e2b99ef6-fe31-4694-985d-6fbfe2b355fe",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16867,6 +18554,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb2182b-61b9-403e-aa62-ea5a8d497210",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16928,6 +18623,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21f90-8914-4682-add4-f48e7b7f0942",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb215ef-362b-48be-9596-15f5431a4b2d",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "bbb21fa7-4fa4-48a5-9b75-4ad75151c4cd",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -16969,6 +18684,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21fc6-a9d6-45dc-9530-90c8dc5b24a5",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb213ed-e335-42e6-a36e-325f57632f4c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb215ec-31a4-4bf3-9697-c8efaa092178",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -17012,6 +18747,32 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "7287990b-880b-4c2d-87db-3c1339ee13f5",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "64b05a6a-bab5-478d-a37b-a71698ca41e2",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "0044caa6-c777-4aff-bb0c-c415946a3e56",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "989af54f-4351-4db8-894f-38b2425dc39b",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -17051,6 +18812,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21cbc-b8fc-4a7c-bb85-b6dde2994851",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -17123,6 +18892,12 @@
       "written_message_ids": [
         "07908ed2-ff61-4c1b-8166-368288297a17",
         "0c2ea2ad-7226-42a7-b8cc-26489955c783",
+        "c63abd83-a5ea-4e04-aeb8-e121b8ab1b75",
+        "3bad99bc-c3d8-43a0-8341-a0d525fc8ec9",
+        "952b0340-7795-4a54-b542-b71f5de8c8e1",
+        "edcf870c-6bb0-4964-aec1-7b138c0a2d65",
+        "faf03ce9-5e60-46b5-980f-ae87184c770a",
+        "e60f55ad-8b32-4699-837b-b8cff551146d",
         "ec97ded0-1518-4b72-99d3-d0016b66895f",
         "e7f6d0a9-d3ef-42af-9f42-56e85e037a6b",
         "f74b2062-7979-4120-a964-c93eb710d25f",
@@ -17131,6 +18906,12 @@
       "written_new_ids": [
         "07908ed2-ff61-4c1b-8166-368288297a17",
         "0c2ea2ad-7226-42a7-b8cc-26489955c783",
+        "c63abd83-a5ea-4e04-aeb8-e121b8ab1b75",
+        "3bad99bc-c3d8-43a0-8341-a0d525fc8ec9",
+        "952b0340-7795-4a54-b542-b71f5de8c8e1",
+        "edcf870c-6bb0-4964-aec1-7b138c0a2d65",
+        "faf03ce9-5e60-46b5-980f-ae87184c770a",
+        "e60f55ad-8b32-4699-837b-b8cff551146d",
         "ec97ded0-1518-4b72-99d3-d0016b66895f",
         "e7f6d0a9-d3ef-42af-9f42-56e85e037a6b",
         "f74b2062-7979-4120-a964-c93eb710d25f",
@@ -17138,13 +18919,26 @@
       ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
-      "withheld_message_ids": [
-        "c63abd83-a5ea-4e04-aeb8-e121b8ab1b75",
-        "3bad99bc-c3d8-43a0-8341-a0d525fc8ec9",
-        "952b0340-7795-4a54-b542-b71f5de8c8e1",
-        "edcf870c-6bb0-4964-aec1-7b138c0a2d65",
-        "faf03ce9-5e60-46b5-980f-ae87184c770a",
-        "e60f55ad-8b32-4699-837b-b8cff551146d"
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "952b0340-7795-4a54-b542-b71f5de8c8e1",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "a225c1bf-8d13-4ea3-a622-cdcc7fedcd41",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bd08676f-7433-4f8e-b792-dbff59a9dcfe",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
       ],
       "captured_attachment_references": []
     },
@@ -17251,6 +19045,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -17292,6 +19087,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -17647,6 +19443,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "4cd13d20-767e-472e-bfde-de92b03d1bcc",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -17687,6 +19491,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -17748,6 +19553,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21220-9dbb-4963-b7df-13efda43cb49",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -17790,6 +19603,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -17830,6 +19644,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -17908,6 +19723,10 @@
         "b8f2203b-7a2d-4bfe-840e-397c883ea8f8",
         "be7f5fe5-b0f3-4baf-9333-4ae1a5315cb6",
         "c2b9f40a-bd88-4efb-992e-1dc7e0b86451",
+        "2e8260b5-72cd-45e6-93ef-f80922c0a22c",
+        "87f7f78d-a9be-42e1-9680-293950905925",
+        "a7104e1c-afc2-476a-a2f3-d24a1ecada0b",
+        "7af3e911-f1a7-48ae-988a-2a93e3306e7a",
         "b2eec318-83dd-434a-8c48-c335484a077e",
         "13d39c9b-2cdb-4558-8096-3db17a8bd1d1",
         "250aa6c4-1ae9-43dc-b729-46aff961a936"
@@ -17919,17 +19738,30 @@
         "b8f2203b-7a2d-4bfe-840e-397c883ea8f8",
         "be7f5fe5-b0f3-4baf-9333-4ae1a5315cb6",
         "c2b9f40a-bd88-4efb-992e-1dc7e0b86451",
+        "2e8260b5-72cd-45e6-93ef-f80922c0a22c",
+        "87f7f78d-a9be-42e1-9680-293950905925",
+        "a7104e1c-afc2-476a-a2f3-d24a1ecada0b",
+        "7af3e911-f1a7-48ae-988a-2a93e3306e7a",
         "b2eec318-83dd-434a-8c48-c335484a077e",
         "13d39c9b-2cdb-4558-8096-3db17a8bd1d1",
         "250aa6c4-1ae9-43dc-b729-46aff961a936"
       ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
-      "withheld_message_ids": [
-        "2e8260b5-72cd-45e6-93ef-f80922c0a22c",
-        "87f7f78d-a9be-42e1-9680-293950905925",
-        "a7104e1c-afc2-476a-a2f3-d24a1ecada0b",
-        "7af3e911-f1a7-48ae-988a-2a93e3306e7a"
+      "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "b2eec318-83dd-434a-8c48-c335484a077e",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "5dbb8666-1955-4a0a-b92f-e16cb648fd68",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
       ],
       "captured_attachment_references": []
     },
@@ -17973,6 +19805,26 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "96ad7c26-6bc2-4593-b718-70750fe06609",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "96ad7c26-6bc2-4593-b718-70750fe06609",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb2177b-9792-4d4b-9afd-2e2156f39c2c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18017,6 +19869,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21cc6-fea5-4635-942e-c7ae987d1f40",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "c6b9a37e-0e5c-4596-9d21-1ac6fdb342e3",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18061,6 +19927,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18101,6 +19968,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "f85b8640-89ef-44ce-9a07-352b742135d6",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18146,6 +20021,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18186,6 +20062,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18231,6 +20108,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "39f503e9-bb03-42e2-a982-ff46f68418ea",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18276,6 +20161,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18315,6 +20201,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18355,6 +20242,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "128bd0ae-78e4-4229-9491-00ccff775cf6",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18394,6 +20289,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21763-92a2-46d2-b3ff-81d194cd0c71",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18437,6 +20340,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18478,6 +20382,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18760,6 +20665,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18775,40 +20681,65 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
-      "path": null,
+      "updated_at": 1790056446.831894,
+      "path": "ChatGPT/最近/会话原文/6ab11940-50e0-83ec-a704-f7f6ea29e4dc.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ab11940-50e0-83ec-a704-f7f6ea29e4dc",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-%E7%90%86%E6%80%A7%E5%AE%A2%E8%A7%82%E5%88%86%E6%9E%90-6ab11940-50e0-83ec-a704-f7f6ea29e4dc-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "bbb21819-875a-4991-823f-8f7266000415",
-        "b302c46b-cbd3-452a-9df3-b2c8782b1e12",
-        "bbb21f60-be53-475b-a0d1-f604548e96b0",
-        "96738f31-cb15-4427-8163-2ec7e0701d4e",
-        "bbb21108-9064-4fa9-922c-40adc5cfbffe",
-        "0436c29d-9514-4099-8a39-efdeba434349",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "bbb21c72-e182-4471-a790-4ceb316902d4",
+        "047b5d99-c12a-4d95-93ea-88f065897630",
+        "bbb216e3-c99e-4d21-8675-2d84b0494f24",
+        "6ff2b301-4690-4556-990e-89a4e648b5ce",
+        "bf55ecc7-f5fd-454b-924e-b60308ee20d4",
         "bbb21063-2154-4d18-8d52-fbe045639e84",
         "347d4fd8-6f6b-4ba6-9c5b-33c8ecb475c8",
-        "bf55ecc7-f5fd-454b-924e-b60308ee20d4"
+        "bbb21108-9064-4fa9-922c-40adc5cfbffe",
+        "0436c29d-9514-4099-8a39-efdeba434349",
+        "bbb21f60-be53-475b-a0d1-f604548e96b0",
+        "96738f31-cb15-4427-8163-2ec7e0701d4e",
+        "bbb21819-875a-4991-823f-8f7266000415",
+        "b302c46b-cbd3-452a-9df3-b2c8782b1e12"
       ],
+      "new_message_ids": [
+        "bbb21c72-e182-4471-a790-4ceb316902d4",
+        "047b5d99-c12a-4d95-93ea-88f065897630",
+        "bbb216e3-c99e-4d21-8675-2d84b0494f24",
+        "6ff2b301-4690-4556-990e-89a4e648b5ce"
+      ],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 10294,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-11-27-理性客观分析-6ab11940-50e0-83ec-a704-f7f6ea29e4dc-聊天记录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "bbb21c72-e182-4471-a790-4ceb316902d4",
+        "047b5d99-c12a-4d95-93ea-88f065897630",
+        "bbb216e3-c99e-4d21-8675-2d84b0494f24",
+        "6ff2b301-4690-4556-990e-89a4e648b5ce"
+      ],
+      "written_new_ids": [
+        "bbb21c72-e182-4471-a790-4ceb316902d4",
+        "047b5d99-c12a-4d95-93ea-88f065897630",
+        "bbb216e3-c99e-4d21-8675-2d84b0494f24",
+        "6ff2b301-4690-4556-990e-89a4e648b5ce"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bf55ecc7-f5fd-454b-924e-b60308ee20d4",
+          "count": 4,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18853,6 +20784,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb2190e-0a95-4b08-b40a-8016593cc597",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "bbb21bb1-1222-433f-99b7-bc7652c5040f",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18899,6 +20844,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bbb21f0e-7848-4617-8d19-6a290020bcc9",
+          "count": 2,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18914,24 +20867,22 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1760496246.249549,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-68ef0a55-38c8-8323-8f43-dae8e77ecb7e",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-%E5%AD%97%E4%BD%93%E5%8F%98%E5%BD%A2%E7%94%9F%E6%88%90%E5%9B%BE%E7%89%87-68ef0a55-38c8-8323-8f43-dae8e77ecb7e-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
-      "only_user_messages": false,
+      "only_user_messages": true,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "54479a67-abed-442f-b491-534e71699642"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 160,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-11-27-字体变形生成图片-68ef0a55-38c8-8323-8f43-dae8e77ecb7e-聊天记录.md"
       ],
@@ -18940,6 +20891,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "54479a67-abed-442f-b491-534e71699642",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -18955,25 +20914,23 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1791975584.942066,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6acf5ff3-d898-83ec-b725-009e0bd4e53a",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-27-%E6%80%BB%E7%BB%93%E8%8C%83%E5%8A%9B%E6%96%87%E8%A7%84%E5%88%92-6acf5ff3-d898-83ec-b725-009e0bd4e53a-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "dc3b4849-4011-4908-af27-3ed681df3ec8",
         "731ba0a6-7b9f-4dac-a71a-08ebe502c31a"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 10811,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-10-14-总结范力文规划-完整文字.md",
         "ChatGPT/最近/近30天/2026-11-27-总结范力文规划-6acf5ff3-d898-83ec-b725-009e0bd4e53a-补录.md"
@@ -18983,6 +20940,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -18998,41 +20956,87 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
-      "path": null,
+      "updated_at": 1795485659.01451,
+      "path": "ChatGPT/项目/新像素学习第二阶段/会话原文/6b043a55-3a24-83ec-9f84-235f06f8facc.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6b043a55-3a24-83ec-9f84-235f06f8facc",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%96%B0%E5%83%8F%E7%B4%A0%E5%AD%A6%E4%B9%A0%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-27-App%E6%94%B9%E7%89%88%E5%BB%BA%E8%AE%AE-6b043a55-3a24-83ec-9f84-235f06f8facc-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "cdffe9a6-c184-4daa-bfdc-c1892c47b8b7",
-        "48ce0a36-1450-415d-b124-cb5ef3ec9027",
-        "7662e45e-8489-41df-a3cc-84ec1da27954",
-        "d36109b3-3017-40ea-b079-e68c9c27a0f9",
-        "4fa00631-3477-4372-9a5a-7ca1f3165e07",
-        "4a68a50b-e545-4b48-b6ff-3679ae01bde7",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "5b4d4f68-c778-4efa-8fe0-e1ac115de492",
+        "da3e34fd-ffb4-4d55-b51d-d0c7cf051061",
+        "f0262ac3-60c2-4539-b2e4-f15f5344e147",
+        "e02dbe91-1ed7-4031-8a01-b169e382895b",
+        "f35ca626-f450-482b-97eb-3618ba899275",
+        "3be65661-0d4d-4ad3-8b9a-819221556a25",
+        "de2b334f-e362-4173-91dd-ec8d049d0bf9",
+        "d9be0095-4175-4f35-ac47-33ac21f7957b",
+        "620a6f3c-9f93-489e-a2c0-7633fb833d14",
+        "b732c0ab-68a0-4acd-bb48-add584a10fe6",
+        "f5d90473-6b69-41e1-a269-7324a9203509",
+        "e7c2d865-1918-4464-bfbc-73ec14aaf020",
+        "36c97dad-adf0-48a4-a30c-421d5e09eacc",
         "583e65e3-013c-4289-bceb-95792b66d0b2",
         "44e62e63-34ae-4ebd-b4f4-5f591e46435c",
-        "36c97dad-adf0-48a4-a30c-421d5e09eacc",
-        "e7c2d865-1918-4464-bfbc-73ec14aaf020"
+        "4fa00631-3477-4372-9a5a-7ca1f3165e07",
+        "4a68a50b-e545-4b48-b6ff-3679ae01bde7",
+        "7662e45e-8489-41df-a3cc-84ec1da27954",
+        "d36109b3-3017-40ea-b079-e68c9c27a0f9",
+        "cdffe9a6-c184-4daa-bfdc-c1892c47b8b7",
+        "48ce0a36-1450-415d-b124-cb5ef3ec9027"
       ],
+      "new_message_ids": [
+        "5b4d4f68-c778-4efa-8fe0-e1ac115de492",
+        "da3e34fd-ffb4-4d55-b51d-d0c7cf051061",
+        "f0262ac3-60c2-4539-b2e4-f15f5344e147",
+        "e02dbe91-1ed7-4031-8a01-b169e382895b",
+        "f35ca626-f450-482b-97eb-3618ba899275",
+        "3be65661-0d4d-4ad3-8b9a-819221556a25",
+        "de2b334f-e362-4173-91dd-ec8d049d0bf9",
+        "d9be0095-4175-4f35-ac47-33ac21f7957b",
+        "620a6f3c-9f93-489e-a2c0-7633fb833d14",
+        "b732c0ab-68a0-4acd-bb48-add584a10fe6",
+        "f5d90473-6b69-41e1-a269-7324a9203509"
+      ],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 19035,
       "previous_files": [
         "ChatGPT/项目/新像素学习第二阶段/聊天记录/2026-11-27-App改版建议-6b043a55-3a24-83ec-9f84-235f06f8facc-聊天记录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "5b4d4f68-c778-4efa-8fe0-e1ac115de492",
+        "da3e34fd-ffb4-4d55-b51d-d0c7cf051061",
+        "f0262ac3-60c2-4539-b2e4-f15f5344e147",
+        "e02dbe91-1ed7-4031-8a01-b169e382895b",
+        "f35ca626-f450-482b-97eb-3618ba899275",
+        "3be65661-0d4d-4ad3-8b9a-819221556a25",
+        "de2b334f-e362-4173-91dd-ec8d049d0bf9",
+        "d9be0095-4175-4f35-ac47-33ac21f7957b",
+        "620a6f3c-9f93-489e-a2c0-7633fb833d14",
+        "b732c0ab-68a0-4acd-bb48-add584a10fe6",
+        "f5d90473-6b69-41e1-a269-7324a9203509"
+      ],
+      "written_new_ids": [
+        "5b4d4f68-c778-4efa-8fe0-e1ac115de492",
+        "da3e34fd-ffb4-4d55-b51d-d0c7cf051061",
+        "f0262ac3-60c2-4539-b2e4-f15f5344e147",
+        "e02dbe91-1ed7-4031-8a01-b169e382895b",
+        "f35ca626-f450-482b-97eb-3618ba899275",
+        "3be65661-0d4d-4ad3-8b9a-819221556a25",
+        "de2b334f-e362-4173-91dd-ec8d049d0bf9",
+        "d9be0095-4175-4f35-ac47-33ac21f7957b",
+        "620a6f3c-9f93-489e-a2c0-7633fb833d14",
+        "b732c0ab-68a0-4acd-bb48-add584a10fe6",
+        "f5d90473-6b69-41e1-a269-7324a9203509"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19049,32 +21053,65 @@
       "pinned_index": null,
       "archived": false,
       "updated_at": 1794830824.655508,
-      "path": null,
+      "path": "ChatGPT/项目/新像素学习第一阶段/会话原文/6af9a9fe-3210-83ec-b919-79e45f5a7f50.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6af9a9fe-3210-83ec-b919-79e45f5a7f50",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E9%A1%B9%E7%9B%AE/%E6%96%B0%E5%83%8F%E7%B4%A0%E5%AD%A6%E4%B9%A0%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5/%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95/2026-11-27-APP%E6%94%B9%E7%89%88%E6%80%9D%E8%B7%AF%E6%A2%B3%E7%90%86-6af9a9fe-3210-83ec-b919-79e45f5a7f50-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "部分已读",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
+      "read_status": "本轮已读",
+      "read_errors": [],
       "read_message_ids": [
+        "f90ed294-f84a-4d13-a266-9bef1e47c94a",
+        "e7206441-bf14-44e7-824c-10c84988b7ef",
+        "ea5ca701-ad22-4416-91cf-fa60ac7e052c",
+        "a9d23a35-0657-451b-831e-99d7fd404ee1",
+        "71729e00-0d96-49f5-aef9-1b7bd3d6958d",
+        "0d72ef62-7219-48b7-9a2e-319bde171e54",
+        "aec59f9e-49ca-4c91-ab66-77ed7846a02d",
+        "177e832b-2db1-4ee3-9fc1-edf7d79893c2",
+        "fe8a2a73-1b4a-4eef-9156-7c833ba393fd",
+        "7661628e-2fe2-4d73-a324-c7b131e08d51",
+        "50e7f9d4-d885-4dae-8f53-c1237ae8d182",
+        "6f046dfa-3916-4f47-8b56-13b1986d1765",
+        "b5f3e9b4-d664-4ed7-b1ac-2db5126f7e82",
+        "2768ca3f-88d1-4723-8bba-34f1738785cc",
+        "c5d5ac8c-51fa-40bf-8bd1-87b1df3726f7",
+        "f53e6aa0-fc08-4fb5-8f47-b48f2c997980",
+        "b5568d25-db97-4244-895b-de18b3424fb3",
+        "c9b49559-e99c-45b0-b22f-36829984a0bd",
+        "3ad5b025-bac1-49f2-b861-b721cde1679c",
+        "0bb58ea5-5134-444f-9b7f-05718ce5c355",
+        "55fa8936-18c5-4451-ab46-b64de49ed5f4",
+        "f384a22b-cddf-435d-a523-722473139461",
+        "58a224f3-5c16-4aea-81ea-5c73007daa49",
         "d7e7546f-6f91-4a87-a8c9-1d8ab036763b",
         "f88131d4-ce64-449a-aa55-539663b4dafb"
       ],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "f384a22b-cddf-435d-a523-722473139461",
-        "58a224f3-5c16-4aea-81ea-5c73007daa49",
-        "0bb58ea5-5134-444f-9b7f-05718ce5c355",
-        "55fa8936-18c5-4451-ab46-b64de49ed5f4",
-        "c9b49559-e99c-45b0-b22f-36829984a0bd",
-        "3ad5b025-bac1-49f2-b861-b721cde1679c",
-        "b5568d25-db97-4244-895b-de18b3424fb3"
+      "new_message_ids": [
+        "f90ed294-f84a-4d13-a266-9bef1e47c94a",
+        "e7206441-bf14-44e7-824c-10c84988b7ef",
+        "ea5ca701-ad22-4416-91cf-fa60ac7e052c",
+        "a9d23a35-0657-451b-831e-99d7fd404ee1",
+        "71729e00-0d96-49f5-aef9-1b7bd3d6958d",
+        "0d72ef62-7219-48b7-9a2e-319bde171e54",
+        "aec59f9e-49ca-4c91-ab66-77ed7846a02d",
+        "177e832b-2db1-4ee3-9fc1-edf7d79893c2",
+        "fe8a2a73-1b4a-4eef-9156-7c833ba393fd",
+        "7661628e-2fe2-4d73-a324-c7b131e08d51",
+        "50e7f9d4-d885-4dae-8f53-c1237ae8d182",
+        "6f046dfa-3916-4f47-8b56-13b1986d1765",
+        "b5f3e9b4-d664-4ed7-b1ac-2db5126f7e82",
+        "2768ca3f-88d1-4723-8bba-34f1738785cc",
+        "c5d5ac8c-51fa-40bf-8bd1-87b1df3726f7",
+        "f53e6aa0-fc08-4fb5-8f47-b48f2c997980"
       ],
-      "possible_truncation_ids": [],
+      "prior_only_message_ids": [],
+      "possible_truncation_ids": [
+        "0d72ef62-7219-48b7-9a2e-319bde171e54",
+        "7661628e-2fe2-4d73-a324-c7b131e08d51"
+      ],
       "attachment_references": [],
-      "characters": 618,
+      "characters": 57817,
       "previous_files": [
         "ChatGPT/项目/新像素学习第一阶段/2026-11-16-PM-UX-UI-Engineering-AI全链路方法论-可读取节选.md",
         "ChatGPT/项目/新像素学习第一阶段/2026-11-16-六只脚App全面改版方法论-可读取节选.md",
@@ -19082,11 +21119,65 @@
         "ChatGPT/项目/新像素学习第一阶段/聊天记录/2026-11-16-APP改版思路梳理-6af9a9fe-3210-83ec-b919-79e45f5a7f50-聊天记录.md",
         "ChatGPT/项目/新像素学习第一阶段/聊天记录/2026-11-27-APP改版思路梳理-6af9a9fe-3210-83ec-b919-79e45f5a7f50-补录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "f90ed294-f84a-4d13-a266-9bef1e47c94a",
+        "e7206441-bf14-44e7-824c-10c84988b7ef",
+        "ea5ca701-ad22-4416-91cf-fa60ac7e052c",
+        "a9d23a35-0657-451b-831e-99d7fd404ee1",
+        "71729e00-0d96-49f5-aef9-1b7bd3d6958d",
+        "0d72ef62-7219-48b7-9a2e-319bde171e54",
+        "aec59f9e-49ca-4c91-ab66-77ed7846a02d",
+        "177e832b-2db1-4ee3-9fc1-edf7d79893c2",
+        "fe8a2a73-1b4a-4eef-9156-7c833ba393fd",
+        "7661628e-2fe2-4d73-a324-c7b131e08d51",
+        "50e7f9d4-d885-4dae-8f53-c1237ae8d182",
+        "6f046dfa-3916-4f47-8b56-13b1986d1765",
+        "b5f3e9b4-d664-4ed7-b1ac-2db5126f7e82",
+        "2768ca3f-88d1-4723-8bba-34f1738785cc",
+        "c5d5ac8c-51fa-40bf-8bd1-87b1df3726f7",
+        "f53e6aa0-fc08-4fb5-8f47-b48f2c997980"
+      ],
+      "written_new_ids": [
+        "f90ed294-f84a-4d13-a266-9bef1e47c94a",
+        "e7206441-bf14-44e7-824c-10c84988b7ef",
+        "ea5ca701-ad22-4416-91cf-fa60ac7e052c",
+        "a9d23a35-0657-451b-831e-99d7fd404ee1",
+        "71729e00-0d96-49f5-aef9-1b7bd3d6958d",
+        "0d72ef62-7219-48b7-9a2e-319bde171e54",
+        "aec59f9e-49ca-4c91-ab66-77ed7846a02d",
+        "177e832b-2db1-4ee3-9fc1-edf7d79893c2",
+        "fe8a2a73-1b4a-4eef-9156-7c833ba393fd",
+        "7661628e-2fe2-4d73-a324-c7b131e08d51",
+        "50e7f9d4-d885-4dae-8f53-c1237ae8d182",
+        "6f046dfa-3916-4f47-8b56-13b1986d1765",
+        "b5f3e9b4-d664-4ed7-b1ac-2db5126f7e82",
+        "2768ca3f-88d1-4723-8bba-34f1738785cc",
+        "c5d5ac8c-51fa-40bf-8bd1-87b1df3726f7",
+        "f53e6aa0-fc08-4fb5-8f47-b48f2c997980"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "ea5ca701-ad22-4416-91cf-fa60ac7e052c",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "b5f3e9b4-d664-4ed7-b1ac-2db5126f7e82",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": false
+        },
+        {
+          "message_id": "c5d5ac8c-51fa-40bf-8bd1-87b1df3726f7",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19102,27 +21193,25 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1794913230.031086,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6afc3388-68f4-83ec-9d94-17a4ce521494",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-27-Codex%E9%A2%9D%E5%BA%A6%E6%B6%88%E8%80%97%E8%AF%B4%E6%98%8E-6afc3388-68f4-83ec-9d94-17a4ce521494-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "c32e06ea-4a70-4f74-95c6-dfe65eb91773",
-        "bab8949f-17dd-4b76-ae3a-cc5401f3c546",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "3cc7ca9f-26f5-45d0-a9a0-84da008eedf8",
-        "9f85c8bc-bb6e-4bf0-8a76-bb421e5756c2"
+        "9f85c8bc-bb6e-4bf0-8a76-bb421e5756c2",
+        "c32e06ea-4a70-4f74-95c6-dfe65eb91773",
+        "bab8949f-17dd-4b76-ae3a-cc5401f3c546"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 743,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-11-27-Codex额度消耗说明-6afc3388-68f4-83ec-9d94-17a4ce521494-聊天记录.md"
       ],
@@ -19131,6 +21220,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19146,42 +21236,59 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
-      "path": null,
+      "updated_at": 1793094401.701101,
+      "path": "ChatGPT/最近/会话原文/6ae0445a-7f80-83ec-88dd-f9149c996624.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ae0445a-7f80-83ec-88dd-f9149c996624",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-27-Figma%E8%8F%9C%E5%8D%95%E8%AF%B4%E6%98%8E-6ae0445a-7f80-83ec-88dd-f9149c996624-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "bbb21162-99ee-47f5-b77c-df357b0b7537",
-        "dba0fb65-de97-5105-aed3-6217be480c4c",
-        "bbb21c64-4338-4789-a220-7c982619ffe6",
-        "76883743-21ae-5898-a64d-16bf3ffbd1c1",
-        "fe79a0da-c6cb-4459-946b-28d119033750",
-        "3390337d-6d71-55ee-bf91-918e0f22d101",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "1444d444-a640-4022-add5-b210779b3dec",
+        "d105544d-f4f3-5c3d-aa16-41b3ef6d2bfc",
+        "d46a3b93-34a5-4190-bc3c-4e7bcb5f6fda",
+        "60957efc-1090-53ff-a197-0fd35a6c2208",
         "515d33b0-de71-4b8c-8a30-df88cfd215b8",
         "1f3f6c2a-5335-5da7-aca9-1df856601386",
-        "d46a3b93-34a5-4190-bc3c-4e7bcb5f6fda",
-        "60957efc-1090-53ff-a197-0fd35a6c2208"
+        "fe79a0da-c6cb-4459-946b-28d119033750",
+        "3390337d-6d71-55ee-bf91-918e0f22d101",
+        "bbb21c64-4338-4789-a220-7c982619ffe6",
+        "76883743-21ae-5898-a64d-16bf3ffbd1c1",
+        "bbb21162-99ee-47f5-b77c-df357b0b7537",
+        "dba0fb65-de97-5105-aed3-6217be480c4c"
       ],
+      "new_message_ids": [
+        "1444d444-a640-4022-add5-b210779b3dec",
+        "d105544d-f4f3-5c3d-aa16-41b3ef6d2bfc"
+      ],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 6047,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-10-27-Figma菜单说明-完整文字.md",
         "ChatGPT/最近/近30天/2026-11-27-Figma菜单说明-6ae0445a-7f80-83ec-88dd-f9149c996624-补录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "1444d444-a640-4022-add5-b210779b3dec",
+        "d105544d-f4f3-5c3d-aa16-41b3ef6d2bfc"
+      ],
+      "written_new_ids": [
+        "1444d444-a640-4022-add5-b210779b3dec",
+        "d105544d-f4f3-5c3d-aa16-41b3ef6d2bfc"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "1444d444-a640-4022-add5-b210779b3dec",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": false
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19225,6 +21332,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19240,41 +21348,58 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
-      "path": null,
+      "updated_at": 1791292808.995511,
+      "path": "ChatGPT/最近/会话原文/6ac48aab-29c0-83ec-9434-66213c4ed8b1.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ac48aab-29c0-83ec-9434-66213c4ed8b1",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-Figma%E7%9D%80%E8%89%B2%E5%99%A8%E7%94%A8%E6%B3%95-6ac48aab-29c0-83ec-9434-66213c4ed8b1-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "5d029041-b789-453f-846f-b989df8639e9",
-        "437b9162-b623-4f62-94b1-b5f1602c3901",
-        "4a1f62f5-d777-4444-b6cd-8bc6a8b29deb",
-        "0da8578b-b0b9-4450-b4de-2aa197cf0f90",
-        "68a827dd-08be-40dd-96cb-08b24057c397",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "0ebdc5a2-6d0f-447f-a48a-b793392263c4",
+        "d41f9084-5944-45fc-b55d-44dd42e2a3e6",
+        "d8a6c1cb-61a5-401c-b06b-537575f47859",
+        "eded6105-9277-4bdb-b525-646e3efa858b",
         "44218913-37d3-4ce2-805f-42d38a57a21e",
         "df4f456a-b0d8-466b-aca0-78dc13a89105",
-        "d8a6c1cb-61a5-401c-b06b-537575f47859",
-        "eded6105-9277-4bdb-b525-646e3efa858b"
+        "68a827dd-08be-40dd-96cb-08b24057c397",
+        "4a1f62f5-d777-4444-b6cd-8bc6a8b29deb",
+        "0da8578b-b0b9-4450-b4de-2aa197cf0f90",
+        "5d029041-b789-453f-846f-b989df8639e9",
+        "437b9162-b623-4f62-94b1-b5f1602c3901"
       ],
+      "new_message_ids": [
+        "0ebdc5a2-6d0f-447f-a48a-b793392263c4",
+        "d41f9084-5944-45fc-b55d-44dd42e2a3e6"
+      ],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 6546,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-10-06-Figma着色器用法-6ac48aab-29c0-83ec-9434-66213c4ed8b1-聊天记录.md",
         "ChatGPT/最近/更早聊天/2026-11-27-Figma着色器用法-6ac48aab-29c0-83ec-9434-66213c4ed8b1-补录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "0ebdc5a2-6d0f-447f-a48a-b793392263c4",
+        "d41f9084-5944-45fc-b55d-44dd42e2a3e6"
+      ],
+      "written_new_ids": [
+        "0ebdc5a2-6d0f-447f-a48a-b793392263c4",
+        "d41f9084-5944-45fc-b55d-44dd42e2a3e6"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "4a1f62f5-d777-4444-b6cd-8bc6a8b29deb",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19290,25 +21415,23 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1791033694.070127,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ac10145-a820-83ec-a7ad-cb9658825ad9",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-GitHub%E5%B8%AE%E5%8A%A9-6ac10145-a820-83ec-a7ad-cb9658825ad9-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "d845fc7a-7557-4182-a700-62b015aa5fdb",
         "944b189a-f90d-49c6-98df-9df56066aabe"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 326,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-10-03-GitHub帮助-6ac10145-a820-83ec-a7ad-cb9658825ad9-聊天记录.md",
         "ChatGPT/最近/更早聊天/2026-11-27-GitHub帮助-6ac10145-a820-83ec-a7ad-cb9658825ad9-补录.md"
@@ -19318,6 +21441,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19333,25 +21457,23 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1789905811.856929,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6aafc55b-f844-83ec-a3f7-74c82743698b",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-GitHub%E8%AE%BA%E6%96%87%E5%86%99%E4%BD%9CSkill-6aafc55b-f844-83ec-a3f7-74c82743698b-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "ab2f8487-a280-435c-be55-84f203100b47",
         "8fcd6c9a-1549-4615-a7e5-be9501228c32"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 2027,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-11-27-GitHub论文写作Skill-6aafc55b-f844-83ec-a3f7-74c82743698b-聊天记录.md"
       ],
@@ -19360,6 +21482,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19375,31 +21498,29 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1790240766.864292,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ab2dbbe-11cc-83ec-b904-e9a5dec6a99e",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-GPT%20Pro%E4%BB%B7%E6%A0%BC%E5%A4%A7%E5%B0%8F%E8%A7%84%E5%BE%8B-6ab2dbbe-11cc-83ec-b904-e9a5dec6a99e-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "7950610a-810c-4cdf-a9f4-db67ddecd72e",
-        "1109e04f-4043-4b82-96a9-62717e47449a",
-        "06087660-0a07-45a1-ad41-d262ac7d63b7",
-        "50c937c9-4bc2-4811-b1e9-3967920e65e8",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "bbb21878-efa2-4bb4-87e5-6547acc7a9b6",
+        "a89a802b-d07b-4e13-b3fc-ef4b8129de8d",
         "bbb21b4a-701d-4c07-a71e-fa3ff601772a",
         "b7424bb2-8bb8-4ab3-8390-0372298961d7",
-        "bbb21878-efa2-4bb4-87e5-6547acc7a9b6",
-        "a89a802b-d07b-4e13-b3fc-ef4b8129de8d"
+        "06087660-0a07-45a1-ad41-d262ac7d63b7",
+        "50c937c9-4bc2-4811-b1e9-3967920e65e8",
+        "7950610a-810c-4cdf-a9f4-db67ddecd72e",
+        "1109e04f-4043-4b82-96a9-62717e47449a"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 5441,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-09-22-GPT Pro价格大小规律-6ab2dbbe-11cc-83ec-b904-e9a5dec6a99e-聊天记录.md",
         "ChatGPT/最近/更早聊天/2026-11-27-GPT Pro价格大小规律-6ab2dbbe-11cc-83ec-b904-e9a5dec6a99e-补录.md"
@@ -19409,6 +21530,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "7950610a-810c-4cdf-a9f4-db67ddecd72e",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19452,6 +21581,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19467,25 +21597,23 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1791119988.64319,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ac2523f-4c30-83ec-8764-465e95c8d04e",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-Keynote%E4%BB%8B%E7%BB%8D-6ac2523f-4c30-83ec-8764-465e95c8d04e-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "55b70026-74ab-4e47-8149-b3fbd2d59f9a",
         "04a00c28-7523-4c83-9990-06d7fa346513"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 961,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-11-27-Keynote介绍-6ac2523f-4c30-83ec-8764-465e95c8d04e-聊天记录.md"
       ],
@@ -19494,6 +21622,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19541,6 +21670,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "bc94b54a-5321-47fa-add1-aa4a5b404a0a",
+          "count": 2,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19556,25 +21693,23 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1793934801.515268,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6aed4592-e9bc-83ec-9688-ad4fc99cad9b",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-27-Plus%E7%94%A8%E6%88%B7%E6%9B%B4%E6%96%B0%E5%BD%B1%E5%93%8D-6aed4592-e9bc-83ec-9688-ad4fc99cad9b-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
         "8724b99b-e0f6-4112-8495-1d7654f2250a",
         "660aa989-c4fe-4b41-8f0f-1d5feb7739ff"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 2075,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-11-06-Plus用户更新影响-完整文字.md",
         "ChatGPT/最近/近30天/2026-11-27-Plus用户更新影响-6aed4592-e9bc-83ec-9688-ad4fc99cad9b-补录.md"
@@ -19584,6 +21719,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19629,6 +21765,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19644,33 +21781,31 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": true,
-      "updated_at": null,
+      "updated_at": 1793951354.156717,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6aed814d-fe5c-83ec-a87b-88ddae0eee3c",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-27-vivo%E4%B8%8EOPPO%E5%AF%B9%E6%AF%94-6aed814d-fe5c-83ec-a87b-88ddae0eee3c-%E8%A1%A5%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "1146b558-d1e3-4394-97d1-c63f89ad31e6",
-        "b7f0fdab-e056-4795-a446-659ba3dcdd87",
-        "ef4f2317-42ad-4e92-817a-951771813bef",
-        "e8c18304-424a-426c-b8e6-a916b7f5c5cb",
-        "7c1fd034-ff09-4db5-8081-994bfebc48fe",
-        "eb9ea82b-cec0-4c58-8321-d8c393f60bd9",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "c7e03081-666c-4e8c-93ef-cbc8762bf3a8",
+        "18fc07e0-3023-43b7-8fa8-713627863e41",
         "414cd069-d235-414e-bef9-ac896c0c9402",
         "baf804a7-78b2-4e8f-9a58-93788d3a573f",
-        "c7e03081-666c-4e8c-93ef-cbc8762bf3a8",
-        "18fc07e0-3023-43b7-8fa8-713627863e41"
+        "7c1fd034-ff09-4db5-8081-994bfebc48fe",
+        "eb9ea82b-cec0-4c58-8321-d8c393f60bd9",
+        "ef4f2317-42ad-4e92-817a-951771813bef",
+        "e8c18304-424a-426c-b8e6-a916b7f5c5cb",
+        "1146b558-d1e3-4394-97d1-c63f89ad31e6",
+        "b7f0fdab-e056-4795-a446-659ba3dcdd87"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 8500,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-11-06-vivo与OPPO对比-完整文字.md",
         "ChatGPT/最近/近30天/2026-11-27-vivo与OPPO对比-6aed814d-fe5c-83ec-a87b-88ddae0eee3c-补录.md"
@@ -19680,6 +21815,14 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "414cd069-d235-414e-bef9-ac896c0c9402",
+          "count": 1,
+          "kind": "image",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -19696,41 +21839,50 @@
       "pinned_index": null,
       "archived": true,
       "updated_at": 1791208507.235717,
-      "path": null,
+      "path": "ChatGPT/最近/会话原文/6ac3a255-5c60-83ec-8e37-f1dfa0243bd4.md",
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6ac3a255-5c60-83ec-8e37-f1dfa0243bd4",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E6%9B%B4%E6%97%A9%E8%81%8A%E5%A4%A9/2026-11-27-YouTube%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91%E6%96%B9%E6%B3%95-6ac3a255-5c60-83ec-8e37-f1dfa0243bd4-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "部分已读",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
+      "read_status": "本轮已读",
+      "read_errors": [],
       "read_message_ids": [
+        "179dede9-8424-438a-a9e9-383974d3945e",
+        "34a8393f-5e66-49d4-a1aa-bbb8a7b93d6d",
+        "e97fdd17-91c0-47bd-96e6-5d6b224b952d",
+        "02a2d1e2-2bc0-4fc0-b2b9-23385da736a0",
+        "526a21fb-fbc1-4e7a-ad59-72fab468b891",
+        "0ab1df10-db30-4b33-8c27-135fcb2b6a48",
+        "479fbd7f-d02e-4215-8dbb-3760af38a41e",
+        "0919ae6e-7b8e-4f16-98ec-853de9cec643",
+        "b5c34da1-a4cd-410e-a0d7-d47c7d1decdd",
+        "964c5897-ff0f-471a-b38f-fda39821d64c",
         "857df3de-b0c1-44ac-9423-c41184da232a",
         "feda2d36-5ed2-4de4-bc42-95db852c7f24"
       ],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "b5c34da1-a4cd-410e-a0d7-d47c7d1decdd",
-        "964c5897-ff0f-471a-b38f-fda39821d64c",
-        "479fbd7f-d02e-4215-8dbb-3760af38a41e",
-        "0919ae6e-7b8e-4f16-98ec-853de9cec643",
-        "526a21fb-fbc1-4e7a-ad59-72fab468b891",
-        "0ab1df10-db30-4b33-8c27-135fcb2b6a48",
-        "e97fdd17-91c0-47bd-96e6-5d6b224b952d",
-        "02a2d1e2-2bc0-4fc0-b2b9-23385da736a0"
+      "new_message_ids": [
+        "179dede9-8424-438a-a9e9-383974d3945e",
+        "34a8393f-5e66-49d4-a1aa-bbb8a7b93d6d"
       ],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 5366,
+      "characters": 12337,
       "previous_files": [
         "ChatGPT/最近/更早聊天/2026-11-27-YouTube实时翻译方法-6ac3a255-5c60-83ec-8e37-f1dfa0243bd4-聊天记录.md"
       ],
-      "written_message_ids": [],
-      "written_new_ids": [],
+      "written_message_ids": [
+        "179dede9-8424-438a-a9e9-383974d3945e",
+        "34a8393f-5e66-49d4-a1aa-bbb8a7b93d6d"
+      ],
+      "written_new_ids": [
+        "179dede9-8424-438a-a9e9-383974d3945e",
+        "34a8393f-5e66-49d4-a1aa-bbb8a7b93d6d"
+      ],
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19771,6 +21923,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19794,7 +21947,7 @@
       "source_file_links": [],
       "read_status": "沿用历史",
       "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
+        "Error: 来源未返回匹配的会话编号"
       ],
       "read_message_ids": [],
       "new_message_ids": [],
@@ -19820,6 +21973,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19864,6 +22018,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19879,29 +22034,27 @@
       "sidebar_listed": false,
       "pinned_index": null,
       "archived": false,
-      "updated_at": null,
+      "updated_at": 1795348027.12549,
       "path": null,
       "history": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#chatgpt-6b02d4bf-5be4-83ec-ad3e-e6b3cb13c722",
       "previous_latest": "https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/ChatGPT/%E6%9C%80%E8%BF%91/%E8%BF%9130%E5%A4%A9/2026-11-22-%E7%94%9F%E6%88%90Figma%E6%8F%90%E7%A4%BA%E8%AF%8D-6b02d4bf-5be4-83ec-ad3e-e6b3cb13c722-%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95.md",
       "only_user_messages": false,
       "source_file_links": [],
-      "read_status": "沿用历史",
-      "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
-      ],
-      "read_message_ids": [],
-      "new_message_ids": [],
-      "prior_only_message_ids": [
-        "349e8cd2-ba1e-4603-9c30-e8e4ea32b934",
-        "a3c92b52-2874-4a05-8689-09bb382f411e",
+      "read_status": "本轮已读",
+      "read_errors": [],
+      "read_message_ids": [
+        "051f011f-7c73-4145-9625-817de3b1fc9a",
+        "4a99e53a-e59d-4cd2-8db6-fa77d4b897da",
         "eff614e2-2724-4c25-bc8b-83fdc41a2dca",
         "e182d93f-acaa-4b02-86c4-d219d9209892",
-        "051f011f-7c73-4145-9625-817de3b1fc9a",
-        "4a99e53a-e59d-4cd2-8db6-fa77d4b897da"
+        "349e8cd2-ba1e-4603-9c30-e8e4ea32b934",
+        "a3c92b52-2874-4a05-8689-09bb382f411e"
       ],
+      "new_message_ids": [],
+      "prior_only_message_ids": [],
       "possible_truncation_ids": [],
       "attachment_references": [],
-      "characters": 0,
+      "characters": 6408,
       "previous_files": [
         "ChatGPT/最近/近30天/2026-11-22-生成Figma提示词-6b02d4bf-5be4-83ec-ad3e-e6b3cb13c722-聊天记录.md"
       ],
@@ -19910,6 +22063,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -19933,7 +22087,7 @@
       "source_file_links": [],
       "read_status": "沿用历史",
       "read_errors": [
-        "Error: ChatGPT conversation history was rate limited"
+        "Error: 来源未返回匹配的会话编号"
       ],
       "read_message_ids": [],
       "new_message_ids": [],
@@ -19959,6 +22113,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20009,6 +22164,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20059,6 +22215,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20101,6 +22258,20 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [
+        {
+          "message_id": "58e0878c-e42b-4082-83d0-ff190db96568",
+          "count": 12,
+          "kind": "image",
+          "previously_indexed": true
+        },
+        {
+          "message_id": "92a194f1-8cae-4e7e-a30b-ed5ff129e370",
+          "count": 1,
+          "kind": "file",
+          "previously_indexed": true
+        }
+      ],
       "captured_attachment_references": []
     },
     {
@@ -20143,6 +22314,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20188,6 +22360,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20230,6 +22403,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20279,6 +22453,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20323,6 +22498,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20363,6 +22539,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20407,6 +22584,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20453,6 +22631,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20495,6 +22674,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20537,6 +22717,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20582,6 +22763,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20624,6 +22806,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20670,6 +22853,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20711,6 +22895,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20755,6 +22940,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20797,6 +22983,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20839,6 +23026,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20881,6 +23069,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20922,6 +23111,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -20964,6 +23154,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21006,6 +23197,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21051,6 +23243,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21103,6 +23296,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21155,6 +23349,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21192,6 +23387,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21229,6 +23425,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21268,6 +23465,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21307,6 +23505,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21346,6 +23545,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21385,6 +23585,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21424,6 +23625,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21463,6 +23665,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21502,6 +23705,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21541,6 +23745,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21580,6 +23785,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21619,6 +23825,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21658,6 +23865,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21697,6 +23905,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21736,6 +23945,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21775,6 +23985,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21814,6 +24025,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21853,6 +24065,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21892,6 +24105,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21931,6 +24145,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -21970,6 +24185,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22009,6 +24225,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22048,6 +24265,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22088,6 +24306,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22127,6 +24346,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22166,6 +24386,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22205,6 +24426,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22244,6 +24466,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22283,6 +24506,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22322,6 +24546,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22361,6 +24586,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22400,6 +24626,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22439,6 +24666,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22478,6 +24706,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22517,6 +24746,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22556,6 +24786,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22595,6 +24826,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22634,6 +24866,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22673,6 +24906,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22712,6 +24946,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22751,6 +24986,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22790,6 +25026,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22829,6 +25066,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22868,6 +25106,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22907,6 +25146,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22946,6 +25186,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -22985,6 +25226,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23024,6 +25266,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23063,6 +25306,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23102,6 +25346,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23141,6 +25386,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23180,6 +25426,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23219,6 +25466,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23258,6 +25506,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23297,6 +25546,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23336,6 +25586,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23376,6 +25627,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23415,6 +25667,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     },
     {
@@ -23454,6 +25707,7 @@
       "updated_message_ids": [],
       "whitespace_restorations": [],
       "withheld_message_ids": [],
+      "unreturned_source_attachments": [],
       "captured_attachment_references": []
     }
   ]
