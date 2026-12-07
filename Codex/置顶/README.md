@@ -1,15 +1,13 @@
 # Codex · 置顶
 
-[置顶](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/README.md) · [项目](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E9%A1%B9%E7%9B%AE/README.md) · [最近](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E6%9C%80%E8%BF%91/README.md)
+[置顶](../%E7%BD%AE%E9%A1%B6/README.md) · [项目](../%E9%A1%B9%E7%9B%AE/README.md) · [最近](../%E6%9C%80%E8%BF%91/README.md)
 
-- [汇总AI全球每日大事件](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1ae8f-77d2-70a1-b4d2-bfceba0131e0.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1ae8f-77d2-70a1-b4d2-bfceba0131e0) · 2026-12-07 10:52:19
-- [查找 Figma 插件和最新figma功能](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1ae96-6bd2-7fd0-9461-6b0f4dde59c5.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1ae96-6bd2-7fd0-9461-6b0f4dde59c5) · 2026-12-07 01:17:27
-- [创建每日顶级设计案例雷达，](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1c36d-81ee-7641-a55b-1006dea45374.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1c36d-81ee-7641-a55b-1006dea45374) · 2026-12-07 01:17:35
-- [梳理用户体验设计师职业发展趋势（侧重成长路径与转型方向）](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1c36c-d28c-7651-91b0-b4749b68d63e.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1c36c-d28c-7651-91b0-b4749b68d63e) · 2026-12-07 01:16:12
-- [梳理侧端 AI 趋势与设计师适配](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1e6c2-bfe3-7a80-8adc-725750344c1e.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1e6c2-bfe3-7a80-8adc-725750344c1e) · 2026-12-07 01:18:57
-- [AI × 设计工作流雷达](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1c36c-5fc0-7720-9369-87f30806f93a.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1c36c-5fc0-7720-9369-87f30806f93a) · 2026-12-07 01:18:29
-- [每天推荐三个优秀HTML作品集](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a1e26d-b245-76e2-91d3-3dbd78903d59.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a1e26d-b245-76e2-91d3-3dbd78903d59) · 2026-12-07 01:18:57
-- [每日推荐三个优秀 UI 作品集](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a23a07-f749-7fe0-921b-531d4c2b64fa.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a23a07-f749-7fe0-921b-531d4c2b64fa) · 2026-12-07 01:13:11
-- [整理UI界面提升的五个技巧](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/Codex/%E7%BD%AE%E9%A1%B6/%E4%BC%9A%E8%AF%9D%E5%8E%9F%E6%96%87/01a23a08-6394-7a73-8430-cdf0ac2c1d60.md) · [历次记录](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/%E5%AF%BC%E8%88%AA/%E8%81%8A%E5%A4%A9%E7%89%88%E6%9C%AC%E7%9B%AE%E5%BD%95.md#codex-01a23a08-6394-7a73-8430-cdf0ac2c1d60) · 2026-12-07 01:19:52
-
-[本次同步范围与缺口](https://github.com/Liwen-Design-Asset-Library/GPT-/blob/main/GPT/2026-12-07-%E5%90%8C%E6%AD%A5%E6%A0%B8%E5%AF%B9.md)
+- [汇总AI全球每日大事件](../%E7%BD%AE%E9%A1%B6/01a1ae8f-77d2-70a1-b4d2-bfceba0131e0.md)
+- [查找 Figma 插件和最新figma功能](../%E7%BD%AE%E9%A1%B6/01a1ae96-6bd2-7fd0-9461-6b0f4dde59c5.md)
+- [创建每日顶级设计案例雷达，](../%E7%BD%AE%E9%A1%B6/01a1c36d-81ee-7641-a55b-1006dea45374.md)
+- [梳理用户体验设计师职业发展趋势（侧重成长路径与转型方向）](../%E7%BD%AE%E9%A1%B6/01a1c36c-d28c-7651-91b0-b4749b68d63e.md)
+- [梳理侧端 AI 趋势与设计师适配](../%E7%BD%AE%E9%A1%B6/01a1e6c2-bfe3-7a80-8adc-725750344c1e.md)
+- [AI × 设计工作流雷达](../%E7%BD%AE%E9%A1%B6/01a1c36c-5fc0-7720-9369-87f30806f93a.md)
+- [每天推荐三个优秀HTML作品集](../%E7%BD%AE%E9%A1%B6/01a1e26d-b245-76e2-91d3-3dbd78903d59.md)
+- [每日推荐三个优秀 UI 作品集](../%E7%BD%AE%E9%A1%B6/01a23a07-f749-7fe0-921b-531d4c2b64fa.md)
+- [整理UI界面提升的五个技巧](../%E7%BD%AE%E9%A1%B6/01a23a08-6394-7a73-8430-cdf0ac2c1d60.md)
