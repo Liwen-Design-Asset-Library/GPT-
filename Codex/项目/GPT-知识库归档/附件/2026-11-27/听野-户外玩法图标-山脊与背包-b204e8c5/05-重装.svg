@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="i4-title">
+  <title id="i4-title">听野 · 重装</title>
+  <defs>
+    <linearGradient id="i4-back" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#6297FF"/><stop offset="1" stop-color="#435DD7"/></linearGradient>
+    <linearGradient id="i4-glass" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#678AEC" stop-opacity=".96"/><stop offset=".53" stop-color="#8CAAFB" stop-opacity=".93"/><stop offset="1" stop-color="#B6CEFF" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="i4-rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".58"/><stop offset=".55" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".49"/></linearGradient>
+  </defs>
+  <g id="彩色底片"><rect x="11" y="12" width="88" height="92" rx="20" transform="rotate(-14 55 58)" fill="url(#i4-back)"/></g>
+  <g id="半透明前板"><rect x="27" y="27.5" width="89" height="89" rx="18" fill="url(#i4-glass)" stroke="url(#i4-rim)" stroke-width="1.35"/></g>
+  <g id="白色符号" transform="translate(39.5 40)" fill="#fff"><path id="提环" d="M25.5 14v-2.3a6.5 6.5 0 0 1 13 0V14" fill="none" stroke="#fff" stroke-width="4"/><path id="肩带" d="M15 28q-5 2-5 14m39-14q5 2 5 14" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/><path id="翻盖与扣带" d="M15 21q0-8 8-8h18q8 0 8 8v4q0 4-4 4H35v6q0 1.5-1.5 1.5h-3q-1.5 0-1.5-1.5v-6H19q-4 0-4-4Z"/><path id="承重包身" d="M15.8 32.2q1.7.9 4 .9H25v2.5q0 5 5 5h4q5 0 5-5v-2.5h5.2q2.3 0 4-.9l2 13.2q1.1 7.8-7.8 7.8H21.6q-8.9 0-7.8-7.8Z"/></g>
+</svg>
