@@ -278,6 +278,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -341,6 +342,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -385,6 +387,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -433,6 +436,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -479,6 +483,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -524,6 +529,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -566,6 +572,7 @@ Codex · 会话编号 `01a1c36d-afbb-7cb2-884c-45cbca3eb5ec`
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -883,6 +890,7 @@ IBM 用 Hills 描述希望帮助用户达成的结果，包含三个部分：**W
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -934,6 +942,7 @@ IBM 用 Hills 描述希望帮助用户达成的结果，包含三个部分：**W
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -943,6 +952,7 @@ IBM 用 Hills 描述希望帮助用户达成的结果，包含三个部分：**W
 
 ~~~~text
 今天讲亚马逊的“逆向工作法”：先写清楚用户为什么需要这个功能，再决定页面里放什么。
+
 ~~~~
 
 
@@ -985,6 +995,7 @@ IBM 用 Hills 描述希望帮助用户达成的结果，包含三个部分：**W
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -994,6 +1005,7 @@ IBM 用 Hills 描述希望帮助用户达成的结果，包含三个部分：**W
 
 ~~~~text
 今天讲 Google 设计冲刺中的 Crazy 8’s：用 8 分钟画出 8 个想法，练习从多个方向解决同一个问题。
+
 ~~~~
 
 
@@ -1043,6 +1055,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -1052,6 +1065,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 
 ~~~~text
 今天接着 Crazy 8’s，讲 Google 设计冲刺里的点投票：有了多个方案后，怎样选出值得继续验证的方向。
+
 ~~~~
 
 
@@ -1096,6 +1110,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -1105,6 +1120,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 
 ~~~~text
 今天接着“选方案”讲故事板：把一个想法展开成用户从进入到完成任务的连续体验。
+
 ~~~~
 
 
@@ -1149,6 +1165,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -1158,6 +1175,7 @@ Google 的 Design Sprint Kit 将它作为快速草图练习：围绕同一个问
 
 ~~~~text
 今天接着故事板，讲用户测试中的任务写法：怎样让同学自然尝试原型，观察他们在哪里遇到困难。
+
 ~~~~
 
 
@@ -1201,6 +1219,7 @@ GitLab 的公开研究手册强调：测试任务应贴近真实用户目标，�
 大厂设计方法论每日一课
   </instructions>
 </heartbeat>
+
 ~~~~
 
 
@@ -1210,6 +1229,7 @@ GitLab 的公开研究手册强调：测试任务应贴近真实用户目标，�
 
 ~~~~text
 今天接着用户测试，讲怎样整理观察记录：从几位同学的操作中找出重复问题，决定先改哪里。
+
 ~~~~
 
 
