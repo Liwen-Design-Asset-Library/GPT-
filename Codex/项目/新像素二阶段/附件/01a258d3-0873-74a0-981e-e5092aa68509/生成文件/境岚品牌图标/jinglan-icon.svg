@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="jinglan-title">
+  <title id="jinglan-title">境岚品牌图标</title>
+  <rect width="64" height="64" rx="15" fill="#585CDD"/>
+  <g id="jinglan-mark">
+    <path id="ridge" fill="#FFFFFF" d="M13 25.5a4.5 4.5 0 0 1 2.1-3.8l14.4-9.1a4.6 4.6 0 0 1 5.7.6L48 25.5l-5.8 5.8-10.5-10.1-10.6 6.7v9.4l-5.3 5.3a1.65 1.65 0 0 1-2.8-1.2Z"/>
+    <path id="wind" fill="#CDD5FF" d="m21.5 44.3 8.7-8.7a4 4 0 0 1 5.6 0l3.2 3.1 10.6-10.6 3 3a4 4 0 0 1 0 5.7L41.8 47.5a4 4 0 0 1-5.6.1L33 44.5l-5.8 5.6a4 4 0 0 1-5.7-5.8Z"/>
+  </g>
+</svg>

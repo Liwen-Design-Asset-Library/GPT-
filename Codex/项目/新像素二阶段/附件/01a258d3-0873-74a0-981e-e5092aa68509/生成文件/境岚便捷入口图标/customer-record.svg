@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img">
+<title>客户档案</title>
+<defs><linearGradient id="customer-record-tile" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#F2F0FB"/><stop offset="1" stop-color="#EAF0FC"/></linearGradient><linearGradient id="customer-record-face" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#6259C9"/><stop offset="1" stop-color="#6287D8"/></linearGradient><linearGradient id="customer-record-facet" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#827BD9"/><stop offset="1" stop-color="#80A2E2"/></linearGradient><linearGradient id="customer-record-badge" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#5B62C6"/><stop offset="1" stop-color="#72A0DE"/></linearGradient></defs>
+<rect id="浅色圆角底" width="40" height="40" rx="10" fill="url(#customer-record-tile)"/>
+<g id="线面图形" transform="translate(6.8 6.8) scale(1.1)">
+<rect id="档案卡片" x="2.4" y="4.95" width="19.2" height="14.1" rx="2.9" fill="url(#customer-record-face)"/>
+<rect id="头像底面" x="4.7" y="7.65" width="8.2" height="8.3" rx="1.8" fill="url(#customer-record-facet)"/>
+<circle id="头像" cx="8.8" cy="10.65" r="1.15" fill="#FFFFFF"/>
+<path id="肩部" d="M6.65 14.45C7.05 12.6 10.55 12.6 10.95 14.45" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="档案信息" d="M15 9.7H18.65M15 12.05H18.65M15 14.4H17.35" fill="none" stroke="#FFFFFF" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

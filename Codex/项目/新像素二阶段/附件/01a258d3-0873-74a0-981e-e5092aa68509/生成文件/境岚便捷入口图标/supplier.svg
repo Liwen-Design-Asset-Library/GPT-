@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img">
+<title>供应商</title>
+<defs><linearGradient id="supplier-tile" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#F2F0FB"/><stop offset="1" stop-color="#EAF0FC"/></linearGradient><linearGradient id="supplier-face" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#6259C9"/><stop offset="1" stop-color="#6287D8"/></linearGradient><linearGradient id="supplier-facet" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#827BD9"/><stop offset="1" stop-color="#80A2E2"/></linearGradient><linearGradient id="supplier-badge" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#5B62C6"/><stop offset="1" stop-color="#72A0DE"/></linearGradient></defs>
+<rect id="浅色圆角底" width="40" height="40" rx="10" fill="url(#supplier-tile)"/>
+<g id="线面图形" transform="translate(6.8 6.8) scale(1.1)">
+<path id="楼体侧面" d="M15.3 8.9H19.5C20.6 8.9 21.45 9.75 21.45 10.85V18.85C21.45 20.03 20.5 20.98 19.32 20.98H15.3Z" fill="url(#supplier-facet)"/>
+<rect id="主楼" x="2.7" y="3" width="13.85" height="18" rx="2.2" fill="url(#supplier-face)"/>
+<path id="主楼窗格" d="M6.2 7.45H7.2M10.9 7.45H11.9M6.2 11.25H7.2M10.9 11.25H11.9M6.2 15.05H7.2M10.9 15.05H11.9M18.45 12.65H19.15M18.45 16.05H19.15" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="主楼入口" d="M8.1 21V18.4C8.1 17.87 8.55 17.42 9.1 17.42H10.16C10.7 17.42 11.15 17.87 11.15 18.4V21Z" fill="#DAE4FF"/>
+</g>
+</svg>

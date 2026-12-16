@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img">
+<title>采购订单</title>
+<defs><linearGradient id="purchase-order-tile" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#F1EDFF"/><stop offset="1" stop-color="#E5F1FF"/></linearGradient><linearGradient id="purchase-order-face" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#6F4DE2"/><stop offset="1" stop-color="#4289EB"/></linearGradient><linearGradient id="purchase-order-facet" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#8A7CF6"/><stop offset="1" stop-color="#5AA7F1"/></linearGradient><linearGradient id="purchase-order-badge" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#585CDD"/><stop offset="1" stop-color="#3886E4"/></linearGradient></defs>
+<rect id="浅色圆角底" width="40" height="40" rx="10" fill="url(#purchase-order-tile)"/>
+<g id="线面图形" transform="translate(6.8 6.8) scale(1.1)">
+<rect id="单据主面" x="4" y="3.5" width="16" height="18.6" rx="3" fill="url(#purchase-order-face)"/>
+<rect id="夹头" x="8.4" y="1.95" width="7.2" height="4.15" rx="1.4" fill="url(#purchase-order-facet)"/>
+<path id="夹头亮线" d="M10.2 3.97H13.8" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="单据行线" d="M10.9 9.45H16.2M10.9 13.05H16.2M10.9 16.65H14.7" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle id="单据圆点" cx="8.05" cy="9.45" r=".76" fill="#F4F2FF"/><circle cx="8.05" cy="13.05" r=".76" fill="#F4F2FF"/><circle cx="8.05" cy="16.65" r=".76" fill="#F4F2FF"/>
+</g>
+</svg>

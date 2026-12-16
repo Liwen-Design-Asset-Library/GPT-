@@ -1,0 +1,22 @@
+{
+  "format": "git-binary-parts-v1",
+  "original_name": "B端-典型页面2（第四天）(1).pdf",
+  "size": 29238596,
+  "sha256": "1e2cde67b68b4ca7891aaee16c477db526dab466309ac16e3776b5d12e9b4407",
+  "git_blob_sha": "baf8251213863b3e8d898d3acd3110e075ec59d8",
+  "parts": [
+    {
+      "file": "part-001.bin",
+      "offset": 0,
+      "size": 20971520,
+      "git_blob_sha": "2badd0c8ddc972177ead038a448b049a78dae4c1"
+    },
+    {
+      "file": "part-002.bin",
+      "offset": 20971520,
+      "size": 8267076,
+      "git_blob_sha": "66ee8254781cf1c189b7cfe5a56c2ca696c48f89"
+    }
+  ],
+  "restore": "按 parts 数组顺序用二进制方式连接分卷，核对总字节数和 SHA-256。"
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>境岚采购子菜单图标</title>
+<style>
+:root { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; color: #191d38; background: #f5f5fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(560px,100%); margin: auto; padding: 48px 22px; }
+h1 { margin: 0; font-size: 27px; }
+.subtitle { margin: 8px 0 24px; font-size: 14px; color: #5a607b; }
+section { border-radius: 14px; padding: 12px; background: #151d34; color: #daddf1; }
+h2 { margin: 8px 8px 10px; font-size: 14px; font-weight: 650; }
+.row { min-height: 44px; padding: 0 9px 0 17px; display: grid; grid-template-columns: 18px minmax(62px,1fr) auto auto; align-items: center; gap: 9px; font-size: 14px; border-radius: 8px; }
+.row:hover { background: #22304e; }
+img { display: block; }
+button, a { font: inherit; font-size: 12px; }
+button { border: 1px solid #4b5277; border-radius: 6px; background: #292e52; color: #eceeff; padding: 4px 7px; cursor: pointer; white-space: nowrap; }
+button:hover { background: #393e6c; }
+a { color: #c9cdf5; white-space: nowrap; }
+#status { margin: 14px 0 0; font-size: 13px; color: #4c50a5; }
+</style>
+</head>
+<body>
+<main>
+<h1>境岚采购子菜单图标</h1>
+<p class="subtitle">18 × 18 px · 透明底 · 浅蓝灰描边</p>
+<section aria-label="采购管理子菜单预览">
+<h2>采购管理</h2>
+<div class="row"><img src="./purchase-order.svg" width="18" height="18" alt=""><span>采购订单</span><button type="button" data-icon="purchase-order" aria-label="复制采购订单图标 SVG">复制 SVG</button><a href="./purchase-order.svg" download aria-label="下载采购订单图标">下载</a></div>
+<div class="row"><img src="./smart-replenishment.svg" width="18" height="18" alt=""><span>智能补货</span><button type="button" data-icon="smart-replenishment" aria-label="复制智能补货图标 SVG">复制 SVG</button><a href="./smart-replenishment.svg" download aria-label="下载智能补货图标">下载</a></div>
+<div class="row"><img src="./goods-receipt.svg" width="18" height="18" alt=""><span>进货单</span><button type="button" data-icon="goods-receipt" aria-label="复制进货单图标 SVG">复制 SVG</button><a href="./goods-receipt.svg" download aria-label="下载进货单图标">下载</a></div>
+</section>
+<p id="status" role="status"></p>
+</main>
+<script>
+const icons = {"purchase-order":{"label":"采购订单","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>采购订单</title>\n  <rect width=\"8\" height=\"4\" x=\"8\" y=\"2\" rx=\"1\" ry=\"1\"/>\n  <path d=\"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2\"/>\n  <path d=\"M12 11h4\"/>\n  <path d=\"M12 16h4\"/>\n  <path d=\"M8 11h.01\"/>\n  <path d=\"M8 16h.01\"/>\n</svg>\n"},"smart-replenishment":{"label":"智能补货","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>智能补货</title>\n  <path d=\"M12 22V12\"/>\n  <path d=\"M16 17h6\"/>\n  <path d=\"M19 14v6\"/>\n  <path d=\"M21 10.535V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.675-.955\"/>\n  <path d=\"M3.29 7 12 12l8.71-5\"/>\n  <path d=\"m7.5 4.27 8.997 5.148\"/>\n</svg>\n"},"goods-receipt":{"label":"进货单","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>进货单</title>\n  <path d=\"M12 22V12\"/>\n  <path d=\"m16 17 2 2 4-4\"/>\n  <path d=\"M21 11.127V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l1.32-.753\"/>\n  <path d=\"M3.29 7 12 12l8.71-5\"/>\n  <path d=\"m7.5 4.27 8.997 5.148\"/>\n</svg>\n"}};
+const status = document.querySelector("#status");
+function copyFallback(svg){
+ const field=document.createElement("textarea");
+ field.value=svg;
+ field.setAttribute("aria-label","SVG 源码");
+ field.style.cssText="position:fixed;left:-9999px;top:0";
+ document.body.append(field);
+ field.select();
+ try { return document.execCommand("copy"); }
+ catch { return false; }
+ finally { field.remove(); }
+}
+for(const button of document.querySelectorAll("[data-icon]")){
+ button.addEventListener("click",async()=>{
+  const {label,svg}=icons[button.dataset.icon];
+  let done=false;
+  try { await navigator.clipboard.writeText(svg); done=true; }
+  catch { done=copyFallback(svg); button.focus(); }
+  status.textContent=done?"已复制「"+label+"」，可粘贴到 Figma。":"可以下载 SVG 后拖入 Figma。";
+ });
+}
+</script>
+</body>
+</html>

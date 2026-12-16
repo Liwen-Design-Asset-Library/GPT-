@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>境岚一级导航图标</title>
+<style>
+:root { font-family: "PingFang SC", "Microsoft YaHei", sans-serif; color: #191d38; background: #f5f5fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(560px,100%); margin: auto; padding: 48px 22px; }
+h1 { margin: 0; font-size: 27px; }
+.subtitle { margin: 8px 0 24px; font-size: 14px; color: #5a607b; }
+section { border-radius: 14px; padding: 12px; background: #151d34; color: #daddf1; }
+h2 { margin: 8px 8px 10px; font-size: 14px; font-weight: 650; }
+.row { min-height: 44px; padding: 0 9px 0 9px; display: grid; grid-template-columns: 18px minmax(62px,1fr) auto auto; align-items: center; gap: 9px; font-size: 14px; border-radius: 8px; }
+.row:hover { background: #22304e; }
+img { display: block; }
+button, a { font: inherit; font-size: 12px; }
+button { border: 1px solid #4b5277; border-radius: 6px; background: #292e52; color: #eceeff; padding: 4px 7px; cursor: pointer; white-space: nowrap; }
+button:hover { background: #393e6c; }
+a { color: #c9cdf5; white-space: nowrap; }
+#status { margin: 14px 0 0; font-size: 13px; color: #4c50a5; }
+</style>
+</head>
+<body>
+<main>
+<h1>境岚一级导航图标</h1>
+<p class="subtitle">18 × 18 px · 透明底 · 浅蓝灰描边</p>
+<section aria-label="一级导航预览">
+<h2>供应链与财务</h2>
+<div class="row"><img src="./product-management.svg" width="18" height="18" alt=""><span>商品管理</span><button type="button" data-icon="product-management" aria-label="复制商品管理图标 SVG">复制 SVG</button><a href="./product-management.svg" download aria-label="下载商品管理图标">下载</a></div>
+<div class="row"><img src="./inventory-management.svg" width="18" height="18" alt=""><span>库存管理</span><button type="button" data-icon="inventory-management" aria-label="复制库存管理图标 SVG">复制 SVG</button><a href="./inventory-management.svg" download aria-label="下载库存管理图标">下载</a></div>
+<div class="row"><img src="./logistics-management.svg" width="18" height="18" alt=""><span>物流管理</span><button type="button" data-icon="logistics-management" aria-label="复制物流管理图标 SVG">复制 SVG</button><a href="./logistics-management.svg" download aria-label="下载物流管理图标">下载</a></div>
+</section>
+<p id="status" role="status"></p>
+</main>
+<script>
+const icons = {"product-management":{"label":"商品管理","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>商品管理</title>\n  <path d=\"M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z\"/>\n  <path d=\"M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193\"/>\n  <circle cx=\"10.5\" cy=\"6.5\" r=\".5\" fill=\"#DADDF1\"/>\n</svg>\n"},"inventory-management":{"label":"库存管理","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>库存管理</title>\n  <path d=\"M2.97 12.92A2 2 0 0 0 2 14.63v3.24a2 2 0 0 0 .97 1.71l3 1.8a2 2 0 0 0 2.06 0L12 19v-5.5l-5-3-4.03 2.42Z\"/>\n  <path d=\"m7 16.5-4.74-2.85\"/>\n  <path d=\"m7 16.5 5-3\"/>\n  <path d=\"M7 16.5v5.17\"/>\n  <path d=\"M12 13.5V19l3.97 2.38a2 2 0 0 0 2.06 0l3-1.8a2 2 0 0 0 .97-1.71v-3.24a2 2 0 0 0-.97-1.71L17 10.5l-5 3Z\"/>\n  <path d=\"m17 16.5-5-3\"/>\n  <path d=\"m17 16.5 4.74-2.85\"/>\n  <path d=\"M17 16.5v5.17\"/>\n  <path d=\"M7.97 4.42A2 2 0 0 0 7 6.13v4.37l5 3 5-3V6.13a2 2 0 0 0-.97-1.71l-3-1.8a2 2 0 0 0-2.06 0l-3 1.8Z\"/>\n  <path d=\"M12 8 7.26 5.15\"/>\n  <path d=\"m12 8 4.74-2.85\"/>\n  <path d=\"M12 13.5V8\"/>\n</svg>\n"},"logistics-management":{"label":"物流管理","svg":"<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#DADDF1\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" role=\"img\">\n  <title>物流管理</title>\n  <path d=\"M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2\"/>\n  <path d=\"M15 18H9\"/>\n  <path d=\"M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14\"/>\n  <circle cx=\"17\" cy=\"18\" r=\"2\"/>\n  <circle cx=\"7\" cy=\"18\" r=\"2\"/>\n</svg>\n"}};
+const status = document.querySelector("#status");
+function copyFallback(svg){
+ const field=document.createElement("textarea");
+ field.value=svg;
+ field.setAttribute("aria-label","SVG 源码");
+ field.style.cssText="position:fixed;left:-9999px;top:0";
+ document.body.append(field);
+ field.select();
+ try { return document.execCommand("copy"); }
+ catch { return false; }
+ finally { field.remove(); }
+}
+for(const button of document.querySelectorAll("[data-icon]")){
+ button.addEventListener("click",async()=>{
+  const {label,svg}=icons[button.dataset.icon];
+  let done=false;
+  try { await navigator.clipboard.writeText(svg); done=true; }
+  catch { done=copyFallback(svg); button.focus(); }
+  status.textContent=done?"已复制「"+label+"」，可粘贴到 Figma。":"可以下载 SVG 后拖入 Figma。";
+ });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img">
+<title>智能补货</title>
+<defs><linearGradient id="replenishment-tile" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#F1EDFF"/><stop offset="1" stop-color="#E5F1FF"/></linearGradient><linearGradient id="replenishment-face" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#6F4DE2"/><stop offset="1" stop-color="#4289EB"/></linearGradient><linearGradient id="replenishment-facet" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#8A7CF6"/><stop offset="1" stop-color="#5AA7F1"/></linearGradient><linearGradient id="replenishment-badge" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#585CDD"/><stop offset="1" stop-color="#3886E4"/></linearGradient></defs>
+<rect id="浅色圆角底" width="40" height="40" rx="10" fill="url(#replenishment-tile)"/>
+<g id="线面图形" transform="translate(6.8 6.8) scale(1.1)">
+<path id="箱体" d="M10.35 2.75Q11.2 2.3 12.1 2.78L19.6 6.9Q20.55 7.43 20.55 8.47V15.8Q20.55 16.8 19.65 17.3L12.12 21.48Q11.2 22 10.3 21.48L2.84 17.32Q1.95 16.82 1.95 15.8V8.47Q1.95 7.43 2.85 6.93Z" fill="url(#replenishment-face)"/>
+<path id="箱体亮面" d="M10.35 2.75Q11.2 2.3 12.1 2.78L19.6 6.9Q20.08 7.18 20.32 7.58L11.25 12.72L2.18 7.59Q2.43 7.17 2.85 6.93Z" fill="url(#replenishment-facet)"/>
+<path id="箱面接缝" d="M2.68 7.97L11.25 12.72L19.82 7.97M11.25 12.72V20.84" fill="none" stroke="#F2F3FF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.9"/>
+<path id="箱盖折线" d="M6.5 5.64L15 10.36" fill="none" stroke="#F2F3FF" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round" opacity="0.96"/>
+<circle id="补货徽标" cx="18.4" cy="18.4" r="4" fill="url(#replenishment-badge)" stroke="#F3F3FF" stroke-width=".9"/><path id="补货加号" d="M16.7 18.4H20.1M18.4 16.7V20.1" fill="none" stroke="#FFFFFF" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img">
+<title>销售订单</title>
+<defs><linearGradient id="sales-order-tile" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#F2F0FB"/><stop offset="1" stop-color="#EAF0FC"/></linearGradient><linearGradient id="sales-order-face" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#6259C9"/><stop offset="1" stop-color="#6287D8"/></linearGradient><linearGradient id="sales-order-facet" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#827BD9"/><stop offset="1" stop-color="#80A2E2"/></linearGradient><linearGradient id="sales-order-badge" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#5B62C6"/><stop offset="1" stop-color="#72A0DE"/></linearGradient></defs>
+<rect id="浅色圆角底" width="40" height="40" rx="10" fill="url(#sales-order-tile)"/>
+<g id="线面图形" transform="translate(6.8 6.8) scale(1.1)">
+<path id="文件主面" d="M6.5 2.2H13.2L19.65 8.65V19.4C19.65 20.74 18.6 21.8 17.25 21.8H6.5C5.15 21.8 4.1 20.74 4.1 19.4V4.6C4.1 3.26 5.15 2.2 6.5 2.2Z" fill="url(#sales-order-face)"/>
+<path id="折角" d="M13.2 2.2L19.65 8.65H15.1C14.05 8.65 13.2 7.8 13.2 6.75Z" fill="url(#sales-order-facet)"/>
+<path id="上升走势" d="M7.9 16.7L11.15 13.45L13.5 15.8L16.5 12.8M14.2 12.8H16.5V15.1" fill="none" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
